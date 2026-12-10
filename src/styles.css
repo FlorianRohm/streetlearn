@@ -80,8 +80,10 @@ body {
   font-weight: 600;
 }
 
-.hud-stats .link {
+#hud-reveal {
   margin-left: auto;
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .panel {

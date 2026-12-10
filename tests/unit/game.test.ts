@@ -83,6 +83,7 @@ function startGame(mode: Mode = 'core', seed = 42, customData?: GameData) {
     onStart: (chosen) => game?.start(chosen),
     onNext: () => game?.next(),
     onAbort: () => game?.abort(),
+    onReveal: () => game?.giveUp(),
   });
   game = new Game(data, map, ui, seed, storage);
   (document.querySelector(`[data-mode="${mode}"]`) as HTMLButtonElement).click();
@@ -318,5 +319,76 @@ describe('multi-part streets', () => {
     expect(el('reveal-name').textContent).toBe(name);
     expect(el('reveal-meta').textContent).toContain('getrennte Abschnitte');
     expect(el('hud-score').textContent).toBe('100 Punkte');
+  });
+});
+
+describe('auflösen', () => {
+  it('reveals the target on demand without awarding points', () => {
+    const { map } = startGame();
+    const target = targetName();
+
+    el('hud-reveal').click();
+
+    expect(el('reveal').hidden).toBe(false);
+    expect(el('reveal-name').textContent).toBe(target);
+    expect(el('reveal-points').textContent).toContain('Aufgelöst');
+    expect(el('hud-score').textContent).toBe('0 Punkte');
+    expect(map.calls).toContain(`reveal:${target}`);
+    expect(map.calls).toContain(`fly:${target}`);
+    expect(el('hud-reveal').hidden).toBe(true);
+  });
+
+  it('ends the round automatically after three wrong streets', () => {
+    const { map } = startGame();
+    const target = targetName();
+
+    map.click(hit('Erste falsche', 801));
+    map.click(hit('Zweite falsche', 802));
+    expect(el('reveal').hidden).toBe(true);
+
+    map.click(hit('Dritte falsche', 803));
+
+    expect(el('reveal').hidden).toBe(false);
+    expect(el('reveal-name').textContent).toBe(target);
+    expect(el('toast').textContent).toBe('Nach 3 Versuchen aufgelöst');
+    expect(el('reveal-points').textContent).toContain('3 Fehlversuche');
+    // not the 25-point floor: giving up earns nothing
+    expect(el('hud-score').textContent).toBe('0 Punkte');
+  });
+
+  it('does not end the round on clicks that hit no street at all', () => {
+    const { map } = startGame();
+
+    for (let i = 0; i < 5; i++) map.click(null);
+
+    expect(el('reveal').hidden).toBe(true);
+    expect(el('toast').textContent).toBe('Keine Straße getroffen');
+  });
+
+  it('keeps playing after a revealed street', () => {
+    startGame();
+    const first = targetName();
+
+    el('hud-reveal').click();
+    el('reveal-next').click();
+
+    expect(el('reveal').hidden).toBe(true);
+    expect(targetName()).not.toBe(first);
+  });
+
+  it('resets the streak and counts the street as revealed in the summary', () => {
+    const { map } = startGame();
+    map.click(hit(targetName()));
+    el('reveal-next').click();
+    expect(el('hud-streak').textContent).toBe('Serie 1');
+
+    el('hud-reveal').click();
+    expect(el('hud-streak').textContent).toBe('');
+
+    el('reveal-next').click();
+    el('hud-abort').click();
+
+    expect(el('summary-text').textContent).toContain('1 Straßen gefunden');
+    expect(el('summary-text').textContent).toContain('1 aufgelöst');
   });
 });

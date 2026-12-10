@@ -30,6 +30,7 @@ async function boot(): Promise<void> {
     onStart: (mode: Mode) => game?.start(mode),
     onNext: () => game?.next(),
     onAbort: () => game?.abort(),
+    onReveal: () => game?.giveUp(),
   });
 
   const data = await loadGameData(import.meta.env.BASE_URL);

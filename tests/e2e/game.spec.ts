@@ -173,3 +173,15 @@ test('hovering snaps to the nearest street so a near miss still counts', async (
   await page.mouse.click(spot.x + 8, spot.y);
   await expect(page.getByTestId('reveal-name')).toHaveText(target);
 });
+
+test('the give-up button shows the answer and awards nothing', async ({ page }) => {
+  await startCore(page);
+  const target = await targetName(page);
+
+  await page.getByTestId('give-up').click();
+
+  await expect(page.getByTestId('reveal-name')).toHaveText(target);
+  await expect(page.getByTestId('hud-score')).toHaveText('0 Punkte');
+  await expect(page.getByTestId('give-up')).toBeHidden();
+  await expect(page.getByTestId('next')).toBeVisible();
+});

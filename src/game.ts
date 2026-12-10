@@ -3,6 +3,9 @@ import { createSequence, judge, pointsFor, type Sequence } from './logic';
 import type { PointerResult, StreetMapPort } from './map';
 import type { Mode, Phase } from './types';
 
+/** Three misses and the round reveals itself: without the answer there is nothing to learn. */
+export const MAX_ATTEMPTS = 3;
+
 export interface RevealView {
   name: string;
   district: string;
@@ -11,11 +14,14 @@ export interface RevealView {
   points: number;
   attempts: number;
   firstTry: boolean;
+  /** false when the street was given up / revealed after three misses */
+  solved: boolean;
 }
 
 export interface SummaryView {
   score: number;
-  rounds: number;
+  found: number;
+  revealed: number;
   bestStreak: number;
   mode: Mode;
 }
@@ -70,7 +76,8 @@ export class Game {
   private attempts = 0;
   private score = 0;
   private streak = 0;
-  private rounds = 0;
+  private found = 0;
+  private revealed = 0;
   private bestStreak = 0;
 
   constructor(
@@ -100,7 +107,8 @@ export class Game {
     this.sequence = createSequence(this.data.namesFor(mode), (name) => this.data.tierOf(name), this.seed);
     this.score = 0;
     this.streak = 0;
-    this.rounds = 0;
+    this.found = 0;
+    this.revealed = 0;
     this.attempts = 0;
     this.map.setReveal(null);
     this.map.resetView();
@@ -118,7 +126,8 @@ export class Game {
     this.map.setHover(null);
     this.ui.showSummary({
       score: this.score,
-      rounds: this.rounds,
+      found: this.found,
+      revealed: this.revealed,
       bestStreak: this.bestStreak,
       mode: this.mode,
     });
@@ -134,7 +143,7 @@ export class Game {
       prompt: this.target,
       score: this.score,
       streak: this.streak,
-      rounds: this.rounds,
+      rounds: this.found,
     });
   }
 
@@ -157,26 +166,39 @@ export class Game {
 
     const verdict = judge(this.target, result.hit);
     if (verdict === 'correct') {
-      this.revealRound();
+      this.finishRound(true);
       return;
     }
     if (verdict === 'wrong' && result.hit) {
       this.attempts += 1;
       this.streak = 0;
       this.map.flashWrong(result.hit.segId);
+      if (this.attempts >= MAX_ATTEMPTS) {
+        // after three misses the round is over: seeing the answer is the point
+        this.finishRound(false);
+        this.ui.toast(`Nach ${MAX_ATTEMPTS} Versuchen aufgelöst`);
+        return;
+      }
       this.ui.toast('Nicht diese Straße');
       return;
     }
     this.ui.toast('Keine Straße getroffen');
   }
 
-  private revealRound(): void {
+  /** Player gives up on the current street and wants to learn it. */
+  giveUp(): void {
+    if (this.phase !== 'playing') return;
+    this.finishRound(false);
+  }
+
+  private finishRound(solved: boolean): void {
     const meta = this.data.index.streets[this.target];
-    const points = pointsFor(this.attempts);
-    const firstTry = this.attempts === 0;
+    const points = solved ? pointsFor(this.attempts) : 0;
+    const firstTry = solved && this.attempts === 0;
 
     this.score += points;
-    this.rounds += 1;
+    if (solved) this.found += 1;
+    else this.revealed += 1;
     if (firstTry) {
       this.streak += 1;
       if (this.streak > this.bestStreak) {
@@ -188,7 +210,7 @@ export class Game {
     }
 
     this.phase = 'revealed';
-    this.ui.showStats({ score: this.score, streak: this.streak, rounds: this.rounds });
+    this.ui.showStats({ score: this.score, streak: this.streak, rounds: this.found });
     this.map.setHover(null);
     this.map.setReveal(this.target);
     this.map.flyToStreet(this.target);
@@ -201,6 +223,7 @@ export class Game {
       points,
       attempts: this.attempts,
       firstTry,
+      solved,
     });
   }
 }

@@ -28,6 +28,9 @@ Basemap (nur für Tests).
   Mindestwert. Serie zählt nur fehlerfreie Runden.
 - **Falsch:** kurz rotes Aufblitzen der getroffenen Straße, der Name wird nicht
   verraten.
+- **Auflösen:** jederzeit über den Button in der Kopfzeile, und automatisch nach
+  drei Fehlversuchen. Die Straße wird gezeigt und fliegt ins Bild, gibt aber
+  0 Punkte und bricht die Serie — sonst wäre Auflösen eine billige Punktquelle.
 - **Endlos** bis „Beenden". Zwei Decks: *Kernstraßen* (173 kuratierte) und
   *Alle Straßen* (503).
 - Reihenfolge: leichte Tiers zuerst, innerhalb eines Tiers gemischt.

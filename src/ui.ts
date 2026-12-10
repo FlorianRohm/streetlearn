@@ -5,6 +5,7 @@ export interface UiHandlers {
   onStart(mode: Mode): void;
   onNext(): void;
   onAbort(): void;
+  onReveal(): void;
 }
 
 function byId<T extends HTMLElement>(id: string): T {
@@ -28,6 +29,7 @@ export class Ui implements UiPort {
   private readonly revealListEl = byId('reveal-landmarks');
   private readonly summaryEl = byId('summary');
   private readonly summaryTextEl = byId('summary-text');
+  private readonly giveUpEl = byId('hud-reveal');
   private readonly toastEl = byId('toast');
   private toastTimer = 0;
   private lastMode: Mode = 'core';
@@ -42,6 +44,7 @@ export class Ui implements UiPort {
     }
     byId('reveal-next').addEventListener('click', () => this.handlers.onNext());
     byId('hud-abort').addEventListener('click', () => this.handlers.onAbort());
+    byId('hud-reveal').addEventListener('click', () => this.handlers.onReveal());
     byId('summary-again').addEventListener('click', () => this.handlers.onStart(this.lastMode));
     byId('summary-back').addEventListener('click', () => this.showStart());
   }
@@ -64,6 +67,7 @@ export class Ui implements UiPort {
     this.summaryEl.hidden = true;
     this.hud.hidden = false;
     this.promptEl.textContent = view.prompt;
+    this.giveUpEl.hidden = false;
     this.showStats(view);
   }
 
@@ -82,9 +86,13 @@ export class Ui implements UiPort {
       .filter(Boolean)
       .join(' · ');
 
-    this.revealPointsEl.textContent = view.firstTry
-      ? `+${view.points} Punkte`
-      : `+${view.points} Punkte · ${view.attempts} Fehlversuch${view.attempts === 1 ? '' : 'e'}`;
+    this.giveUpEl.hidden = true;
+    const attempts = `${view.attempts} Fehlversuch${view.attempts === 1 ? '' : 'e'}`;
+    this.revealPointsEl.textContent = !view.solved
+      ? `Aufgelöst · ${attempts}`
+      : view.firstTry
+        ? `+${view.points} Punkte`
+        : `+${view.points} Punkte · ${attempts}`;
 
     this.revealListEl.replaceChildren(
       ...view.landmarks.map((landmark) => {
@@ -115,8 +123,9 @@ export class Ui implements UiPort {
     this.hud.hidden = true;
     this.startEl.hidden = true;
     this.summaryEl.hidden = false;
+    const revealed = view.revealed > 0 ? ` · ${view.revealed} aufgelöst` : '';
     this.summaryTextEl.textContent =
-      `${view.rounds} Straßen gefunden · ${view.score} Punkte · ` +
+      `${view.found} Straßen gefunden${revealed} · ${view.score} Punkte · ` +
       `längste Serie ${view.bestStreak} (${view.mode === 'full' ? 'alle Straßen' : 'Kernstraßen'})`;
   }
 
