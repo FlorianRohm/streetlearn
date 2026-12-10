@@ -57,10 +57,15 @@ eine Liste von Layer-IDs. Ein CI-Test prüft den Live-Style dagegen.
 **Mehrteilige Straßen** sind normal (Kaufbeurer Straße hat drei getrennte Äste).
 Der Reveal filtert auf den Namen, nicht auf eine Segment-ID.
 
-**Reveal-Kamera** nimmt den längsten Abschnitt plus alles im 300-m-Umfeld, nicht
-die Union über die ganze Stadt — sonst zoomt eine Straße mit zwei Ästen auf
-Stadtmaßstab heraus. Degenerierte BBoxen werden abgefangen,
+**Reveal-Kamera** fliegt auf die **volle BBox** der Straße, inklusive aller Äste.
+Das ist Absicht: dass die Kaufbeurer Straße mehrere getrennte Arme hat, ist Teil
+des Lernstoffs und wird so sichtbar. Degenerierte BBoxen werden abgefangen,
 `prefers-reduced-motion` schaltet die Animation ab.
+
+**Attribution** kommt vollständig von uns: Der OpenFreeMap-Style bringt weder
+`metadata`- noch Source-Attribution mit. Das GeoJSON-Source trägt deshalb den
+OSM-Hinweis (ODbL), der Attribution-Control zusätzlich den OpenFreeMap-Credit,
+und im UI steht die Zeile dauerhaft sichtbar.
 
 ## Daten
 
@@ -100,6 +105,9 @@ Die Strassengeometrie ist eine Ableitung aus OpenStreetMap und steht unter
 | `tests/unit/logic.test.ts` | Vitest | Trefferbewertung, Punkte, deterministische Reihenfolge |
 | `tests/unit/labels.test.ts` | Vitest | Label-Hiding-Prädikat; optional `LIVE=1` gegen den echten Style |
 | `tests/unit/game.test.ts` | Vitest + happy-dom | echter Controller + echtes UI + echte Daten, Map als Port |
+| `tests/unit/data.test.ts` | Vitest | Datenaufbau: Modi, BBoxen, Reveal-Ausschnitt |
+| `tests/unit/geometry.test.ts` | Vitest | Trefferdistanz (Punkt/Polylinie, Klemmung, entartete Segmente) |
+| `tests/unit/attribution.test.ts` | Vitest | Lizenz-Credits vorhanden und am Source verdrahtet |
 | `tests/data/invariants.test.ts` | Vitest | die eingecheckten Artefakte: Namen, Koordinaten, Segmente, Tiers, Landmarken |
 | `tests/e2e/game.spec.ts` | Playwright | Klick → Reveal, Fehlklick, Kamera, Hover-Toleranz, Modi |
 
