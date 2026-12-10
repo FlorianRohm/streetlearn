@@ -1,5 +1,6 @@
 import maplibregl from 'maplibre-gl';
 import type { Feature, FeatureCollection } from 'geojson';
+import { BASEMAP_ATTRIBUTION, streetsSource } from './attribution';
 import { polylineDistance } from './geometry';
 import { hideStreetLabels, type StyleHidingTarget } from './labels';
 import 'maplibre-gl/dist/maplibre-gl.css';
@@ -65,7 +66,7 @@ export class StreetMap implements StreetMapPort {
       style: options.bare ? BARE_STYLE : BASEMAP_STYLE,
       center: options.center,
       zoom: 12,
-      attributionControl: { compact: true },
+      attributionControl: { compact: true, customAttribution: BASEMAP_ATTRIBUTION },
       dragRotate: false,
     });
     this.map.touchZoomRotate.disableRotation();
@@ -110,11 +111,7 @@ export class StreetMap implements StreetMapPort {
     hideStreetLabels(this.map as unknown as StyleHidingTarget);
     if (this.map.getSource(STREETS)) return;
 
-    this.map.addSource(STREETS, {
-      type: 'geojson',
-      data: this.features,
-      promoteId: 'segId',
-    });
+    this.map.addSource(STREETS, streetsSource(this.features));
 
     // deliberately almost invisible: the basemap already draws the roads,
     // this layer exists to be queried and highlighted.
