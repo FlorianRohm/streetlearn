@@ -45,6 +45,12 @@ body {
   transform: translateX(-50%);
   width: min(520px, calc(100vw - 24px));
   z-index: 10;
+  /* the card is chrome, not a blocker: taps should reach the map underneath */
+  pointer-events: none;
+}
+
+.hud button {
+  pointer-events: auto;
 }
 
 .hud-card {
@@ -211,12 +217,17 @@ button.link {
 
 .attribution {
   position: fixed;
-  left: 8px;
-  bottom: 6px;
+  left: max(8px, env(safe-area-inset-left));
+  bottom: max(6px, env(safe-area-inset-bottom));
   font-size: 11px;
   color: rgba(17, 24, 39, 0.55);
   z-index: 5;
   pointer-events: none;
+}
+
+.attribution a {
+  color: inherit;
+  pointer-events: auto;
 }
 
 .maplibregl-ctrl-attrib {

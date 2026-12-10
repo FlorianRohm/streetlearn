@@ -22,6 +22,28 @@ const HOVER = 'streets-hover';
 const REVEAL = 'streets-reveal';
 const WRONG = 'streets-wrong';
 export const HIT_TOLERANCE_PX = 12;
+/**
+ * A finger is not a cursor: 12 px is unreachable on a phone. Coarse pointers
+ * get a radius that matches a fingertip, fine pointers keep precision.
+ */
+export function hitTolerance(coarsePointer: boolean): number {
+  return coarsePointer ? 26 : HIT_TOLERANCE_PX;
+}
+
+/**
+ * HUD on top, reveal panel at the bottom: a symmetric 64 px padding would hide
+ * the street behind one of them, especially on a phone.
+ */
+export function revealPadding(container: { clientHeight: number; clientWidth: number }) {
+  const height = Math.max(320, container.clientHeight);
+  const width = Math.max(320, container.clientWidth);
+  return {
+    top: Math.round(Math.min(130, height * 0.2)),
+    bottom: Math.round(Math.min(240, height * 0.32)),
+    left: Math.round(Math.min(56, width * 0.1)),
+    right: Math.round(Math.min(56, width * 0.1)),
+  };
+}
 
 export interface PointerResult {
   hit: Hit | null;
@@ -45,6 +67,7 @@ export class StreetMap implements StreetMapPort {
   readonly ready: Promise<void>;
 
   private readonly data: GameData;
+  private readonly coarse: boolean;
   private readonly segCoords = new Map<number, Array<[number, number]>>();
   private readonly features: FeatureCollection;
   private moveHandler: ((result: PointerResult) => void) | null = null;
@@ -53,6 +76,7 @@ export class StreetMap implements StreetMapPort {
   private moveFrame = 0;
   private pendingPoint: { x: number; y: number } | null = null;
   private wrongTimer = 0;
+  private lastClickAt = 0;
 
   constructor(options: {
     container: HTMLElement;
@@ -70,7 +94,13 @@ export class StreetMap implements StreetMapPort {
       dragRotate: false,
     });
     this.map.touchZoomRotate.disableRotation();
-    this.map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+    // tapping is the game input: a double tap must not zoom and must not count twice
+    this.map.doubleClickZoom.disable();
+    this.coarse = window.matchMedia?.('(pointer: coarse)').matches ?? false;
+    // the +/- buttons would sit behind the reveal panel on a phone; pinch is enough
+    if (!this.coarse) {
+      this.map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+    }
 
     const collection: Feature[] = [];
     for (const street of options.data.byName.values()) {
@@ -90,7 +120,12 @@ export class StreetMap implements StreetMapPort {
 
     this.map.on('style.load', () => this.installLayers());
     this.map.on('mousemove', (event) => this.scheduleMove(event.point));
-    this.map.on('click', (event) => this.clickHandler?.(this.resultAt(event.point)));
+    this.map.on('click', (event) => {
+      const now = performance.now();
+      if (now - this.lastClickAt < 250) return;
+      this.lastClickAt = now;
+      this.clickHandler?.(this.resultAt(event.point));
+    });
     this.map.getCanvas().addEventListener('mouseleave', () => this.leaveHandler?.());
 
     // 'load' fires after the style is ready and the first frame is drawn;
@@ -178,7 +213,7 @@ export class StreetMap implements StreetMapPort {
   private resultAt(point: { x: number; y: number }): PointerResult {
     // only the street source matters for hit-testing; basemap tiles may lag or fail
     const settled = Boolean(this.map.getSource(STREETS)) && this.map.isSourceLoaded(STREETS);
-    const pad = HIT_TOLERANCE_PX;
+    const pad = hitTolerance(this.coarse);
     let features: maplibregl.MapGeoJSONFeature[] = [];
     try {
       features = this.map.queryRenderedFeatures(
@@ -261,7 +296,7 @@ export class StreetMap implements StreetMapPort {
         [w, s],
         [e, n],
       ],
-      { padding: 64, maxZoom: 16.5, duration },
+      { padding: revealPadding(this.map.getContainer()), maxZoom: 16.5, duration },
     );
   }
 
