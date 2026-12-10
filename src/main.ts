@@ -47,6 +47,7 @@ async function boot(): Promise<void> {
       map: map.map,
       streetPoint: (name: string) => data.byName.get(name)?.mainPoint ?? null,
       segmentCount: (name: string) => data.byName.get(name)?.segIds.length ?? 0,
+      streetBounds: (name: string) => data.byName.get(name)?.bbox ?? null,
       target: () => document.getElementById('hud-prompt')?.textContent ?? '',
       isCurated: (name: string) => Boolean(data.index.streets[name]?.curated),
       preview: (mode: Mode, count: number) => {
@@ -106,6 +107,7 @@ declare global {
       map: import('maplibre-gl').Map;
       streetPoint(name: string): [number, number] | null;
       segmentCount(name: string): number;
+      streetBounds(name: string): [number, number, number, number] | null;
       target(): string;
       isCurated(name: string): boolean;
       preview(mode: Mode, count: number): string[];

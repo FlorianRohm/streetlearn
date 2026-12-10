@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { buildGameData } from '../../src/data';
+import { buildGameData, type GameData, type RawFeature } from '../../src/data';
 import { Game, type StoragePort } from '../../src/game';
 import type { PointerResult, StreetMapPort } from '../../src/map';
 import type { Hit, Mode, StreetIndexFile } from '../../src/types';
@@ -13,10 +13,12 @@ import { Ui } from '../../src/ui';
  * inside the app (verdict, score, panel, toasts) runs for real.
  */
 const index = JSON.parse(readFileSync('public/data/index.json', 'utf8')) as StreetIndexFile;
-const features = JSON.parse(readFileSync('public/data/streets.geojson', 'utf8')).features;
+const features = JSON.parse(readFileSync('public/data/streets.geojson', 'utf8')).features as RawFeature[];
 
 const html = readFileSync('index.html', 'utf8');
-const bodyMarkup = html.slice(html.indexOf('<body>') + 6, html.indexOf('</body>'));
+const bodyMarkup = html
+  .slice(html.indexOf('<body>') + 6, html.indexOf('</body>'))
+  .replace(/<script[\s\S]*?<\/script>/g, '');
 
 class FakeStorage implements StoragePort {
   private readonly values = new Map<string, string>();
@@ -71,19 +73,33 @@ function el(id: string): HTMLElement {
   return node;
 }
 
-function startGame(mode: Mode = 'core') {
+function startGame(mode: Mode = 'core', seed = 42, customData?: GameData) {
   document.body.innerHTML = bodyMarkup;
-  const data = buildGameData(index, features);
+  const data = customData ?? buildGameData(index, features);
   const map = new FakeMap();
+  const storage = new FakeStorage();
   let game: Game | undefined;
   const ui = new Ui({
     onStart: (chosen) => game?.start(chosen),
     onNext: () => game?.next(),
     onAbort: () => game?.abort(),
   });
-  game = new Game(data, map, ui, 42, new FakeStorage());
+  game = new Game(data, map, ui, seed, storage);
   (document.querySelector(`[data-mode="${mode}"]`) as HTMLButtonElement).click();
-  return { game, map, data };
+  return { game, map, data, storage };
+}
+
+/** Plays complete rounds through the real UI and returns what was asked. */
+function playSession(seed: number, rounds: number, mode: Mode = 'core') {
+  const context = startGame(mode, seed);
+  const targets: string[] = [];
+  for (let i = 0; i < rounds; i++) {
+    const target = targetName();
+    targets.push(target);
+    context.map.click(hit(target));
+    el('reveal-next').click();
+  }
+  return { ...context, targets };
 }
 
 function targetName(): string {
@@ -211,5 +227,96 @@ describe('game flow', () => {
     expect(el('summary').hidden).toBe(false);
     expect(el('summary-text').textContent).toContain('2 Straßen gefunden');
     expect(el('summary-text').textContent).toContain('200 Punkte');
+  });
+});
+
+describe('rounds and progress', () => {
+  it('adds up score and streak over several rounds and persists the best streak', () => {
+    const { targets, storage } = playSession(42, 3);
+
+    expect(targets).toHaveLength(3);
+    expect(new Set(targets).size).toBe(3);
+    expect(el('hud-score').textContent).toBe('300 Punkte');
+    expect(el('hud-streak').textContent).toBe('Serie 3');
+    expect(storage.get('streetlearn:v1:bestStreak')).toBe('3');
+  });
+
+  it('reproduces the same street order for the same seed', () => {
+    const first = playSession(1234, 8).targets;
+    const second = playSession(1234, 8).targets;
+    const other = playSession(999, 8).targets;
+
+    expect(second).toEqual(first);
+    expect(other).not.toEqual(first);
+  });
+
+  it('deals only streets that belong to the chosen mode', () => {
+    const core = playSession(7, 6, 'core');
+    const full = playSession(7, 6, 'full');
+
+    expect(core.targets.every((name) => core.data.index.streets[name]!.curated)).toBe(true);
+    expect(core.targets.every((name) => full.data.namesFor('full').includes(name))).toBe(true);
+    expect(new Set(full.targets).size).toBe(6);
+  });
+
+  it('pays 50 points after two wrong guesses in the same round', () => {
+    const { map } = startGame();
+    const target = targetName();
+
+    map.click(hit('Falsch A', 901));
+    map.click(hit('Falsch B', 902));
+    map.click(hit(target));
+
+    expect(el('hud-score').textContent).toBe('50 Punkte');
+    expect(el('hud-streak').textContent).toBe('');
+  });
+
+  it('clears the reveal as soon as the next street starts', () => {
+    const { map } = startGame();
+    map.click(hit(targetName()));
+    el('reveal-next').click();
+
+    expect(map.calls.at(-1)).toBe('reveal:-');
+    expect(el('reveal').hidden).toBe(true);
+  });
+
+  it('shows the pointer cursor only while a street is hovered', () => {
+    const { map } = startGame();
+
+    map.move(hit('irgendeine Straße', 7));
+    expect(el('map').style.cursor).toBe('pointer');
+
+    map.move(null);
+    expect(el('map').style.cursor).toBe('');
+  });
+});
+
+describe('multi-part streets', () => {
+  const name = 'Kaufbeurer Straße';
+
+  function multiPartGame() {
+    const stubIndex: StreetIndexFile = { ...index, streets: { [name]: index.streets[name]! } };
+    const stubFeatures = features.filter((feature) => feature.properties?.name === name);
+    return { data: buildGameData(stubIndex, stubFeatures), features: stubFeatures };
+  }
+
+  it('is the only street in this reduced deck, which makes the test deterministic', () => {
+    const { data } = multiPartGame();
+    expect(data.namesFor('core')).toEqual([name]);
+    expect(data.byName.get(name)!.segIds.length).toBeGreaterThanOrEqual(2);
+  });
+
+  it('accepts any branch as an answer and names the number of parts', () => {
+    const { data } = multiPartGame();
+    const { map } = startGame('core', 42, data);
+    const lastSegment = data.byName.get(name)!.segIds.at(-1)!;
+
+    expect(targetName()).toBe(name);
+    map.click({ name, segId: lastSegment, distancePx: 4 });
+
+    expect(el('reveal').hidden).toBe(false);
+    expect(el('reveal-name').textContent).toBe(name);
+    expect(el('reveal-meta').textContent).toContain('getrennte Abschnitte');
+    expect(el('hud-score').textContent).toBe('100 Punkte');
   });
 });

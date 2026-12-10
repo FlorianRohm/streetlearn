@@ -5,6 +5,7 @@ interface TestApi {
   target(): string;
   streetPoint(name: string): [number, number] | null;
   segmentCount(name: string): number;
+  streetBounds(name: string): [number, number, number, number] | null;
   revealNames(): string[];
   revealSegments(): number;
   otherStreetPoint(target: string): { name: string; point: [number, number] } | null;
@@ -109,7 +110,7 @@ test('clicking a different street is a wrong guess and does not reveal anything'
   await expect(page.locator('#toast')).toHaveText('Nicht diese Straße');
 });
 
-test('the reveal flies to the street instead of zooming out to the whole city', async ({ page }) => {
+test('the reveal frames every branch of the street', async ({ page }) => {
   await startCore(page);
   const target = await targetName(page);
   const spot = await centreOn(page, target);
@@ -120,17 +121,20 @@ test('the reveal flies to the street instead of zooming out to the whole city', 
 
   const camera = await page.evaluate((street) => {
     const api = (window as unknown as { __streetlearn: TestApi }).__streetlearn;
-    const lngLat = api.streetPoint(street)!;
+    const box = api.streetBounds(street)!;
+    const bounds = api.map.getBounds();
     return {
       zoom: api.map.getZoom(),
-      contains: api.map.getBounds().contains(lngLat),
+      southWest: bounds.contains([box[0], box[1]]),
+      northEast: bounds.contains([box[2], box[3]]),
     };
   }, target);
 
   expect(Number.isFinite(camera.zoom)).toBe(true);
-  expect(camera.zoom).toBeGreaterThan(13);
   expect(camera.zoom).toBeLessThanOrEqual(16.5);
-  expect(camera.contains).toBe(true);
+  // both corners of the full extent are in view, so multi-part streets show all arms
+  expect(camera.southWest).toBe(true);
+  expect(camera.northEast).toBe(true);
 });
 
 test('core mode only deals curated streets, full mode also deals the rest', async ({ page }) => {
