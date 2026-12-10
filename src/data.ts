@@ -57,31 +57,7 @@ function midpointOf(coords: Array<[number, number]>): [number, number] {
   return coords[coords.length - 1] ?? coords[0]!;
 }
 
-/**
- * A multi-part street should not be revealed by zooming out to the whole city.
- * Take the longest segment and everything within 300 m of it as the reveal frame.
- */
-function revealBoundsOf(
-  segments: Array<Array<[number, number]>>,
-  longest: Array<[number, number]>,
-): [number, number, number, number] {
-  const around = bboxOf(longest);
-  const dLat = 300 / METERS_PER_DEG_LAT;
-  const dLon = 300 / metersPerDegLon(around[1]);
-  const padded: [number, number, number, number] = [
-    around[0] - dLon, around[1] - dLat, around[2] + dLon, around[3] + dLat,
-  ];
-  let result: [number, number, number, number] | null = null;
-  for (const seg of segments) {
-    const b = bboxOf(seg);
-    const intersects =
-      b[0] <= padded[2] && b[2] >= padded[0] && b[1] <= padded[3] && b[3] >= padded[1];
-    if (intersects) result = union(result, b);
-  }
-  return result ?? around;
-}
-
-interface RawFeature {
+export interface RawFeature {
   type: string;
   id?: number;
   properties?: Record<string, unknown>;
@@ -144,7 +120,6 @@ export function buildGameData(index: StreetIndexFile, features: RawFeature[]): G
       segments,
       bbox: box ?? bboxOf(longest),
       mainPoint: midpointOf(longest),
-      revealBounds: revealBoundsOf(segments, longest),
     });
   }
 

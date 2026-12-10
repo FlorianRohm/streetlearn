@@ -38,8 +38,6 @@ export interface StreetGeometry {
   bbox: [number, number, number, number];
   /** camera/label anchor: midpoint of the longest segment */
   mainPoint: [number, number];
-  /** bounds to fly to on reveal (largest cluster, not the whole city) */
-  revealBounds: [number, number, number, number] | null;
   segments: Array<Array<[number, number]>>;
 }
 

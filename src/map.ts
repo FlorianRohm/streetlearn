@@ -1,5 +1,6 @@
 import maplibregl from 'maplibre-gl';
 import type { Feature, FeatureCollection } from 'geojson';
+import { polylineDistance } from './geometry';
 import { hideStreetLabels, type StyleHidingTarget } from './labels';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { GameData } from './data';
@@ -36,20 +37,6 @@ export interface StreetMapPort {
   flashWrong(segId: number): void;
   flyToStreet(name: string): void;
   resetView(): void;
-}
-
-function pointSegmentDistance(
-  p: { x: number; y: number },
-  a: { x: number; y: number },
-  b: { x: number; y: number },
-): number {
-  const dx = b.x - a.x;
-  const dy = b.y - a.y;
-  const lengthSq = dx * dx + dy * dy;
-  if (lengthSq === 0) return Math.hypot(p.x - a.x, p.y - a.y);
-  let t = ((p.x - a.x) * dx + (p.y - a.y) * dy) / lengthSq;
-  t = Math.max(0, Math.min(1, t));
-  return Math.hypot(p.x - (a.x + t * dx), p.y - (a.y + t * dy));
 }
 
 export class StreetMap implements StreetMapPort {
@@ -225,15 +212,7 @@ export class StreetMap implements StreetMapPort {
   }
 
   private distancePx(point: { x: number; y: number }, coords: Array<[number, number]>): number {
-    let best = Infinity;
-    let previous = this.map.project(coords[0]!);
-    if (coords.length === 1) return Math.hypot(point.x - previous.x, point.y - previous.y);
-    for (let i = 1; i < coords.length; i++) {
-      const current = this.map.project(coords[i]!);
-      best = Math.min(best, pointSegmentDistance(point, previous, current));
-      previous = current;
-    }
-    return best;
+    return polylineDistance(point, coords.map((lngLat) => this.map.project(lngLat)));
   }
 
   onPointerMove(cb: (result: PointerResult) => void): void {
@@ -269,8 +248,10 @@ export class StreetMap implements StreetMapPort {
 
   flyToStreet(name: string): void {
     const street = this.data.byName.get(name);
-    if (!street?.revealBounds) return;
-    const [w, s, e, n] = street.revealBounds;
+    if (!street) return;
+    // deliberately the whole bounding box, including every branch: seeing that a
+    // street has two separate arms is part of what the game teaches.
+    const [w, s, e, n] = street.bbox;
     const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
     const duration = reduced ? 0 : 900;
     const degenerate = e - w < 1e-7 && n - s < 1e-7;

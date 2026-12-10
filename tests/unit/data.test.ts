@@ -7,8 +7,6 @@ const index = JSON.parse(readFileSync('public/data/index.json', 'utf8')) as Stre
 const features = JSON.parse(readFileSync('public/data/streets.geojson', 'utf8')).features;
 const data = buildGameData(index, features);
 
-const area = (b: [number, number, number, number]) => (b[2] - b[0]) * (b[3] - b[1]);
-
 describe('buildGameData', () => {
   it('builds both decks from the same geometry', () => {
     expect(data.namesFor('core')).toHaveLength(173);
@@ -31,15 +29,34 @@ describe('buildGameData', () => {
     expect(new Set(street.segIds).size).toBe(street.segIds.length);
   });
 
-  it('reveals a local cluster, not the whole city, for a street with distant branches', () => {
+  it('spans every branch in the bounding box the camera flies to', () => {
     const street = data.byName.get('Kaufbeurer Straße')!;
-    const full = street.bbox;
-    const reveal = street.revealBounds!;
-    expect(Number.isFinite(reveal[0])).toBe(true);
-    expect(area(reveal)).toBeLessThan(area(full) * 0.5);
-    // the camera target must stay inside the street's own extent
-    expect(reveal[0]).toBeGreaterThanOrEqual(full[0] - 1e-6);
-    expect(reveal[2]).toBeLessThanOrEqual(full[2] + 1e-6);
+    const points = street.segments.flatMap((segment) => segment);
+    const lons = points.map(([lon]) => lon);
+    const lats = points.map(([, lat]) => lat);
+
+    // the branches sit kilometres apart: the bbox has to cover both arms,
+    // otherwise the reveal would only show the longest one
+    const dLon = (Math.max(...lons) - Math.min(...lons)) * 75_000;
+    const dLat = (Math.max(...lats) - Math.min(...lats)) * 111_320;
+    expect(Math.hypot(dLon, dLat)).toBeGreaterThan(1_000);
+    expect(street.bbox[0]).toBeCloseTo(Math.min(...lons), 9);
+    expect(street.bbox[1]).toBeCloseTo(Math.min(...lats), 9);
+    expect(street.bbox[2]).toBeCloseTo(Math.max(...lons), 9);
+    expect(street.bbox[3]).toBeCloseTo(Math.max(...lats), 9);
+  });
+
+  it('contains each segment of the street inside that bounding box', () => {
+    const street = data.byName.get('Kaufbeurer Straße')!;
+    const [w, s, e, n] = street.bbox;
+    for (const segment of street.segments) {
+      for (const [lon, lat] of segment) {
+        expect(lon).toBeGreaterThanOrEqual(w - 1e-9);
+        expect(lon).toBeLessThanOrEqual(e + 1e-9);
+        expect(lat).toBeGreaterThanOrEqual(s - 1e-9);
+        expect(lat).toBeLessThanOrEqual(n + 1e-9);
+      }
+    }
   });
 
   it('anchors the camera point on the geometry, not on a bounding box centre', () => {
