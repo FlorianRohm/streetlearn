@@ -1,0 +1,4418 @@
+{
+ "city": "Kempten",
+ "generated": "2026-12-10T11:17:40.612Z",
+ "center": [
+  47.72626,
+  10.31765
+ ],
+ "districts": [
+  "Leubas",
+  "Ursulasried",
+  "Stiftallmey",
+  "Haubenschloß",
+  "Auf dem Lindenberg",
+  "Franzosenbauer",
+  "Sankt Mang",
+  "Thingers",
+  "Auf der Halde",
+  "Ludwigshöhe",
+  "Heiligkreuz",
+  "Neuhausen",
+  "Rothkreuz",
+  "Eich",
+  "Lenzfried"
+ ],
+ "overrides": {
+  "include": [],
+  "exclude": []
+ },
+ "streets": [
+  {
+   "name": "Immenstädter Straße",
+   "stage": "anker",
+   "why": "16 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "tertiary",
+   "len": 1757,
+   "degree": 16,
+   "addr": 79,
+   "poiStrong": 16,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71582,
+    10.31163
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Christliche Gemeinde"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Anton"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Neuapostolische Kirche"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Adventgemeinde Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Kotterner Straße",
+   "stage": "anker",
+   "why": "23 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "tertiary",
+   "len": 990,
+   "degree": 9,
+   "addr": 28,
+   "poiStrong": 23,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71787,
+    10.31876
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Theater",
+     "n": "BigBox"
+    },
+    {
+     "w": 6,
+     "t": "Tiefgarage"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Thai Hoang Asian Supermarkt"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "PurNatur - Naturkostladen und Bistro"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Netto Marken-Discount"
+    }
+   ]
+  },
+  {
+   "name": "Rottachstraße",
+   "stage": "anker",
+   "why": "17 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "secondary",
+   "len": 1867,
+   "degree": 10,
+   "addr": 42,
+   "poiStrong": 17,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73366,
+    10.31364
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Parkhaus"
+    },
+    {
+     "w": 4,
+     "t": "Polizei",
+     "n": "Verkehrspolizeiinspektion Kempten"
+    },
+    {
+     "w": 4,
+     "t": "Kirche"
+    },
+    {
+     "w": 3,
+     "t": "Sehenswürdigkeit",
+     "n": "Flüchtlingsbrunnen"
+    }
+   ]
+  },
+  {
+   "name": "Königstraße",
+   "stage": "anker",
+   "why": "18 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "tertiary",
+   "len": 674,
+   "degree": 10,
+   "addr": 11,
+   "poiStrong": 18,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72497,
+    10.31321
+   ],
+   "landmarks": [
+    {
+     "w": 10,
+     "t": "Bahnhof",
+     "n": "Zentrum"
+    },
+    {
+     "w": 8,
+     "t": "Kino",
+     "n": "Colosseum Center Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Aybühlweg",
+   "stage": "anker",
+   "why": "21 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 1360,
+   "degree": 9,
+   "addr": 63,
+   "poiStrong": 21,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71707,
+    10.29375
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Freibad",
+     "n": "Cambomare Freibad"
+    },
+    {
+     "w": 6,
+     "t": "Freibad",
+     "n": "CamboMare Badewelt"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "NAR Supermarkt"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "Sportivo Fit and More"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "DAV Kletterzentrum swoboda alpin"
+    }
+   ]
+  },
+  {
+   "name": "Duracher Straße",
+   "stage": "anker",
+   "why": "9 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Sankt Mang",
+   "hw": "secondary",
+   "len": 1065,
+   "degree": 10,
+   "addr": 133,
+   "poiStrong": 9,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71179,
+    10.32945
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "NORMA"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Penny"
+    },
+    {
+     "w": 3,
+     "t": "Feuerwehr",
+     "n": "Feuerwehrgerätehaus St. Mang"
+    }
+   ]
+  },
+  {
+   "name": "Ludwigstraße",
+   "stage": "anker",
+   "why": "7 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Eich",
+   "hw": "secondary",
+   "len": 1990,
+   "degree": 14,
+   "addr": 105,
+   "poiStrong": 7,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70823,
+    10.32419
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Mariä Himmelfahrt"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Lidl"
+    }
+   ]
+  },
+  {
+   "name": "Rathausplatz",
+   "stage": "anker",
+   "why": "23 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "living_street",
+   "len": 374,
+   "degree": 6,
+   "addr": 30,
+   "poiStrong": 23,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72626,
+    10.31765
+   ],
+   "landmarks": [
+    {
+     "w": 10,
+     "t": "Rathaus",
+     "n": "Stadtverwaltung Kempten"
+    },
+    {
+     "w": 10,
+     "t": "Rathaus",
+     "n": "Rathaus Kempten"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Norma"
+    }
+   ]
+  },
+  {
+   "name": "Füssener Straße",
+   "stage": "anker",
+   "why": "7 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Ludwigshöhe",
+   "hw": "secondary",
+   "len": 1447,
+   "degree": 8,
+   "addr": 89,
+   "poiStrong": 7,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71862,
+    10.32511
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Muhammediye Camii"
+    },
+    {
+     "w": 3,
+     "t": "Sehenswürdigkeit",
+     "n": "Stadtarchäologie Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Illerstraße",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "tertiary",
+   "len": 539,
+   "degree": 6,
+   "addr": 117,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72652,
+    10.31965
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Theater",
+     "n": "Stadttheater Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Leubaser Straße",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Leubas",
+   "hw": "secondary",
+   "len": 1055,
+   "degree": 8,
+   "addr": 21,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76444,
+    10.33505
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Maria Heimsuchung"
+    },
+    {
+     "w": 4,
+     "t": "Kirche"
+    }
+   ]
+  },
+  {
+   "name": "Ursulasrieder Straße",
+   "stage": "anker",
+   "why": "15 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Ursulasried",
+   "hw": "unclassified",
+   "len": 870,
+   "degree": 5,
+   "addr": 18,
+   "poiStrong": 15,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7518,
+    10.31898
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Einkaufszentrum",
+     "n": "Fenepark"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Reformhaus Merk"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Feneberg"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Aldi Süd"
+    }
+   ]
+  },
+  {
+   "name": "Kronenstraße",
+   "stage": "anker",
+   "why": "9 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 742,
+   "degree": 14,
+   "addr": 34,
+   "poiStrong": 9,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72681,
+    10.31647
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Parkhaus",
+     "n": "Am Rathaus"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Feneberg"
+    }
+   ]
+  },
+  {
+   "name": "Bodmanstraße",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 725,
+   "degree": 11,
+   "addr": 50,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72519,
+    10.30898
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Hochschule",
+     "n": "Volkshochschule Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Hirnbeinstraße",
+   "stage": "anker",
+   "why": "16 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 320,
+   "degree": 4,
+   "addr": 12,
+   "poiStrong": 16,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72248,
+    10.31385
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Parkhaus"
+    },
+    {
+     "w": 6,
+     "t": "Parkhaus"
+    },
+    {
+     "w": 4,
+     "t": "Polizei",
+     "n": "Kriminalpolizeiinspektion Kempten (Allgäu)"
+    }
+   ]
+  },
+  {
+   "name": "Poststraße",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 571,
+   "degree": 7,
+   "addr": 63,
+   "poiStrong": 8,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.72723,
+    10.30899
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Museum",
+     "n": "Kempten-Museum im Zumsteinhaus"
+    }
+   ]
+  },
+  {
+   "name": "Brodkorbweg",
+   "stage": "anker",
+   "why": "6 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 786,
+   "degree": 11,
+   "addr": 42,
+   "poiStrong": 6,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72923,
+    10.32737
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Kristall"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "Vitalis"
+    }
+   ]
+  },
+  {
+   "name": "Auf der Halde",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 902,
+   "degree": 4,
+   "addr": 60,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.74143,
+    10.29745
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Hochschule",
+     "n": "Fachakademie für Sozialpädagogik"
+    }
+   ]
+  },
+  {
+   "name": "Lotterbergstraße",
+   "stage": "anker",
+   "why": "6 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 1077,
+   "degree": 8,
+   "addr": 40,
+   "poiStrong": 6,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73863,
+    10.30246
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Istanbul"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Feneberg"
+    }
+   ]
+  },
+  {
+   "name": "Salzstraße",
+   "stage": "anker",
+   "why": "3 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "tertiary",
+   "len": 506,
+   "degree": 12,
+   "addr": 40,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72643,
+    10.31052
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Feneberg"
+    }
+   ]
+  },
+  {
+   "name": "Auf der Breite",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 556,
+   "degree": 4,
+   "addr": 38,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73859,
+    10.31041
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Polizei",
+     "n": "Polizeipräsidium Schwaben Süd/West"
+    },
+    {
+     "w": 4,
+     "t": "Polizei",
+     "n": "Polizeiinspektion Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Freudental",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 342,
+   "degree": 5,
+   "addr": 17,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72287,
+    10.31839
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Christi Himmelfahrt"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Christi Himmelfahrt"
+    }
+   ]
+  },
+  {
+   "name": "Hildegardplatz",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 205,
+   "degree": 6,
+   "addr": 5,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72806,
+    10.31109
+   ],
+   "landmarks": [
+    {
+     "w": 5,
+     "t": "Marktplatz",
+     "n": "Kemptener Wochenmarkt"
+    },
+    {
+     "w": 3,
+     "t": "Sehenswürdigkeit",
+     "n": "Pflanzbeet mit Bänken"
+    }
+   ]
+  },
+  {
+   "name": "Heggener Straße",
+   "stage": "anker",
+   "why": "3 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Eich",
+   "hw": "tertiary",
+   "len": 931,
+   "degree": 8,
+   "addr": 32,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70058,
+    10.31677
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "Fußballplatz Eich"
+    }
+   ]
+  },
+  {
+   "name": "Robert-Weixler-Straße",
+   "stage": "anker",
+   "why": "6 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 518,
+   "degree": 6,
+   "addr": 19,
+   "poiStrong": 6,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73087,
+    10.30217
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Parkhaus"
+    }
+   ]
+  },
+  {
+   "name": "Görresweg",
+   "stage": "anker",
+   "why": "6 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 605,
+   "degree": 3,
+   "addr": 67,
+   "poiStrong": 6,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72497,
+    10.32904
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Tiefgarage"
+    }
+   ]
+  },
+  {
+   "name": "Eicher Straße",
+   "stage": "anker",
+   "why": "4 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Eich",
+   "hw": "tertiary",
+   "len": 1039,
+   "degree": 4,
+   "addr": 21,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71362,
+    10.31998
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Polizei",
+     "n": "Bundespolizei"
+    }
+   ]
+  },
+  {
+   "name": "Magnusstraße",
+   "stage": "anker",
+   "why": "3 Landmarken",
+   "tier": 1,
+   "notes": [],
+   "district": "Sankt Mang",
+   "hw": "residential",
+   "len": 758,
+   "degree": 12,
+   "addr": 46,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70815,
+    10.32694
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Rewe"
+    }
+   ]
+  },
+  {
+   "name": "Im Allmey",
+   "stage": "stadtteil",
+   "why": "Ortsteil Stiftallmey (18 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Stiftallmey",
+   "hw": "residential",
+   "len": 915,
+   "degree": 5,
+   "addr": 13,
+   "poiStrong": 6,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71185,
+    10.29306
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Feneberg"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "V-MARKT"
+    }
+   ]
+  },
+  {
+   "name": "Fürstenstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Thingers (40 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 437,
+   "degree": 7,
+   "addr": 49,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73073,
+    10.30953
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Seelenkapelle"
+    }
+   ]
+  },
+  {
+   "name": "Oberwanger Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf der Halde (32 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 632,
+   "degree": 4,
+   "addr": 24,
+   "poiStrong": 6,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.74107,
+    10.3048
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Norma"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "BigBowl"
+    }
+   ]
+  },
+  {
+   "name": "Leutkircher Straße",
+   "stage": "rueckgrat",
+   "why": "10 Kreuzungen, 63 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Stiftallmey",
+   "hw": "residential",
+   "len": 1134,
+   "degree": 10,
+   "addr": 63,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7156,
+    10.28575
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Sehenswürdigkeit",
+     "n": "Kneipp-Anlage"
+    }
+   ]
+  },
+  {
+   "name": "Westendstraße",
+   "stage": "rueckgrat",
+   "why": "10 Kreuzungen, 56 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 685,
+   "degree": 10,
+   "addr": 56,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7261,
+    10.3066
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "Sporthalle Westendstraße"
+    }
+   ]
+  },
+  {
+   "name": "Bussardweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Thingers (40 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 647,
+   "degree": 5,
+   "addr": 69,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73609,
+    10.29721
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Markuskirche"
+    }
+   ]
+  },
+  {
+   "name": "Drosselweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Thingers (40 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 649,
+   "degree": 5,
+   "addr": 63,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73491,
+    10.29264
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Hedwig"
+    }
+   ]
+  },
+  {
+   "name": "Haubenschloßstraße",
+   "stage": "rueckgrat",
+   "why": "10 Kreuzungen, 34 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 596,
+   "degree": 10,
+   "addr": 34,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71779,
+    10.31055
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "REWE"
+    }
+   ]
+  },
+  {
+   "name": "Scheibenstraße",
+   "stage": "zentrum",
+   "why": "418 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 262,
+   "degree": 3,
+   "addr": 23,
+   "poiStrong": 6,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72253,
+    10.31692
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Parkhaus"
+    }
+   ]
+  },
+  {
+   "name": "Augustinerstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Heiligkreuz (8 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Heiligkreuz",
+   "hw": "unclassified",
+   "len": 648,
+   "degree": 5,
+   "addr": 15,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75066,
+    10.28645
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Bibliothek",
+     "n": "Bücherei Heiligkreuz"
+    }
+   ]
+  },
+  {
+   "name": "Braut- und Bahrweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 478,
+   "degree": 6,
+   "addr": 13,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71813,
+    10.30266
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Johanneskirche"
+    }
+   ]
+  },
+  {
+   "name": "Schwalbenweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Thingers (40 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 1327,
+   "degree": 5,
+   "addr": 89,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7372,
+    10.28787
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Mix Markt"
+    }
+   ]
+  },
+  {
+   "name": "Alpenstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 307,
+   "degree": 3,
+   "addr": 69,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72077,
+    10.31279
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Freie Evangelische Gemeinde"
+    }
+   ]
+  },
+  {
+   "name": "Herbststraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Thingers (40 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 493,
+   "degree": 8,
+   "addr": 19,
+   "poiStrong": 3,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.72961,
+    10.30606
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Foodsaver"
+    }
+   ]
+  },
+  {
+   "name": "Klostersteige",
+   "stage": "zentrum",
+   "why": "218 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "pedestrian",
+   "len": 247,
+   "degree": 7,
+   "addr": 24,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72669,
+    10.31481
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Feneberg"
+    }
+   ]
+  },
+  {
+   "name": "Am Stadtpark",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 226,
+   "degree": 2,
+   "addr": 4,
+   "poiStrong": 6,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.72679,
+    10.31111
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Tiefgarage"
+    }
+   ]
+  },
+  {
+   "name": "Feichtmayrstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Stiftallmey (18 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Stiftallmey",
+   "hw": "residential",
+   "len": 623,
+   "degree": 4,
+   "addr": 35,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71395,
+    10.2907
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Feuerwehr",
+     "n": "Freiwillige Feuerwehr Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Schelldorfer Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Sankt Mang (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Sankt Mang",
+   "hw": "living_street",
+   "len": 352,
+   "degree": 4,
+   "addr": 38,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7138,
+    10.33086
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Feneberg"
+    }
+   ]
+  },
+  {
+   "name": "Stadtbadstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 853,
+   "degree": 3,
+   "addr": 33,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72144,
+    10.29496
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "Tennis-Club Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Burgstraße",
+   "stage": "zentrum",
+   "why": "429 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "tertiary",
+   "len": 408,
+   "degree": 9,
+   "addr": 34,
+   "poiStrong": 0,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.7253,
+    10.32321
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Beethovenstraße",
+   "stage": "zentrum",
+   "why": "361 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "tertiary",
+   "len": 357,
+   "degree": 9,
+   "addr": 16,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72422,
+    10.3139
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Mozartstraße",
+   "stage": "zentrum",
+   "why": "603 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "tertiary",
+   "len": 459,
+   "degree": 9,
+   "addr": 15,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72267,
+    10.3116
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Ostbahnhofstraße",
+   "stage": "rueckgrat",
+   "why": "10 Kreuzungen, 50 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "unclassified",
+   "len": 1027,
+   "degree": 10,
+   "addr": 50,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72956,
+    10.33376
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Hanebergstraße",
+   "stage": "rueckgrat",
+   "why": "14 Kreuzungen, 37 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Sankt Mang",
+   "hw": "residential",
+   "len": 1201,
+   "degree": 14,
+   "addr": 37,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71275,
+    10.33465
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Hermann-von-Barth-Straße",
+   "stage": "rueckgrat",
+   "why": "15 Kreuzungen, 28 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Franzosenbauer",
+   "hw": "residential",
+   "len": 1050,
+   "degree": 15,
+   "addr": 28,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7111,
+    10.30383
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Breslauer Straße",
+   "stage": "rueckgrat",
+   "why": "11 Kreuzungen, 73 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Ludwigshöhe",
+   "hw": "residential",
+   "len": 880,
+   "degree": 11,
+   "addr": 73,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7158,
+    10.33455
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Auf der Ludwigshöhe",
+   "stage": "rueckgrat",
+   "why": "9 Kreuzungen, 104 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Ludwigshöhe",
+   "hw": "residential",
+   "len": 1016,
+   "degree": 9,
+   "addr": 104,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71875,
+    10.33717
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Oberstdorfer Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Eich (22 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Eich",
+   "hw": "primary",
+   "len": 1612,
+   "degree": 5,
+   "addr": 6,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70414,
+    10.3124
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Alte Bleiche",
+   "stage": "rueckgrat",
+   "why": "10 Kreuzungen, 13 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Lenzfried",
+   "hw": "unclassified",
+   "len": 442,
+   "degree": 10,
+   "addr": 13,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72702,
+    10.33594
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Porschestraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ursulasried (10 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ursulasried",
+   "hw": "tertiary",
+   "len": 716,
+   "degree": 5,
+   "addr": 18,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75425,
+    10.32078
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Spatzenweg",
+   "stage": "rueckgrat",
+   "why": "10 Kreuzungen, 19 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 654,
+   "degree": 10,
+   "addr": 19,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73606,
+    10.29448
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Alfred-Weitnauer-Straße",
+   "stage": "rueckgrat",
+   "why": "8 Kreuzungen, 32 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 381,
+   "degree": 8,
+   "addr": 32,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72325,
+    10.29354
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Schellenbergstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Franzosenbauer (20 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Franzosenbauer",
+   "hw": "residential",
+   "len": 572,
+   "degree": 6,
+   "addr": 75,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7141,
+    10.31001
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Fischerstraße",
+   "stage": "zentrum",
+   "why": "183 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "pedestrian",
+   "len": 301,
+   "degree": 9,
+   "addr": 31,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72579,
+    10.3153
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Ellharter Straße",
+   "stage": "rueckgrat",
+   "why": "8 Kreuzungen, 31 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 806,
+   "degree": 8,
+   "addr": 31,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71629,
+    10.30385
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Hochvogelstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Franzosenbauer (20 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Franzosenbauer",
+   "hw": "residential",
+   "len": 504,
+   "degree": 7,
+   "addr": 44,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70943,
+    10.30882
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Leonhardstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ludwigshöhe (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ludwigshöhe",
+   "hw": "residential",
+   "len": 370,
+   "degree": 6,
+   "addr": 57,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.718,
+    10.32843
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Webergasse",
+   "stage": "zentrum",
+   "why": "583 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 471,
+   "degree": 8,
+   "addr": 24,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72203,
+    10.32226
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Reichlinstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 553,
+   "degree": 7,
+   "addr": 36,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72384,
+    10.30668
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Im Stiftallmey",
+   "stage": "stadtteil",
+   "why": "Ortsteil Stiftallmey (18 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Stiftallmey",
+   "hw": "residential",
+   "len": 990,
+   "degree": 6,
+   "addr": 55,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71355,
+    10.28154
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Thomas-Dachser-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ursulasried (10 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ursulasried",
+   "hw": "tertiary",
+   "len": 1589,
+   "degree": 5,
+   "addr": 6,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75164,
+    10.30821
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Stiftskellerweg",
+   "stage": "rueckgrat",
+   "why": "8 Kreuzungen, 20 Adressen",
+   "tier": 1,
+   "notes": [],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 398,
+   "degree": 8,
+   "addr": 20,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73343,
+    10.30796
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Herrenstraße",
+   "stage": "zentrum",
+   "why": "639 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 455,
+   "degree": 6,
+   "addr": 46,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73071,
+    10.31224
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Römerstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Sankt Mang (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Sankt Mang",
+   "hw": "residential",
+   "len": 415,
+   "degree": 4,
+   "addr": 138,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71077,
+    10.33639
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Schillerstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 747,
+   "degree": 5,
+   "addr": 63,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71944,
+    10.30586
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Elisabeth-Selbert-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ludwigshöhe (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ludwigshöhe",
+   "hw": "residential",
+   "len": 472,
+   "degree": 5,
+   "addr": 61,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71955,
+    10.339
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Augartenweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 1618,
+   "degree": 5,
+   "addr": 60,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73637,
+    10.31907
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Maler-Lochbihler-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 294,
+   "degree": 8,
+   "addr": 14,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71682,
+    10.31006
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Gerberstraße",
+   "stage": "zentrum",
+   "why": "105 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 460,
+   "degree": 6,
+   "addr": 33,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72703,
+    10.31683
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Prälat-Götz-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "tertiary",
+   "len": 270,
+   "degree": 4,
+   "addr": 7,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73069,
+    10.31032
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Auf dem Bühl",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 961,
+   "degree": 4,
+   "addr": 88,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7357,
+    10.33308
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Friedrich-Ebert-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Eich (22 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Eich",
+   "hw": "residential",
+   "len": 468,
+   "degree": 6,
+   "addr": 26,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70536,
+    10.32538
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Saarlandstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 437,
+   "degree": 4,
+   "addr": 64,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72696,
+    10.33219
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Johann-Schütz-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Stiftallmey (18 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Stiftallmey",
+   "hw": "residential",
+   "len": 495,
+   "degree": 5,
+   "addr": 34,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7144,
+    10.29346
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Am Petzenbühl",
+   "stage": "stadtteil",
+   "why": "Ortsteil Heiligkreuz (8 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Heiligkreuz",
+   "hw": "unclassified",
+   "len": 864,
+   "degree": 5,
+   "addr": 14,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75266,
+    10.28121
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Emil-Marent-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Rothkreuz (7 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Rothkreuz",
+   "hw": "residential",
+   "len": 383,
+   "degree": 4,
+   "addr": 53,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70745,
+    10.2759
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Frühlingsstraße",
+   "stage": "zentrum",
+   "why": "659 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 435,
+   "degree": 5,
+   "addr": 26,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72525,
+    10.30897
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Karl-Böhm-Straße",
+   "stage": "zentrum",
+   "why": "689 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 245,
+   "degree": 5,
+   "addr": 22,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72984,
+    10.32517
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Wilhelmstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Sankt Mang (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Sankt Mang",
+   "hw": "residential",
+   "len": 374,
+   "degree": 4,
+   "addr": 40,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71036,
+    10.32829
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Wirlinger Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Rothkreuz (7 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Rothkreuz",
+   "hw": "tertiary",
+   "len": 544,
+   "degree": 3,
+   "addr": 6,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70572,
+    10.27348
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Pfeilergraben",
+   "stage": "zentrum",
+   "why": "294 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "tertiary",
+   "len": 353,
+   "degree": 6,
+   "addr": 0,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72852,
+    10.31561
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Neuhauser Weg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf der Halde (32 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 697,
+   "degree": 4,
+   "addr": 36,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7425,
+    10.30141
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Uhlandstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Sankt Mang (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Sankt Mang",
+   "hw": "residential",
+   "len": 407,
+   "degree": 5,
+   "addr": 19,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71373,
+    10.33328
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Tobias-Dannheimer-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf der Halde (32 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 1170,
+   "degree": 8,
+   "addr": 4,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.74706,
+    10.29592
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Liegnitzer Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ludwigshöhe (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ludwigshöhe",
+   "hw": "living_street",
+   "len": 693,
+   "degree": 4,
+   "addr": 48,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71667,
+    10.33262
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Tannachstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Heiligkreuz (8 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Heiligkreuz",
+   "hw": "unclassified",
+   "len": 1946,
+   "degree": 4,
+   "addr": 13,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.74238,
+    10.28184
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Isnyer Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Stiftallmey (18 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Stiftallmey",
+   "hw": "residential",
+   "len": 438,
+   "degree": 4,
+   "addr": 31,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71571,
+    10.28834
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Beim Floßerhäusle",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf der Halde (32 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 418,
+   "degree": 5,
+   "addr": 16,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73992,
+    10.30861
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Haldenweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf der Halde (32 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf der Halde",
+   "hw": "residential",
+   "len": 410,
+   "degree": 3,
+   "addr": 58,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.74088,
+    10.30059
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Spickelstraße",
+   "stage": "zentrum",
+   "why": "622 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 262,
+   "degree": 5,
+   "addr": 14,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72844,
+    10.32531
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Tiefenbacher Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ludwigshöhe (28 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ludwigshöhe",
+   "hw": "residential",
+   "len": 1104,
+   "degree": 4,
+   "addr": 25,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71907,
+    10.33192
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Hinterbacher Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Neuhausen (16 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Neuhausen",
+   "hw": "residential",
+   "len": 497,
+   "degree": 4,
+   "addr": 21,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7613,
+    10.29244
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Daimlerstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ursulasried (10 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ursulasried",
+   "hw": "residential",
+   "len": 1328,
+   "degree": 4,
+   "addr": 21,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75934,
+    10.32356
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Neuhausen",
+   "stage": "stadtteil",
+   "why": "Ortsteil Neuhausen (16 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Neuhausen",
+   "hw": "unclassified",
+   "len": 227,
+   "degree": 3,
+   "addr": 19,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75237,
+    10.29015
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "An der Schmiede",
+   "stage": "stadtteil",
+   "why": "Ortsteil Neuhausen (16 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Neuhausen",
+   "hw": "living_street",
+   "len": 508,
+   "degree": 3,
+   "addr": 61,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75097,
+    10.29143
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Brennergasse",
+   "stage": "zentrum",
+   "why": "508 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "living_street",
+   "len": 259,
+   "degree": 5,
+   "addr": 15,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7235,
+    10.32307
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Johann-Abt-Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ursulasried (10 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Ursulasried",
+   "hw": "tertiary",
+   "len": 341,
+   "degree": 3,
+   "addr": 2,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75311,
+    10.32707
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Ahornhöhe",
+   "stage": "zentrum",
+   "why": "672 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 528,
+   "degree": 3,
+   "addr": 29,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72985,
+    10.32487
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Henkelstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Lenzfried (20 Straßen)",
+   "tier": 1,
+   "notes": [],
+   "district": "Lenzfried",
+   "hw": "residential",
+   "len": 285,
+   "degree": 3,
+   "addr": 24,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7308,
+    10.33872
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "An der Stadtmauer",
+   "stage": "zentrum",
+   "why": "240 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 205,
+   "degree": 4,
+   "addr": 9,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72436,
+    10.31916
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Eberhardstraße",
+   "stage": "zentrum",
+   "why": "687 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 298,
+   "degree": 4,
+   "addr": 9,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72623,
+    10.30847
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Linggstraße",
+   "stage": "zentrum",
+   "why": "299 m zum Rathausplatz",
+   "tier": 1,
+   "notes": [],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 243,
+   "degree": 4,
+   "addr": 4,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72548,
+    10.31382
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Haubensteigweg",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 2,
+   "notes": [
+    "2 getrennte Teilstücke"
+   ],
+   "district": "Thingers",
+   "hw": "residential",
+   "len": 1092,
+   "degree": 9,
+   "addr": 40,
+   "poiStrong": 8,
+   "segments": 2,
+   "ambiguous": true,
+   "centroid": [
+    47.72589,
+    10.29934
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Klinik",
+     "n": "Josefinum KJF Fachklinik"
+    }
+   ]
+  },
+  {
+   "name": "Sankt-Mang-Platz",
+   "stage": "anker",
+   "why": "12 Landmarken",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 158,
+   "degree": 4,
+   "addr": 15,
+   "poiStrong": 12,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.72506,
+    10.31937
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Museum",
+     "n": "Erasmuskapelle"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Mang"
+    }
+   ]
+  },
+  {
+   "name": "Freudenberg",
+   "stage": "anker",
+   "why": "8 Landmarken",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "tertiary",
+   "len": 158,
+   "degree": 6,
+   "addr": 3,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7241,
+    10.31671
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Museum",
+     "n": "Underground art project U1"
+    }
+   ]
+  },
+  {
+   "name": "Laubener Straße",
+   "stage": "anker",
+   "why": "7 Landmarken",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Neuhausen",
+   "hw": "tertiary",
+   "len": 649,
+   "degree": 2,
+   "addr": 35,
+   "poiStrong": 7,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76527,
+    10.2981
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum"
+    }
+   ]
+  },
+  {
+   "name": "Theodorplatz",
+   "stage": "anker",
+   "why": "10 Landmarken",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Sankt Mang",
+   "hw": "residential",
+   "len": 250,
+   "degree": 2,
+   "addr": 22,
+   "poiStrong": 10,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70901,
+    10.32518
+   ],
+   "landmarks": [
+    {
+     "w": 10,
+     "t": "Bahnhof",
+     "n": "St. Mang"
+    }
+   ]
+  },
+  {
+   "name": "Am Königsplatz",
+   "stage": "anker",
+   "why": "11 Landmarken",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 157,
+   "degree": 3,
+   "addr": 3,
+   "poiStrong": 11,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72474,
+    10.31196
+   ],
+   "landmarks": [
+    {
+     "w": 6,
+     "t": "Tiefgarage",
+     "n": "Tiefgarage Königsplatz"
+    },
+    {
+     "w": 5,
+     "t": "Marktplatz",
+     "n": "Wochenmarkt Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Landwehrstraße",
+   "stage": "zentrum",
+   "why": "613 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 151,
+   "degree": 3,
+   "addr": 6,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72937,
+    10.31088
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Museum",
+     "n": "Marstall Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Fischerösch",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 284,
+   "degree": 2,
+   "addr": 11,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71623,
+    10.31394
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Hochschule",
+     "n": "Schülerlabor FÖ"
+    }
+   ]
+  },
+  {
+   "name": "Bahnhofplatz",
+   "stage": "stadtteil",
+   "why": "Ortsteil Franzosenbauer (20 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Franzosenbauer",
+   "hw": "residential",
+   "len": 953,
+   "degree": 2,
+   "addr": 2,
+   "poiStrong": 10,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71227,
+    10.3153
+   ],
+   "landmarks": [
+    {
+     "w": 10,
+     "t": "Bahnhof",
+     "n": "Hauptbahnhof"
+    }
+   ]
+  },
+  {
+   "name": "Hofgartenstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 193,
+   "degree": 2,
+   "addr": 0,
+   "poiStrong": 8,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72863,
+    10.31377
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Museum",
+     "n": "Hofgartensaal (Ausstellungen)"
+    }
+   ]
+  },
+  {
+   "name": "Wettmannsberger Weg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Lenzfried (20 Straßen)",
+   "tier": 2,
+   "notes": [
+    "2 getrennte Teilstücke"
+   ],
+   "district": "Lenzfried",
+   "hw": "unclassified",
+   "len": 954,
+   "degree": 4,
+   "addr": 12,
+   "poiStrong": 3,
+   "segments": 2,
+   "ambiguous": true,
+   "centroid": [
+    47.73182,
+    10.34024
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "EDEKA Abröll"
+    }
+   ]
+  },
+  {
+   "name": "Dreifaltigkeitsweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Franzosenbauer (20 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Franzosenbauer",
+   "hw": "residential",
+   "len": 369,
+   "degree": 2,
+   "addr": 20,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71011,
+    10.29828
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Dreifaltigkeit"
+    }
+   ]
+  },
+  {
+   "name": "Residenzplatz",
+   "stage": "zentrum",
+   "why": "369 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 191,
+   "degree": 6,
+   "addr": 4,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72761,
+    10.31314
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Sehenswürdigkeit",
+     "n": "Stadtmodell Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Hochbrunnenweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Lenzfried (20 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Lenzfried",
+   "hw": "residential",
+   "len": 203,
+   "degree": 2,
+   "addr": 12,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72465,
+    10.33155
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Matthäuskirche"
+    }
+   ]
+  },
+  {
+   "name": "An der Malstatt",
+   "stage": "stadtteil",
+   "why": "Ortsteil Leubas (14 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Leubas",
+   "hw": "unclassified",
+   "len": 635,
+   "degree": 2,
+   "addr": 22,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76614,
+    10.33282
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Feuerwehr",
+     "n": "Freiwillige Feuerwehr Kempten - Leubas – Löschgruppe 14"
+    }
+   ]
+  },
+  {
+   "name": "Reinhartser Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 843,
+   "degree": 2,
+   "addr": 28,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73762,
+    10.3312
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "Rainbow Rocket Boulders"
+    }
+   ]
+  },
+  {
+   "name": "Heinrichgasse",
+   "stage": "zentrum",
+   "why": "32 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 153,
+   "degree": 3,
+   "addr": 8,
+   "poiStrong": 3,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.7265,
+    10.31789
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Katjas Gschmackeria"
+    }
+   ]
+  },
+  {
+   "name": "Leupratsried",
+   "stage": "stadtteil",
+   "why": "Ortsteil Leubas (14 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Leubas",
+   "hw": "residential",
+   "len": 442,
+   "degree": 1,
+   "addr": 19,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76317,
+    10.34183
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche"
+    }
+   ]
+  },
+  {
+   "name": "Weißholzstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Eich (22 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Eich",
+   "hw": "residential",
+   "len": 271,
+   "degree": 2,
+   "addr": 15,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.69969,
+    10.31577
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "SV 29 Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Sommers",
+   "stage": "stadtteil",
+   "why": "Ortsteil Leubas (14 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Leubas",
+   "hw": "unclassified",
+   "len": 348,
+   "degree": 1,
+   "addr": 5,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75649,
+    10.36359
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche"
+    }
+   ]
+  },
+  {
+   "name": "Ulmer Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 683,
+   "degree": 2,
+   "addr": 10,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73316,
+    10.32935
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Norma"
+    }
+   ]
+  },
+  {
+   "name": "Heinrich-Findelkind-Weg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Franzosenbauer (20 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Franzosenbauer",
+   "hw": "residential",
+   "len": 200,
+   "degree": 1,
+   "addr": 2,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71486,
+    10.31853
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Hicret-Moschee"
+    }
+   ]
+  },
+  {
+   "name": "Obere Eicher Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Eich (22 Straßen)",
+   "tier": 2,
+   "notes": [
+    "verwechselbar mit Untere Eicher Straße"
+   ],
+   "district": "Eich",
+   "hw": "tertiary",
+   "len": 1229,
+   "degree": 7,
+   "addr": 23,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70452,
+    10.31546
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Keselstraße",
+   "stage": "rueckgrat",
+   "why": "9 Kreuzungen, 42 Adressen",
+   "tier": 2,
+   "notes": [
+    "verwechselbar mit Dieselstraße"
+   ],
+   "district": "Ludwigshöhe",
+   "hw": "residential",
+   "len": 717,
+   "degree": 9,
+   "addr": 42,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71816,
+    10.32086
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Am Göhlenbach",
+   "stage": "stadtteil",
+   "why": "Ortsteil Haubenschloß (72 Straßen)",
+   "tier": 2,
+   "notes": [
+    "2 getrennte Teilstücke"
+   ],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 1178,
+   "degree": 6,
+   "addr": 58,
+   "poiStrong": 0,
+   "segments": 2,
+   "ambiguous": true,
+   "centroid": [
+    47.72151,
+    10.29692
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Heisinger Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Leubas (14 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Leubas",
+   "hw": "tertiary",
+   "len": 823,
+   "degree": 2,
+   "addr": 50,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76222,
+    10.33016
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Kürnacher Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Rothkreuz (7 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Rothkreuz",
+   "hw": "secondary",
+   "len": 1208,
+   "degree": 1,
+   "addr": 24,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70833,
+    10.2649
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Kirchenweg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Lenzfried (20 Straßen)",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Lenzfried",
+   "hw": "residential",
+   "len": 198,
+   "degree": 4,
+   "addr": 30,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72426,
+    10.33576
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Bachtelmühlstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ludwigshöhe (28 Straßen)",
+   "tier": 2,
+   "notes": [
+    "2 getrennte Teilstücke"
+   ],
+   "district": "Ludwigshöhe",
+   "hw": "unclassified",
+   "len": 496,
+   "degree": 3,
+   "addr": 19,
+   "poiStrong": 0,
+   "segments": 2,
+   "ambiguous": true,
+   "centroid": [
+    47.72111,
+    10.34211
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Sibylla-Merian-Weg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Neuhausen (16 Straßen)",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Neuhausen",
+   "hw": "living_street",
+   "len": 187,
+   "degree": 4,
+   "addr": 26,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76119,
+    10.29225
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Wartenseestraße",
+   "stage": "zentrum",
+   "why": "674 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 136,
+   "degree": 6,
+   "addr": 5,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72848,
+    10.30927
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Schwedenstraße",
+   "stage": "zentrum",
+   "why": "667 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 176,
+   "degree": 3,
+   "addr": 28,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72089,
+    10.32162
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Bäckerstraße",
+   "stage": "zentrum",
+   "why": "292 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 159,
+   "degree": 3,
+   "addr": 28,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72489,
+    10.32098
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Holbeinstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Lenzfried (20 Straßen)",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Lenzfried",
+   "hw": "residential",
+   "len": 167,
+   "degree": 7,
+   "addr": 1,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7307,
+    10.3427
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Ringstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Heiligkreuz (8 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Heiligkreuz",
+   "hw": "residential",
+   "len": 367,
+   "degree": 1,
+   "addr": 145,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75193,
+    10.28305
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Jenischstraße",
+   "stage": "zentrum",
+   "why": "606 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 162,
+   "degree": 3,
+   "addr": 12,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72139,
+    10.32129
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Vogtstraße",
+   "stage": "zentrum",
+   "why": "107 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 173,
+   "degree": 3,
+   "addr": 12,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7253,
+    10.31775
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Auf'm Plätzle",
+   "stage": "zentrum",
+   "why": "278 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 125,
+   "degree": 4,
+   "addr": 5,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72598,
+    10.31395
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Sankt Gallener Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Rothkreuz (7 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Rothkreuz",
+   "hw": "residential",
+   "len": 476,
+   "degree": 2,
+   "addr": 31,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71192,
+    10.27852
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Dornstraße",
+   "stage": "zentrum",
+   "why": "660 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 156,
+   "degree": 3,
+   "addr": 11,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72093,
+    10.32154
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Im Rothkreuz",
+   "stage": "stadtteil",
+   "why": "Ortsteil Rothkreuz (7 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Rothkreuz",
+   "hw": "unclassified",
+   "len": 797,
+   "degree": 2,
+   "addr": 11,
+   "poiStrong": 0,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.71099,
+    10.27671
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "In der Brandstatt",
+   "stage": "zentrum",
+   "why": "183 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "living_street",
+   "len": 177,
+   "degree": 3,
+   "addr": 12,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72711,
+    10.31556
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Sandstraße",
+   "stage": "zentrum",
+   "why": "590 m zum Rathausplatz",
+   "tier": 2,
+   "notes": [
+    "sehr kurz"
+   ],
+   "district": "Haubenschloß",
+   "hw": "residential",
+   "len": 196,
+   "degree": 3,
+   "addr": 7,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7245,
+    10.31021
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Binzenrieder Weg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Ursulasried (10 Straßen)",
+   "tier": 2,
+   "notes": [
+    "abgelegen"
+   ],
+   "district": "Ursulasried",
+   "hw": "residential",
+   "len": 213,
+   "degree": 1,
+   "addr": 18,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75271,
+    10.32068
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Schumacherring",
+   "stage": "anker",
+   "why": "30 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Ludwigshöhe",
+   "hw": "primary",
+   "len": 7702,
+   "degree": 19,
+   "addr": 85,
+   "poiStrong": 30,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72123,
+    10.32618
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Theater"
+    },
+    {
+     "w": 6,
+     "t": "Tiefgarage"
+    },
+    {
+     "w": 6,
+     "t": "Tiefgarage"
+    },
+    {
+     "w": 6,
+     "t": "Parkhaus"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Ulrich"
+    }
+   ]
+  },
+  {
+   "name": "Memminger Straße",
+   "stage": "anker",
+   "why": "25 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Auf der Halde",
+   "hw": "secondary",
+   "len": 3454,
+   "degree": 30,
+   "addr": 96,
+   "poiStrong": 25,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.73967,
+    10.30613
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Museum",
+     "n": "Kunsthalle Kempten"
+    },
+    {
+     "w": 6,
+     "t": "Stadion",
+     "n": "Eisstadion Kempten"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Michael"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Kempten Süleymaniye Moschee - Integrations-und Bildungsverein in Kempten e.V"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "EDEKA Immler"
+    }
+   ]
+  },
+  {
+   "name": "Bahnhofstraße",
+   "stage": "anker",
+   "why": "23 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Haubenschloß",
+   "hw": "primary",
+   "len": 3453,
+   "degree": 21,
+   "addr": 210,
+   "poiStrong": 23,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71546,
+    10.31434
+   ],
+   "landmarks": [
+    {
+     "w": 8,
+     "t": "Hochschule",
+     "n": "Hochschule Kempten Gebäude V"
+    },
+    {
+     "w": 6,
+     "t": "Einkaufszentrum",
+     "n": "TK Maxx"
+    },
+    {
+     "w": 6,
+     "t": "Tiefgarage",
+     "n": "Parkgarage der Hochschule"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "REWE"
+    }
+   ]
+  },
+  {
+   "name": "Adenauerring",
+   "stage": "anker",
+   "why": "19 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Thingers",
+   "hw": "primary",
+   "len": 7682,
+   "degree": 17,
+   "addr": 33,
+   "poiStrong": 19,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.73088,
+    10.30927
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Besenkapelle"
+    },
+    {
+     "w": 4,
+     "t": "Polizei",
+     "n": "Polizeiverwaltungsamt"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Kappelle der Maria-Ward-Schule Kempten"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Marienkapelle"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "Physiotherm Beratungscenter Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Lindauer Straße",
+   "stage": "anker",
+   "why": "14 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Haubenschloß",
+   "hw": "secondary",
+   "len": 3724,
+   "degree": 26,
+   "addr": 128,
+   "poiStrong": 14,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.71691,
+    10.29544
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Franziskus"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Kirche Maria von Magdala"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum",
+     "n": "f+p Gesund Bewegen"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Lidl"
+    }
+   ]
+  },
+  {
+   "name": "Lenzfrieder Straße",
+   "stage": "anker",
+   "why": "15 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Lenzfried",
+   "hw": "tertiary",
+   "len": 3489,
+   "degree": 18,
+   "addr": 56,
+   "poiStrong": 15,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72801,
+    10.33959
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Kapelle St. Anna (Lenzfried)"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Kloster Lenzfried"
+    },
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Magnus"
+    },
+    {
+     "w": 3,
+     "t": "Feuerwehr",
+     "n": "Freiwillige Feuerwehr Lenzfried"
+    }
+   ]
+  },
+  {
+   "name": "Heiligkreuzer Straße",
+   "stage": "anker",
+   "why": "10 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Auf der Halde",
+   "hw": "unclassified",
+   "len": 2582,
+   "degree": 19,
+   "addr": 56,
+   "poiStrong": 10,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.7428,
+    10.29085
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Heilig Kreuz"
+    },
+    {
+     "w": 3,
+     "t": "Supermarkt",
+     "n": "Netto"
+    },
+    {
+     "w": 3,
+     "t": "Sportzentrum"
+    }
+   ]
+  },
+  {
+   "name": "Mariaberger Straße",
+   "stage": "anker",
+   "why": "4 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Thingers",
+   "hw": "unclassified",
+   "len": 4878,
+   "degree": 15,
+   "addr": 75,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.72695,
+    10.28237
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Mariä Heimsuchung"
+    }
+   ]
+  },
+  {
+   "name": "Wiggensbacher Straße",
+   "stage": "anker",
+   "why": "3 Landmarken",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Heiligkreuz",
+   "hw": "tertiary",
+   "len": 2600,
+   "degree": 9,
+   "addr": 18,
+   "poiStrong": 3,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75559,
+    10.27916
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Feuerwehr",
+     "n": "Freiwillige Feuerwehr Sankt Lorenz e.V."
+    }
+   ]
+  },
+  {
+   "name": "Weidacher Weg",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 3,
+   "notes": [
+    "abgelegen",
+    "2 getrennte Teilstücke"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "residential",
+   "len": 786,
+   "degree": 2,
+   "addr": 7,
+   "poiStrong": 6,
+   "segments": 2,
+   "ambiguous": true,
+   "centroid": [
+    47.7374,
+    10.31521
+   ],
+   "landmarks": [
+    {
+     "w": 3,
+     "t": "Feuerwehr",
+     "n": "Freiwillige Feuerwehr Kempten – Hauptwache"
+    },
+    {
+     "w": 3,
+     "t": "Feuerwehr",
+     "n": "Feuerwehrhof Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Am Rotschlößle",
+   "stage": "stadtteil",
+   "why": "Ortsteil Sankt Mang (28 Straßen)",
+   "tier": 3,
+   "notes": [
+    "sehr kurz",
+    "abgelegen"
+   ],
+   "district": "Sankt Mang",
+   "hw": "residential",
+   "len": 186,
+   "degree": 1,
+   "addr": 10,
+   "poiStrong": 4,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.71334,
+    10.33027
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Bibliothek",
+     "n": "Stadtteilbücherei St. Mang"
+    }
+   ]
+  },
+  {
+   "name": "Altusrieder Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Neuhausen (16 Straßen)",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Neuhausen",
+   "hw": "secondary",
+   "len": 3373,
+   "degree": 6,
+   "addr": 14,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76734,
+    10.29045
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Heussring",
+   "stage": "rueckgrat",
+   "why": "10 Kreuzungen, 0 Adressen",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Franzosenbauer",
+   "hw": "primary",
+   "len": 3755,
+   "degree": 10,
+   "addr": 0,
+   "poiStrong": 0,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.71139,
+    10.30211
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Stephanstraße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Auf dem Lindenberg (70 Straßen)",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "primary",
+   "len": 2115,
+   "degree": 5,
+   "addr": 0,
+   "poiStrong": 0,
+   "segments": 2,
+   "ambiguous": false,
+   "centroid": [
+    47.73644,
+    10.3307
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Leupolzer Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Leubas (14 Straßen)",
+   "tier": 3,
+   "notes": [
+    "sehr lang"
+   ],
+   "district": "Leubas",
+   "hw": "unclassified",
+   "len": 3198,
+   "degree": 6,
+   "addr": 11,
+   "poiStrong": 0,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.74735,
+    10.34944
+   ],
+   "landmarks": []
+  },
+  {
+   "name": "Kaufbeurer Straße",
+   "stage": "anker",
+   "why": "4 Landmarken",
+   "tier": 4,
+   "notes": [
+    "sehr lang",
+    "3 getrennte Teilstücke"
+   ],
+   "district": "Auf dem Lindenberg",
+   "hw": "secondary",
+   "len": 5700,
+   "degree": 8,
+   "addr": 40,
+   "poiStrong": 4,
+   "segments": 3,
+   "ambiguous": true,
+   "centroid": [
+    47.72987,
+    10.32326
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Keck-Kapelle"
+    }
+   ]
+  },
+  {
+   "name": "Dieselstraße",
+   "stage": "anker",
+   "why": "4 Landmarken",
+   "tier": 4,
+   "notes": [
+    "sehr lang",
+    "verwechselbar mit Keselstraße"
+   ],
+   "district": "Ursulasried",
+   "hw": "unclassified",
+   "len": 2607,
+   "degree": 7,
+   "addr": 41,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.75554,
+    10.31887
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Sankt Ursula"
+    }
+   ]
+  },
+  {
+   "name": "Untere Eicher Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Eich (22 Straßen)",
+   "tier": 4,
+   "notes": [
+    "sehr kurz",
+    "abgelegen",
+    "verwechselbar mit Obere Eicher Straße"
+   ],
+   "district": "Eich",
+   "hw": "residential",
+   "len": 187,
+   "degree": 2,
+   "addr": 8,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.70967,
+    10.32029
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche",
+     "n": "Evangelisch Freikirchliche Gemeinde Kempten"
+    }
+   ]
+  },
+  {
+   "name": "Hohenrader Straße",
+   "stage": "stadtteil",
+   "why": "Ortsteil Heiligkreuz (8 Straßen)",
+   "tier": 4,
+   "notes": [
+    "sehr lang",
+    "abgelegen"
+   ],
+   "district": "Heiligkreuz",
+   "hw": "tertiary",
+   "len": 2697,
+   "degree": 1,
+   "addr": 0,
+   "poiStrong": 4,
+   "segments": 1,
+   "ambiguous": false,
+   "centroid": [
+    47.76192,
+    10.2522
+   ],
+   "landmarks": [
+    {
+     "w": 4,
+     "t": "Kirche"
+    }
+   ]
+  }
+ ]
+}

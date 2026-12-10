@@ -1,0 +1,12233 @@
+[
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Schumacherring",
+  "hw": "primary",
+  "len": 7702,
+  "degree": 19,
+  "addr": 85,
+  "poiStrong": 30,
+  "poiAll": 47.1,
+  "scoreB": 12.7,
+  "centroid": [
+   47.72123,
+   10.32618
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Theater"
+   },
+   {
+    "w": 6,
+    "t": "Tiefgarage"
+   },
+   {
+    "w": 6,
+    "t": "Tiefgarage"
+   },
+   {
+    "w": 6,
+    "t": "Parkhaus"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Ulrich"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Memminger Straße",
+  "hw": "secondary",
+  "len": 3454,
+  "degree": 30,
+  "addr": 96,
+  "poiStrong": 25,
+  "poiAll": 45.8,
+  "scoreB": 12.573,
+  "centroid": [
+   47.73967,
+   10.30613
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Museum",
+    "n": "Kunsthalle Kempten"
+   },
+   {
+    "w": 6,
+    "t": "Stadion",
+    "n": "Eisstadion Kempten"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Michael"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Kempten Süleymaniye Moschee - Integrations-und Bildungsverein in Kempten e.V"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "EDEKA Immler"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Bahnhofstraße",
+  "hw": "primary",
+  "len": 3453,
+  "degree": 21,
+  "addr": 210,
+  "poiStrong": 23,
+  "poiAll": 56.599999999999994,
+  "scoreB": 12.553,
+  "centroid": [
+   47.71546,
+   10.31434
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Hochschule",
+    "n": "Hochschule Kempten Gebäude V"
+   },
+   {
+    "w": 6,
+    "t": "Einkaufszentrum",
+    "n": "TK Maxx"
+   },
+   {
+    "w": 6,
+    "t": "Tiefgarage",
+    "n": "Parkgarage der Hochschule"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "REWE"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Adenauerring",
+  "hw": "primary",
+  "len": 7682,
+  "degree": 17,
+  "addr": 33,
+  "poiStrong": 19,
+  "poiAll": 69.29999999999998,
+  "scoreB": 11.44,
+  "centroid": [
+   47.73088,
+   10.30927
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Besenkapelle"
+   },
+   {
+    "w": 4,
+    "t": "Polizei",
+    "n": "Polizeiverwaltungsamt"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Kappelle der Maria-Ward-Schule Kempten"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Marienkapelle"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Physiotherm Beratungscenter Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Lindauer Straße",
+  "hw": "secondary",
+  "len": 3724,
+  "degree": 26,
+  "addr": 128,
+  "poiStrong": 14,
+  "poiAll": 43.900000000000006,
+  "scoreB": 11.42,
+  "centroid": [
+   47.71691,
+   10.29544
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Franziskus"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Kirche Maria von Magdala"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "f+p Gesund Bewegen"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Lidl"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Immenstädter Straße",
+  "hw": "tertiary",
+  "len": 1757,
+  "degree": 16,
+  "addr": 79,
+  "poiStrong": 16,
+  "poiAll": 20.8,
+  "scoreB": 10.814,
+  "centroid": [
+   47.71582,
+   10.31163
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Christliche Gemeinde"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Anton"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Neuapostolische Kirche"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Adventgemeinde Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Lenzfrieder Straße",
+  "hw": "tertiary",
+  "len": 3489,
+  "degree": 18,
+  "addr": 56,
+  "poiStrong": 15,
+  "poiAll": 28.6,
+  "scoreB": 10.703,
+  "centroid": [
+   47.72801,
+   10.33959
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Kapelle St. Anna (Lenzfried)"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Kloster Lenzfried"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Magnus"
+   },
+   {
+    "w": 3,
+    "t": "Feuerwehr",
+    "n": "Freiwillige Feuerwehr Lenzfried"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Kotterner Straße",
+  "hw": "tertiary",
+  "len": 990,
+  "degree": 9,
+  "addr": 28,
+  "poiStrong": 23,
+  "poiAll": 50.5,
+  "scoreB": 10.669,
+  "centroid": [
+   47.71787,
+   10.31876
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Theater",
+    "n": "BigBox"
+   },
+   {
+    "w": 6,
+    "t": "Tiefgarage"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Thai Hoang Asian Supermarkt"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "PurNatur - Naturkostladen und Bistro"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Netto Marken-Discount"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Rottachstraße",
+  "hw": "secondary",
+  "len": 1867,
+  "degree": 10,
+  "addr": 42,
+  "poiStrong": 17,
+  "poiAll": 25.8,
+  "scoreB": 10.557,
+  "centroid": [
+   47.73366,
+   10.31364
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Parkhaus"
+   },
+   {
+    "w": 4,
+    "t": "Polizei",
+    "n": "Verkehrspolizeiinspektion Kempten"
+   },
+   {
+    "w": 4,
+    "t": "Kirche"
+   },
+   {
+    "w": 3,
+    "t": "Sehenswürdigkeit",
+    "n": "Flüchtlingsbrunnen"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Königstraße",
+  "hw": "tertiary",
+  "len": 674,
+  "degree": 10,
+  "addr": 11,
+  "poiStrong": 18,
+  "poiAll": 37.60000000000001,
+  "scoreB": 10.032,
+  "centroid": [
+   47.72497,
+   10.31321
+  ],
+  "landmarks": [
+   {
+    "w": 10,
+    "t": "Bahnhof",
+    "n": "Zentrum"
+   },
+   {
+    "w": 8,
+    "t": "Kino",
+    "n": "Colosseum Center Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Aybühlweg",
+  "hw": "residential",
+  "len": 1360,
+  "degree": 9,
+  "addr": 63,
+  "poiStrong": 21,
+  "poiAll": 37.5,
+  "scoreB": 9.982,
+  "centroid": [
+   47.71707,
+   10.29375
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Freibad",
+    "n": "Cambomare Freibad"
+   },
+   {
+    "w": 6,
+    "t": "Freibad",
+    "n": "CamboMare Badewelt"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "NAR Supermarkt"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Sportivo Fit and More"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "DAV Kletterzentrum swoboda alpin"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Duracher Straße",
+  "hw": "secondary",
+  "len": 1065,
+  "degree": 10,
+  "addr": 133,
+  "poiStrong": 9,
+  "poiAll": 22.6,
+  "scoreB": 9.722,
+  "centroid": [
+   47.71179,
+   10.32945
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "NORMA"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Penny"
+   },
+   {
+    "w": 3,
+    "t": "Feuerwehr",
+    "n": "Feuerwehrgerätehaus St. Mang"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Ludwigstraße",
+  "hw": "secondary",
+  "len": 1990,
+  "degree": 14,
+  "addr": 105,
+  "poiStrong": 7,
+  "poiAll": 23.3,
+  "scoreB": 9.516,
+  "centroid": [
+   47.70823,
+   10.32419
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Mariä Himmelfahrt"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Lidl"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Heiligkreuzer Straße",
+  "hw": "unclassified",
+  "len": 2582,
+  "degree": 19,
+  "addr": 56,
+  "poiStrong": 10,
+  "poiAll": 18.6,
+  "scoreB": 9.504,
+  "centroid": [
+   47.7428,
+   10.29085
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Heilig Kreuz"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Netto"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Rathausplatz",
+  "hw": "living_street",
+  "len": 374,
+  "degree": 6,
+  "addr": 30,
+  "poiStrong": 23,
+  "poiAll": 40.7,
+  "scoreB": 9.482,
+  "centroid": [
+   47.72626,
+   10.31765
+  ],
+  "landmarks": [
+   {
+    "w": 10,
+    "t": "Rathaus",
+    "n": "Stadtverwaltung Kempten"
+   },
+   {
+    "w": 10,
+    "t": "Rathaus",
+    "n": "Rathaus Kempten"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Norma"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Füssener Straße",
+  "hw": "secondary",
+  "len": 1447,
+  "degree": 8,
+  "addr": 89,
+  "poiStrong": 7,
+  "poiAll": 14,
+  "scoreB": 8.956,
+  "centroid": [
+   47.71862,
+   10.32511
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Muhammediye Camii"
+   },
+   {
+    "w": 3,
+    "t": "Sehenswürdigkeit",
+    "n": "Stadtarchäologie Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Illerstraße",
+  "hw": "tertiary",
+  "len": 539,
+  "degree": 6,
+  "addr": 117,
+  "poiStrong": 8,
+  "poiAll": 11.9,
+  "scoreB": 8.772,
+  "centroid": [
+   47.72652,
+   10.31965
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Theater",
+    "n": "Stadttheater Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Leubaser Straße",
+  "hw": "secondary",
+  "len": 1055,
+  "degree": 8,
+  "addr": 21,
+  "poiStrong": 8,
+  "poiAll": 10.6,
+  "scoreB": 8.769,
+  "centroid": [
+   47.76444,
+   10.33505
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Maria Heimsuchung"
+   },
+   {
+    "w": 4,
+    "t": "Kirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Ursulasrieder Straße",
+  "hw": "unclassified",
+  "len": 870,
+  "degree": 5,
+  "addr": 18,
+  "poiStrong": 15,
+  "poiAll": 24.3,
+  "scoreB": 8.72,
+  "centroid": [
+   47.7518,
+   10.31898
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Einkaufszentrum",
+    "n": "Fenepark"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Reformhaus Merk"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Feneberg"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Aldi Süd"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Kronenstraße",
+  "hw": "residential",
+  "len": 742,
+  "degree": 14,
+  "addr": 34,
+  "poiStrong": 9,
+  "poiAll": 51.5,
+  "scoreB": 8.63,
+  "centroid": [
+   47.72681,
+   10.31647
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Parkhaus",
+    "n": "Am Rathaus"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Feneberg"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Bodmanstraße",
+  "hw": "residential",
+  "len": 725,
+  "degree": 11,
+  "addr": 50,
+  "poiStrong": 8,
+  "poiAll": 12.899999999999999,
+  "scoreB": 8.309,
+  "centroid": [
+   47.72519,
+   10.30898
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Hochschule",
+    "n": "Volkshochschule Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Hirnbeinstraße",
+  "hw": "residential",
+  "len": 320,
+  "degree": 4,
+  "addr": 12,
+  "poiStrong": 16,
+  "poiAll": 21.8,
+  "scoreB": 8.295,
+  "centroid": [
+   47.72248,
+   10.31385
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Parkhaus"
+   },
+   {
+    "w": 6,
+    "t": "Parkhaus"
+   },
+   {
+    "w": 4,
+    "t": "Polizei",
+    "n": "Kriminalpolizeiinspektion Kempten (Allgäu)"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Haubensteigweg",
+  "hw": "residential",
+  "len": 1092,
+  "degree": 9,
+  "addr": 40,
+  "poiStrong": 8,
+  "poiAll": 12.5,
+  "scoreB": 8.061,
+  "centroid": [
+   47.72589,
+   10.29934
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Klinik",
+    "n": "Josefinum KJF Fachklinik"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Poststraße",
+  "hw": "residential",
+  "len": 571,
+  "degree": 7,
+  "addr": 63,
+  "poiStrong": 8,
+  "poiAll": 25.200000000000003,
+  "scoreB": 7.972,
+  "centroid": [
+   47.72723,
+   10.30899
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Museum",
+    "n": "Kempten-Museum im Zumsteinhaus"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Sankt-Mang-Platz",
+  "hw": "residential",
+  "len": 158,
+  "degree": 4,
+  "addr": 15,
+  "poiStrong": 12,
+  "poiAll": 13.6,
+  "scoreB": 7.821,
+  "centroid": [
+   47.72506,
+   10.31937
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Museum",
+    "n": "Erasmuskapelle"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Mang"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Mariaberger Straße",
+  "hw": "unclassified",
+  "len": 4878,
+  "degree": 15,
+  "addr": 75,
+  "poiStrong": 4,
+  "poiAll": 9.7,
+  "scoreB": 7.791,
+  "centroid": [
+   47.72695,
+   10.28237
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Mariä Heimsuchung"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Kaufbeurer Straße",
+  "hw": "secondary",
+  "len": 5700,
+  "degree": 8,
+  "addr": 40,
+  "poiStrong": 4,
+  "poiAll": 27,
+  "scoreB": 7.78,
+  "centroid": [
+   47.72987,
+   10.32326
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Keck-Kapelle"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Freudenberg",
+  "hw": "tertiary",
+  "len": 158,
+  "degree": 6,
+  "addr": 3,
+  "poiStrong": 8,
+  "poiAll": 13.3,
+  "scoreB": 7.756,
+  "centroid": [
+   47.7241,
+   10.31671
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Museum",
+    "n": "Underground art project U1"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Brodkorbweg",
+  "hw": "residential",
+  "len": 786,
+  "degree": 11,
+  "addr": 42,
+  "poiStrong": 6,
+  "poiAll": 18.700000000000003,
+  "scoreB": 7.755,
+  "centroid": [
+   47.72923,
+   10.32737
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Kristall"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Vitalis"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Auf der Halde",
+  "hw": "residential",
+  "len": 902,
+  "degree": 4,
+  "addr": 60,
+  "poiStrong": 8,
+  "poiAll": 9,
+  "scoreB": 7.487,
+  "centroid": [
+   47.74143,
+   10.29745
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Hochschule",
+    "n": "Fachakademie für Sozialpädagogik"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Lotterbergstraße",
+  "hw": "residential",
+  "len": 1077,
+  "degree": 8,
+  "addr": 40,
+  "poiStrong": 6,
+  "poiAll": 12.1,
+  "scoreB": 7.453,
+  "centroid": [
+   47.73863,
+   10.30246
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Istanbul"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Feneberg"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Salzstraße",
+  "hw": "tertiary",
+  "len": 506,
+  "degree": 12,
+  "addr": 40,
+  "poiStrong": 3,
+  "poiAll": 25.700000000000003,
+  "scoreB": 7.452,
+  "centroid": [
+   47.72643,
+   10.31052
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Feneberg"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Auf der Breite",
+  "hw": "residential",
+  "len": 556,
+  "degree": 4,
+  "addr": 38,
+  "poiStrong": 8,
+  "poiAll": 10,
+  "scoreB": 7.353,
+  "centroid": [
+   47.73859,
+   10.31041
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Polizei",
+    "n": "Polizeipräsidium Schwaben Süd/West"
+   },
+   {
+    "w": 4,
+    "t": "Polizei",
+    "n": "Polizeiinspektion Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Laubener Straße",
+  "hw": "tertiary",
+  "len": 649,
+  "degree": 2,
+  "addr": 35,
+  "poiStrong": 7,
+  "poiAll": 9.9,
+  "scoreB": 7.333,
+  "centroid": [
+   47.76527,
+   10.2981
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Freudental",
+  "hw": "residential",
+  "len": 342,
+  "degree": 5,
+  "addr": 17,
+  "poiStrong": 8,
+  "poiAll": 18.3,
+  "scoreB": 7.303,
+  "centroid": [
+   47.72287,
+   10.31839
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Christi Himmelfahrt"
+   },
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Christi Himmelfahrt"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Hildegardplatz",
+  "hw": "residential",
+  "len": 205,
+  "degree": 6,
+  "addr": 5,
+  "poiStrong": 8,
+  "poiAll": 12.5,
+  "scoreB": 7.128,
+  "centroid": [
+   47.72806,
+   10.31109
+  ],
+  "landmarks": [
+   {
+    "w": 5,
+    "t": "Marktplatz",
+    "n": "Kemptener Wochenmarkt"
+   },
+   {
+    "w": 3,
+    "t": "Sehenswürdigkeit",
+    "n": "Pflanzbeet mit Bänken"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Theodorplatz",
+  "hw": "residential",
+  "len": 250,
+  "degree": 2,
+  "addr": 22,
+  "poiStrong": 10,
+  "poiAll": 12,
+  "scoreB": 7.085,
+  "centroid": [
+   47.70901,
+   10.32518
+  ],
+  "landmarks": [
+   {
+    "w": 10,
+    "t": "Bahnhof",
+    "n": "St. Mang"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Am Königsplatz",
+  "hw": "residential",
+  "len": 157,
+  "degree": 3,
+  "addr": 3,
+  "poiStrong": 11,
+  "poiAll": 13,
+  "scoreB": 7.022,
+  "centroid": [
+   47.72474,
+   10.31196
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Tiefgarage",
+    "n": "Tiefgarage Königsplatz"
+   },
+   {
+    "w": 5,
+    "t": "Marktplatz",
+    "n": "Wochenmarkt Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Heggener Straße",
+  "hw": "tertiary",
+  "len": 931,
+  "degree": 8,
+  "addr": 32,
+  "poiStrong": 3,
+  "poiAll": 6.8,
+  "scoreB": 7.019,
+  "centroid": [
+   47.70058,
+   10.31677
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Fußballplatz Eich"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Robert-Weixler-Straße",
+  "hw": "residential",
+  "len": 518,
+  "degree": 6,
+  "addr": 19,
+  "poiStrong": 6,
+  "poiAll": 12.7,
+  "scoreB": 6.986,
+  "centroid": [
+   47.73087,
+   10.30217
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Parkhaus"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Wiggensbacher Straße",
+  "hw": "tertiary",
+  "len": 2600,
+  "degree": 9,
+  "addr": 18,
+  "poiStrong": 3,
+  "poiAll": 3,
+  "scoreB": 6.959,
+  "centroid": [
+   47.75559,
+   10.27916
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Feuerwehr",
+    "n": "Freiwillige Feuerwehr Sankt Lorenz e.V."
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Dieselstraße",
+  "hw": "unclassified",
+  "len": 2607,
+  "degree": 7,
+  "addr": 41,
+  "poiStrong": 4,
+  "poiAll": 9.8,
+  "scoreB": 6.92,
+  "centroid": [
+   47.75554,
+   10.31887
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Ursula"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Görresweg",
+  "hw": "residential",
+  "len": 605,
+  "degree": 3,
+  "addr": 67,
+  "poiStrong": 6,
+  "poiAll": 6.3,
+  "scoreB": 6.794,
+  "centroid": [
+   47.72497,
+   10.32904
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Tiefgarage"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Eicher Straße",
+  "hw": "tertiary",
+  "len": 1039,
+  "degree": 4,
+  "addr": 21,
+  "poiStrong": 4,
+  "poiAll": 5.1,
+  "scoreB": 6.756,
+  "centroid": [
+   47.71362,
+   10.31998
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Polizei",
+    "n": "Bundespolizei"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Magnusstraße",
+  "hw": "residential",
+  "len": 758,
+  "degree": 12,
+  "addr": 46,
+  "poiStrong": 3,
+  "poiAll": 8.8,
+  "scoreB": 6.743,
+  "centroid": [
+   47.70815,
+   10.32694
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Rewe"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Im Allmey",
+  "hw": "residential",
+  "len": 915,
+  "degree": 5,
+  "addr": 13,
+  "poiStrong": 6,
+  "poiAll": 10.5,
+  "scoreB": 6.725,
+  "centroid": [
+   47.71185,
+   10.29306
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Feneberg"
+   },
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "V-MARKT"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Fürstenstraße",
+  "hw": "residential",
+  "len": 437,
+  "degree": 7,
+  "addr": 49,
+  "poiStrong": 4,
+  "poiAll": 8.8,
+  "scoreB": 6.722,
+  "centroid": [
+   47.73073,
+   10.30953
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Seelenkapelle"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Oberwanger Straße",
+  "hw": "residential",
+  "len": 632,
+  "degree": 4,
+  "addr": 24,
+  "poiStrong": 6,
+  "poiAll": 10,
+  "scoreB": 6.717,
+  "centroid": [
+   47.74107,
+   10.3048
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Norma"
+   },
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "BigBowl"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Leutkircher Straße",
+  "hw": "residential",
+  "len": 1134,
+  "degree": 10,
+  "addr": 63,
+  "poiStrong": 3,
+  "poiAll": 11.4,
+  "scoreB": 6.668,
+  "centroid": [
+   47.7156,
+   10.28575
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sehenswürdigkeit",
+    "n": "Kneipp-Anlage"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Westendstraße",
+  "hw": "residential",
+  "len": 685,
+  "degree": 10,
+  "addr": 56,
+  "poiStrong": 3,
+  "poiAll": 10,
+  "scoreB": 6.633,
+  "centroid": [
+   47.7261,
+   10.3066
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Sporthalle Westendstraße"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Landwehrstraße",
+  "hw": "residential",
+  "len": 151,
+  "degree": 3,
+  "addr": 6,
+  "poiStrong": 8,
+  "poiAll": 9.5,
+  "scoreB": 6.615,
+  "centroid": [
+   47.72937,
+   10.31088
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Museum",
+    "n": "Marstall Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Bussardweg",
+  "hw": "residential",
+  "len": 647,
+  "degree": 5,
+  "addr": 69,
+  "poiStrong": 4,
+  "poiAll": 6,
+  "scoreB": 6.535,
+  "centroid": [
+   47.73609,
+   10.29721
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Markuskirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Drosselweg",
+  "hw": "residential",
+  "len": 649,
+  "degree": 5,
+  "addr": 63,
+  "poiStrong": 4,
+  "poiAll": 6.5,
+  "scoreB": 6.508,
+  "centroid": [
+   47.73491,
+   10.29264
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Sankt Hedwig"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Fischerösch",
+  "hw": "residential",
+  "len": 284,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 8,
+  "poiAll": 9,
+  "scoreB": 6.489,
+  "centroid": [
+   47.71623,
+   10.31394
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Hochschule",
+    "n": "Schülerlabor FÖ"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Haubenschloßstraße",
+  "hw": "residential",
+  "len": 596,
+  "degree": 10,
+  "addr": 34,
+  "poiStrong": 3,
+  "poiAll": 10.8,
+  "scoreB": 6.487,
+  "centroid": [
+   47.71779,
+   10.31055
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "REWE"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Scheibenstraße",
+  "hw": "residential",
+  "len": 262,
+  "degree": 3,
+  "addr": 23,
+  "poiStrong": 6,
+  "poiAll": 19.7,
+  "scoreB": 6.482,
+  "centroid": [
+   47.72253,
+   10.31692
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Parkhaus"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Bahnhofplatz",
+  "hw": "residential",
+  "len": 953,
+  "degree": 2,
+  "addr": 2,
+  "poiStrong": 10,
+  "poiAll": 16.500000000000004,
+  "scoreB": 6.474,
+  "centroid": [
+   47.71227,
+   10.3153
+  ],
+  "landmarks": [
+   {
+    "w": 10,
+    "t": "Bahnhof",
+    "n": "Hauptbahnhof"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Augustinerstraße",
+  "hw": "unclassified",
+  "len": 648,
+  "degree": 5,
+  "addr": 15,
+  "poiStrong": 4,
+  "poiAll": 6.3,
+  "scoreB": 6.342,
+  "centroid": [
+   47.75066,
+   10.28645
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Bibliothek",
+    "n": "Bücherei Heiligkreuz"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Braut- und Bahrweg",
+  "hw": "residential",
+  "len": 478,
+  "degree": 6,
+  "addr": 13,
+  "poiStrong": 4,
+  "poiAll": 7,
+  "scoreB": 6.207,
+  "centroid": [
+   47.71813,
+   10.30266
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Johanneskirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Schwalbenweg",
+  "hw": "residential",
+  "len": 1327,
+  "degree": 5,
+  "addr": 89,
+  "poiStrong": 3,
+  "poiAll": 9.5,
+  "scoreB": 6.164,
+  "centroid": [
+   47.7372,
+   10.28787
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Mix Markt"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Alpenstraße",
+  "hw": "residential",
+  "len": 307,
+  "degree": 3,
+  "addr": 69,
+  "poiStrong": 4,
+  "poiAll": 8.5,
+  "scoreB": 6.13,
+  "centroid": [
+   47.72077,
+   10.31279
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Freie Evangelische Gemeinde"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Herbststraße",
+  "hw": "residential",
+  "len": 493,
+  "degree": 8,
+  "addr": 19,
+  "poiStrong": 3,
+  "poiAll": 4.8,
+  "scoreB": 6.119,
+  "centroid": [
+   47.72961,
+   10.30606
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Foodsaver"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Klostersteige",
+  "hw": "pedestrian",
+  "len": 247,
+  "degree": 7,
+  "addr": 24,
+  "poiStrong": 3,
+  "poiAll": 37.2,
+  "scoreB": 5.968,
+  "centroid": [
+   47.72669,
+   10.31481
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Feneberg"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Weidacher Weg",
+  "hw": "residential",
+  "len": 786,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 6,
+  "poiAll": 9.3,
+  "scoreB": 5.864,
+  "centroid": [
+   47.7374,
+   10.31521
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Feuerwehr",
+    "n": "Freiwillige Feuerwehr Kempten – Hauptwache"
+   },
+   {
+    "w": 3,
+    "t": "Feuerwehr",
+    "n": "Feuerwehrhof Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Hofgartenstraße",
+  "hw": "residential",
+  "len": 193,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 8,
+  "poiAll": 8,
+  "scoreB": 5.743,
+  "centroid": [
+   47.72863,
+   10.31377
+  ],
+  "landmarks": [
+   {
+    "w": 8,
+    "t": "Museum",
+    "n": "Hofgartensaal (Ausstellungen)"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Am Stadtpark",
+  "hw": "residential",
+  "len": 226,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 6,
+  "poiAll": 10.399999999999999,
+  "scoreB": 5.723,
+  "centroid": [
+   47.72679,
+   10.31111
+  ],
+  "landmarks": [
+   {
+    "w": 6,
+    "t": "Tiefgarage"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Feichtmayrstraße",
+  "hw": "residential",
+  "len": 623,
+  "degree": 4,
+  "addr": 35,
+  "poiStrong": 3,
+  "poiAll": 5.6,
+  "scoreB": 5.707,
+  "centroid": [
+   47.71395,
+   10.2907
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Feuerwehr",
+    "n": "Freiwillige Feuerwehr Kempten"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Wettmannsberger Weg",
+  "hw": "unclassified",
+  "len": 954,
+  "degree": 4,
+  "addr": 12,
+  "poiStrong": 3,
+  "poiAll": 10.6,
+  "scoreB": 5.652,
+  "centroid": [
+   47.73182,
+   10.34024
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "EDEKA Abröll"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Schelldorfer Straße",
+  "hw": "living_street",
+  "len": 352,
+  "degree": 4,
+  "addr": 38,
+  "poiStrong": 3,
+  "poiAll": 4,
+  "scoreB": 5.631,
+  "centroid": [
+   47.7138,
+   10.33086
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Feneberg"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Friesstraße",
+  "hw": "residential",
+  "len": 118,
+  "degree": 4,
+  "addr": 5,
+  "poiStrong": 4,
+  "poiAll": 5.8,
+  "scoreB": 5.616,
+  "centroid": [
+   47.7015,
+   10.32238
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Neuapostolische Kirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Dreifaltigkeitsweg",
+  "hw": "residential",
+  "len": 369,
+  "degree": 2,
+  "addr": 20,
+  "poiStrong": 4,
+  "poiAll": 4.8,
+  "scoreB": 5.481,
+  "centroid": [
+   47.71011,
+   10.29828
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Dreifaltigkeit"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Stadtbadstraße",
+  "hw": "residential",
+  "len": 853,
+  "degree": 3,
+  "addr": 33,
+  "poiStrong": 3,
+  "poiAll": 4.5,
+  "scoreB": 5.467,
+  "centroid": [
+   47.72144,
+   10.29496
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Tennis-Club Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Residenzplatz",
+  "hw": "residential",
+  "len": 191,
+  "degree": 6,
+  "addr": 4,
+  "poiStrong": 3,
+  "poiAll": 11.5,
+  "scoreB": 5.451,
+  "centroid": [
+   47.72761,
+   10.31314
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sehenswürdigkeit",
+    "n": "Stadtmodell Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Hochbrunnenweg",
+  "hw": "residential",
+  "len": 203,
+  "degree": 2,
+  "addr": 12,
+  "poiStrong": 4,
+  "poiAll": 4,
+  "scoreB": 5.337,
+  "centroid": [
+   47.72465,
+   10.33155
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Matthäuskirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "An der Malstatt",
+  "hw": "unclassified",
+  "len": 635,
+  "degree": 2,
+  "addr": 22,
+  "poiStrong": 3,
+  "poiAll": 3,
+  "scoreB": 5.312,
+  "centroid": [
+   47.76614,
+   10.33282
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Feuerwehr",
+    "n": "Freiwillige Feuerwehr Kempten - Leubas – Löschgruppe 14"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Untere Eicher Straße",
+  "hw": "residential",
+  "len": 187,
+  "degree": 2,
+  "addr": 8,
+  "poiStrong": 4,
+  "poiAll": 7,
+  "scoreB": 5.227,
+  "centroid": [
+   47.70967,
+   10.32029
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Evangelisch Freikirchliche Gemeinde Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Reinhartser Straße",
+  "hw": "residential",
+  "len": 843,
+  "degree": 2,
+  "addr": 28,
+  "poiStrong": 3,
+  "poiAll": 5,
+  "scoreB": 5.131,
+  "centroid": [
+   47.73762,
+   10.3312
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Rainbow Rocket Boulders"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Heinrichgasse",
+  "hw": "residential",
+  "len": 153,
+  "degree": 3,
+  "addr": 8,
+  "poiStrong": 3,
+  "poiAll": 6.5,
+  "scoreB": 5.068,
+  "centroid": [
+   47.7265,
+   10.31789
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Katjas Gschmackeria"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Leupratsried",
+  "hw": "residential",
+  "len": 442,
+  "degree": 1,
+  "addr": 19,
+  "poiStrong": 4,
+  "poiAll": 4.3,
+  "scoreB": 5.061,
+  "centroid": [
+   47.76317,
+   10.34183
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Weißholzstraße",
+  "hw": "residential",
+  "len": 271,
+  "degree": 2,
+  "addr": 15,
+  "poiStrong": 3,
+  "poiAll": 4.5,
+  "scoreB": 4.953,
+  "centroid": [
+   47.69969,
+   10.31577
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "SV 29 Kempten"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Sommers",
+  "hw": "unclassified",
+  "len": 348,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 4,
+  "poiAll": 4.3,
+  "scoreB": 4.95,
+  "centroid": [
+   47.75649,
+   10.36359
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Hohenrader Straße",
+  "hw": "tertiary",
+  "len": 2697,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 4,
+  "poiAll": 4,
+  "scoreB": 4.912,
+  "centroid": [
+   47.76192,
+   10.2522
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Am Rotschlößle",
+  "hw": "residential",
+  "len": 186,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 4,
+  "poiAll": 4.5,
+  "scoreB": 4.881,
+  "centroid": [
+   47.71334,
+   10.33027
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Bibliothek",
+    "n": "Stadtteilbücherei St. Mang"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Ulmer Straße",
+  "hw": "residential",
+  "len": 683,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 3,
+  "poiAll": 10.8,
+  "scoreB": 4.841,
+  "centroid": [
+   47.73316,
+   10.32935
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Norma"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Franziskanerplatz",
+  "hw": "residential",
+  "len": 71,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 4,
+  "poiAll": 4,
+  "scoreB": 4.567,
+  "centroid": [
+   47.72731,
+   10.339
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Bibliothek",
+    "n": "Pfarrbücherei Sankt Magnus"
+   }
+  ]
+ },
+ {
+  "fair": true,
+  "ambiguous": false,
+  "name": "Heinrich-Findelkind-Weg",
+  "hw": "residential",
+  "len": 200,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 4,
+  "poiAll": 6,
+  "scoreB": 4.492,
+  "centroid": [
+   47.71486,
+   10.31853
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Hicret-Moschee"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Stiftsplatz",
+  "hw": "residential",
+  "len": 115,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 4,
+  "poiAll": 4.5,
+  "scoreB": 4.492,
+  "centroid": [
+   47.72889,
+   10.31086
+  ],
+  "landmarks": [
+   {
+    "w": 4,
+    "t": "Kirche",
+    "n": "Basilika St. Lorenz"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Burgstraße",
+  "hw": "tertiary",
+  "len": 408,
+  "degree": 9,
+  "addr": 34,
+  "poiStrong": 0,
+  "poiAll": 7.799999999999999,
+  "scoreB": 4.369,
+  "centroid": [
+   47.7253,
+   10.32321
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Moos",
+  "hw": "residential",
+  "len": 78,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 3,
+  "poiAll": 4.5,
+  "scoreB": 4.3,
+  "centroid": [
+   47.70662,
+   10.31205
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Supermarkt",
+    "n": "Aldi Süd"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beethovenstraße",
+  "hw": "tertiary",
+  "len": 357,
+  "degree": 9,
+  "addr": 16,
+  "poiStrong": 0,
+  "poiAll": 10.600000000000001,
+  "scoreB": 4.153,
+  "centroid": [
+   47.72422,
+   10.3139
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mozartstraße",
+  "hw": "tertiary",
+  "len": 459,
+  "degree": 9,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 7.3,
+  "scoreB": 4.134,
+  "centroid": [
+   47.72267,
+   10.3116
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ostbahnhofstraße",
+  "hw": "unclassified",
+  "len": 1027,
+  "degree": 10,
+  "addr": 50,
+  "poiStrong": 0,
+  "poiAll": 3.6,
+  "scoreB": 4.077,
+  "centroid": [
+   47.72956,
+   10.33376
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hanebergstraße",
+  "hw": "residential",
+  "len": 1201,
+  "degree": 14,
+  "addr": 37,
+  "poiStrong": 0,
+  "poiAll": 3.8,
+  "scoreB": 4.049,
+  "centroid": [
+   47.71275,
+   10.33465
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Obere Eicher Straße",
+  "hw": "tertiary",
+  "len": 1229,
+  "degree": 7,
+  "addr": 23,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 4.033,
+  "centroid": [
+   47.70452,
+   10.31546
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hermann-von-Barth-Straße",
+  "hw": "residential",
+  "len": 1050,
+  "degree": 15,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 1.1,
+  "scoreB": 4.033,
+  "centroid": [
+   47.7111,
+   10.30383
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Breslauer Straße",
+  "hw": "residential",
+  "len": 880,
+  "degree": 11,
+  "addr": 73,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 4.026,
+  "centroid": [
+   47.7158,
+   10.33455
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Altusrieder Straße",
+  "hw": "secondary",
+  "len": 3373,
+  "degree": 6,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0.8999999999999999,
+  "scoreB": 4.008,
+  "centroid": [
+   47.76734,
+   10.29045
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Moosers",
+  "hw": "unclassified",
+  "len": 77,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 3,
+  "poiAll": 3,
+  "scoreB": 3.966,
+  "centroid": [
+   47.70335,
+   10.27225
+  ],
+  "landmarks": [
+   {
+    "w": 3,
+    "t": "Sportzentrum",
+    "n": "Tennis Moosers"
+   }
+  ]
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Auf der Ludwigshöhe",
+  "hw": "residential",
+  "len": 1016,
+  "degree": 9,
+  "addr": 104,
+  "poiStrong": 0,
+  "poiAll": 1.9,
+  "scoreB": 3.949,
+  "centroid": [
+   47.71875,
+   10.33717
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Heussring",
+  "hw": "primary",
+  "len": 3755,
+  "degree": 10,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 3.898,
+  "centroid": [
+   47.71139,
+   10.30211
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Oberstdorfer Straße",
+  "hw": "primary",
+  "len": 1612,
+  "degree": 5,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 2.6,
+  "scoreB": 3.876,
+  "centroid": [
+   47.70414,
+   10.3124
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Alte Bleiche",
+  "hw": "unclassified",
+  "len": 442,
+  "degree": 10,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 3.69,
+  "centroid": [
+   47.72702,
+   10.33594
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Keselstraße",
+  "hw": "residential",
+  "len": 717,
+  "degree": 9,
+  "addr": 42,
+  "poiStrong": 0,
+  "poiAll": 1.6,
+  "scoreB": 3.681,
+  "centroid": [
+   47.71816,
+   10.32086
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Porschestraße",
+  "hw": "tertiary",
+  "len": 716,
+  "degree": 5,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 5.6,
+  "scoreB": 3.675,
+  "centroid": [
+   47.75425,
+   10.32078
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Spatzenweg",
+  "hw": "residential",
+  "len": 654,
+  "degree": 10,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 3.547,
+  "centroid": [
+   47.73606,
+   10.29448
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Alfred-Weitnauer-Straße",
+  "hw": "residential",
+  "len": 381,
+  "degree": 8,
+  "addr": 32,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 3.496,
+  "centroid": [
+   47.72325,
+   10.29354
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schellenbergstraße",
+  "hw": "residential",
+  "len": 572,
+  "degree": 6,
+  "addr": 75,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 3.495,
+  "centroid": [
+   47.7141,
+   10.31001
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Fischerstraße",
+  "hw": "pedestrian",
+  "len": 301,
+  "degree": 9,
+  "addr": 31,
+  "poiStrong": 0,
+  "poiAll": 47.8,
+  "scoreB": 3.492,
+  "centroid": [
+   47.72579,
+   10.3153
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ellharter Straße",
+  "hw": "residential",
+  "len": 806,
+  "degree": 8,
+  "addr": 31,
+  "poiStrong": 0,
+  "poiAll": 7.8,
+  "scoreB": 3.487,
+  "centroid": [
+   47.71629,
+   10.30385
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hochvogelstraße",
+  "hw": "residential",
+  "len": 504,
+  "degree": 7,
+  "addr": 44,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 3.471,
+  "centroid": [
+   47.70943,
+   10.30882
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schraudolphstraße",
+  "hw": "residential",
+  "len": 765,
+  "degree": 7,
+  "addr": 38,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 3.429,
+  "centroid": [
+   47.71005,
+   10.30525
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Am Göhlenbach",
+  "hw": "residential",
+  "len": 1178,
+  "degree": 6,
+  "addr": 58,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 3.419,
+  "centroid": [
+   47.72151,
+   10.29692
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Leonhardstraße",
+  "hw": "residential",
+  "len": 370,
+  "degree": 6,
+  "addr": 57,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 3.414,
+  "centroid": [
+   47.718,
+   10.32843
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Webergasse",
+  "hw": "residential",
+  "len": 471,
+  "degree": 8,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 3.413,
+  "centroid": [
+   47.72203,
+   10.32226
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reichlinstraße",
+  "hw": "residential",
+  "len": 553,
+  "degree": 7,
+  "addr": 36,
+  "poiStrong": 0,
+  "poiAll": 4,
+  "scoreB": 3.413,
+  "centroid": [
+   47.72384,
+   10.30668
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Stiftallmey",
+  "hw": "residential",
+  "len": 990,
+  "degree": 6,
+  "addr": 55,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 3.404,
+  "centroid": [
+   47.71355,
+   10.28154
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wiesstraße",
+  "hw": "residential",
+  "len": 837,
+  "degree": 7,
+  "addr": 34,
+  "poiStrong": 0,
+  "poiAll": 11.1,
+  "scoreB": 3.396,
+  "centroid": [
+   47.7154,
+   10.31708
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Thomas-Dachser-Straße",
+  "hw": "tertiary",
+  "len": 1589,
+  "degree": 5,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 3.376,
+  "centroid": [
+   47.75164,
+   10.30821
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Stiftskellerweg",
+  "hw": "residential",
+  "len": 398,
+  "degree": 8,
+  "addr": 20,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 3.361,
+  "centroid": [
+   47.73343,
+   10.30796
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Herrenstraße",
+  "hw": "residential",
+  "len": 455,
+  "degree": 6,
+  "addr": 46,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 3.351,
+  "centroid": [
+   47.73071,
+   10.31224
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Römerstraße",
+  "hw": "residential",
+  "len": 415,
+  "degree": 4,
+  "addr": 138,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 3.34,
+  "centroid": [
+   47.71077,
+   10.33639
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Stephanstraße",
+  "hw": "primary",
+  "len": 2115,
+  "degree": 5,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 3.292,
+  "centroid": [
+   47.73644,
+   10.3307
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schillerstraße",
+  "hw": "residential",
+  "len": 747,
+  "degree": 5,
+  "addr": 63,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 3.289,
+  "centroid": [
+   47.71944,
+   10.30586
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Elisabeth-Selbert-Straße",
+  "hw": "residential",
+  "len": 472,
+  "degree": 5,
+  "addr": 61,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 3.28,
+  "centroid": [
+   47.71955,
+   10.339
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Heisinger Straße",
+  "hw": "tertiary",
+  "len": 823,
+  "degree": 2,
+  "addr": 50,
+  "poiStrong": 0,
+  "poiAll": 4.5,
+  "scoreB": 3.278,
+  "centroid": [
+   47.76222,
+   10.33016
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Augartenweg",
+  "hw": "residential",
+  "len": 1618,
+  "degree": 5,
+  "addr": 60,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 3.275,
+  "centroid": [
+   47.73637,
+   10.31907
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Maler-Lochbihler-Straße",
+  "hw": "residential",
+  "len": 294,
+  "degree": 8,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 3.26,
+  "centroid": [
+   47.71682,
+   10.31006
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gerberstraße",
+  "hw": "residential",
+  "len": 460,
+  "degree": 6,
+  "addr": 33,
+  "poiStrong": 0,
+  "poiAll": 25.6,
+  "scoreB": 3.254,
+  "centroid": [
+   47.72703,
+   10.31683
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Goethestraße",
+  "hw": "residential",
+  "len": 609,
+  "degree": 5,
+  "addr": 53,
+  "poiStrong": 0,
+  "poiAll": 4,
+  "scoreB": 3.238,
+  "centroid": [
+   47.71887,
+   10.30617
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Prälat-Götz-Straße",
+  "hw": "tertiary",
+  "len": 270,
+  "degree": 4,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 4.5,
+  "scoreB": 3.233,
+  "centroid": [
+   47.73069,
+   10.31032
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Feilbergstraße",
+  "hw": "residential",
+  "len": 501,
+  "degree": 6,
+  "addr": 29,
+  "poiStrong": 0,
+  "poiAll": 4.1,
+  "scoreB": 3.216,
+  "centroid": [
+   47.72276,
+   10.30281
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Auf dem Bühl",
+  "hw": "residential",
+  "len": 961,
+  "degree": 4,
+  "addr": 88,
+  "poiStrong": 0,
+  "poiAll": 4,
+  "scoreB": 3.206,
+  "centroid": [
+   47.7357,
+   10.33308
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Leupolzer Straße",
+  "hw": "unclassified",
+  "len": 3198,
+  "degree": 6,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 3.191,
+  "centroid": [
+   47.74735,
+   10.34944
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Friedrich-Ebert-Straße",
+  "hw": "residential",
+  "len": 468,
+  "degree": 6,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 3,
+  "scoreB": 3.185,
+  "centroid": [
+   47.70536,
+   10.32538
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Finkenweg",
+  "hw": "residential",
+  "len": 587,
+  "degree": 5,
+  "addr": 44,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 3.184,
+  "centroid": [
+   47.73472,
+   10.291
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Steufzger Straße",
+  "hw": "residential",
+  "len": 391,
+  "degree": 5,
+  "addr": 42,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 3.17,
+  "centroid": [
+   47.71614,
+   10.29974
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mittlere Eicher Straße",
+  "hw": "residential",
+  "len": 493,
+  "degree": 5,
+  "addr": 41,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 3.163,
+  "centroid": [
+   47.70676,
+   10.3173
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Thingers",
+  "hw": "residential",
+  "len": 525,
+  "degree": 5,
+  "addr": 38,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 3.141,
+  "centroid": [
+   47.73707,
+   10.28991
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bergstraße",
+  "hw": "residential",
+  "len": 314,
+  "degree": 3,
+  "addr": 139,
+  "poiStrong": 0,
+  "poiAll": 4,
+  "scoreB": 3.119,
+  "centroid": [
+   47.70337,
+   10.3246
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zwanzigerstraße",
+  "hw": "residential",
+  "len": 495,
+  "degree": 5,
+  "addr": 35,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 3.117,
+  "centroid": [
+   47.71516,
+   10.309
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Saarlandstraße",
+  "hw": "residential",
+  "len": 437,
+  "degree": 4,
+  "addr": 64,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 3.112,
+  "centroid": [
+   47.72696,
+   10.33219
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Berliner Platz",
+  "hw": "primary",
+  "len": 656,
+  "degree": 4,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 3.109,
+  "centroid": [
+   47.73416,
+   10.32447
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Johann-Schütz-Straße",
+  "hw": "residential",
+  "len": 495,
+  "degree": 5,
+  "addr": 34,
+  "poiStrong": 0,
+  "poiAll": 3,
+  "scoreB": 3.108,
+  "centroid": [
+   47.7144,
+   10.29346
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Petzenbühl",
+  "hw": "unclassified",
+  "len": 864,
+  "degree": 5,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 3.104,
+  "centroid": [
+   47.75266,
+   10.28121
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schmid-von-Leubas-Straße",
+  "hw": "residential",
+  "len": 528,
+  "degree": 5,
+  "addr": 29,
+  "poiStrong": 0,
+  "poiAll": 3.1,
+  "scoreB": 3.062,
+  "centroid": [
+   47.76413,
+   10.33795
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Emil-Marent-Straße",
+  "hw": "residential",
+  "len": 383,
+  "degree": 4,
+  "addr": 53,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 3.056,
+  "centroid": [
+   47.70745,
+   10.2759
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Frühlingsstraße",
+  "hw": "residential",
+  "len": 435,
+  "degree": 5,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 4.8,
+  "scoreB": 3.031,
+  "centroid": [
+   47.72525,
+   10.30897
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rheinlandstraße",
+  "hw": "residential",
+  "len": 579,
+  "degree": 4,
+  "addr": 44,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 3.001,
+  "centroid": [
+   47.72824,
+   10.33246
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Blumenstraße",
+  "hw": "residential",
+  "len": 148,
+  "degree": 3,
+  "addr": 92,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.996,
+  "centroid": [
+   47.70347,
+   10.32617
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Karl-Böhm-Straße",
+  "hw": "residential",
+  "len": 245,
+  "degree": 5,
+  "addr": 22,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.982,
+  "centroid": [
+   47.72984,
+   10.32517
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Michael-Beer-Straße",
+  "hw": "residential",
+  "len": 581,
+  "degree": 4,
+  "addr": 41,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.981,
+  "centroid": [
+   47.71297,
+   10.3012
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wilhelmstraße",
+  "hw": "residential",
+  "len": 374,
+  "degree": 4,
+  "addr": 40,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.974,
+  "centroid": [
+   47.71036,
+   10.32829
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wirlinger Straße",
+  "hw": "tertiary",
+  "len": 544,
+  "degree": 3,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.97,
+  "centroid": [
+   47.70572,
+   10.27348
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Pfeilergraben",
+  "hw": "tertiary",
+  "len": 353,
+  "degree": 6,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 2.3,
+  "scoreB": 2.946,
+  "centroid": [
+   47.72852,
+   10.31561
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Neuhauser Weg",
+  "hw": "residential",
+  "len": 697,
+  "degree": 4,
+  "addr": 36,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.943,
+  "centroid": [
+   47.7425,
+   10.30141
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Uhlandstraße",
+  "hw": "residential",
+  "len": 407,
+  "degree": 5,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.94,
+  "centroid": [
+   47.71373,
+   10.33328
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Amselweg",
+  "hw": "residential",
+  "len": 624,
+  "degree": 3,
+  "addr": 74,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.932,
+  "centroid": [
+   47.73522,
+   10.28921
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Tobias-Dannheimer-Straße",
+  "hw": "residential",
+  "len": 1170,
+  "degree": 8,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.93,
+  "centroid": [
+   47.74706,
+   10.29592
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Liegnitzer Straße",
+  "hw": "living_street",
+  "len": 693,
+  "degree": 4,
+  "addr": 48,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.927,
+  "centroid": [
+   47.71667,
+   10.33262
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Serrostraße",
+  "hw": "residential",
+  "len": 366,
+  "degree": 5,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.925,
+  "centroid": [
+   47.71285,
+   10.29919
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Vicariweg",
+  "hw": "residential",
+  "len": 362,
+  "degree": 5,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.925,
+  "centroid": [
+   47.71311,
+   10.30183
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Steufzgen",
+  "hw": "residential",
+  "len": 379,
+  "degree": 6,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.915,
+  "centroid": [
+   47.71118,
+   10.29787
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Madlenerstraße",
+  "hw": "residential",
+  "len": 337,
+  "degree": 6,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.915,
+  "centroid": [
+   47.7325,
+   10.31314
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kürnacher Straße",
+  "hw": "secondary",
+  "len": 1208,
+  "degree": 1,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 2.909,
+  "centroid": [
+   47.70833,
+   10.2649
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eicher Ringweg",
+  "hw": "residential",
+  "len": 592,
+  "degree": 3,
+  "addr": 68,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.907,
+  "centroid": [
+   47.70693,
+   10.31857
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sonnenstraße",
+  "hw": "residential",
+  "len": 247,
+  "degree": 3,
+  "addr": 68,
+  "poiStrong": 0,
+  "poiAll": 0.8999999999999999,
+  "scoreB": 2.907,
+  "centroid": [
+   47.709,
+   10.33621
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Tannachstraße",
+  "hw": "unclassified",
+  "len": 1946,
+  "degree": 4,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 2.901,
+  "centroid": [
+   47.74238,
+   10.28184
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Isnyer Straße",
+  "hw": "residential",
+  "len": 438,
+  "degree": 4,
+  "addr": 31,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.899,
+  "centroid": [
+   47.71571,
+   10.28834
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lessingstraße",
+  "hw": "residential",
+  "len": 950,
+  "degree": 3,
+  "addr": 65,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.893,
+  "centroid": [
+   47.72028,
+   10.30828
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zugspitzstraße",
+  "hw": "residential",
+  "len": 155,
+  "degree": 3,
+  "addr": 65,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.893,
+  "centroid": [
+   47.71223,
+   10.31254
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beim Floßerhäusle",
+  "hw": "residential",
+  "len": 418,
+  "degree": 5,
+  "addr": 16,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.892,
+  "centroid": [
+   47.73992,
+   10.30861
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lerchenweg",
+  "hw": "residential",
+  "len": 211,
+  "degree": 4,
+  "addr": 30,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.89,
+  "centroid": [
+   47.73476,
+   10.28933
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kirchenweg",
+  "hw": "residential",
+  "len": 198,
+  "degree": 4,
+  "addr": 30,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 2.89,
+  "centroid": [
+   47.72426,
+   10.33576
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Aurikelweg",
+  "hw": "residential",
+  "len": 692,
+  "degree": 3,
+  "addr": 60,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.87,
+  "centroid": [
+   47.72253,
+   10.29786
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Haldenweg",
+  "hw": "residential",
+  "len": 410,
+  "degree": 3,
+  "addr": 58,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.86,
+  "centroid": [
+   47.74088,
+   10.30059
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Spickelstraße",
+  "hw": "residential",
+  "len": 262,
+  "degree": 5,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.854,
+  "centroid": [
+   47.72844,
+   10.32531
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Scheggstraße",
+  "hw": "secondary",
+  "len": 342,
+  "degree": 3,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 2.844,
+  "centroid": [
+   47.71284,
+   10.32713
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Tiefenbacher Straße",
+  "hw": "residential",
+  "len": 1104,
+  "degree": 4,
+  "addr": 25,
+  "poiStrong": 0,
+  "poiAll": 1.4,
+  "scoreB": 2.837,
+  "centroid": [
+   47.71907,
+   10.33192
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Georg-Haindl-Straße",
+  "hw": "tertiary",
+  "len": 23,
+  "degree": 1,
+  "addr": 41,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.814,
+  "centroid": [
+   47.6963,
+   10.31616
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lorenzstraße",
+  "hw": "residential",
+  "len": 387,
+  "degree": 4,
+  "addr": 23,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.813,
+  "centroid": [
+   47.7309,
+   10.30679
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kolpingstraße",
+  "hw": "residential",
+  "len": 491,
+  "degree": 3,
+  "addr": 49,
+  "poiStrong": 0,
+  "poiAll": 3,
+  "scoreB": 2.81,
+  "centroid": [
+   47.7385,
+   10.30496
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Maistraße",
+  "hw": "residential",
+  "len": 325,
+  "degree": 3,
+  "addr": 48,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.804,
+  "centroid": [
+   47.7101,
+   10.33195
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hinterbacher Straße",
+  "hw": "residential",
+  "len": 497,
+  "degree": 4,
+  "addr": 21,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.787,
+  "centroid": [
+   47.7613,
+   10.29244
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Daimlerstraße",
+  "hw": "residential",
+  "len": 1328,
+  "degree": 4,
+  "addr": 21,
+  "poiStrong": 0,
+  "poiAll": 3,
+  "scoreB": 2.787,
+  "centroid": [
+   47.75934,
+   10.32356
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Neuhausen",
+  "hw": "unclassified",
+  "len": 227,
+  "degree": 3,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.785,
+  "centroid": [
+   47.75237,
+   10.29015
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Bachtelmühlstraße",
+  "hw": "unclassified",
+  "len": 496,
+  "degree": 3,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 2.785,
+  "centroid": [
+   47.72111,
+   10.34211
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schwabelsberger Weg",
+  "hw": "residential",
+  "len": 315,
+  "degree": 6,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.78,
+  "centroid": [
+   47.74505,
+   10.29626
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Schmiede",
+  "hw": "living_street",
+  "len": 508,
+  "degree": 3,
+  "addr": 61,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.774,
+  "centroid": [
+   47.75097,
+   10.29143
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Brennergasse",
+  "hw": "living_street",
+  "len": 259,
+  "degree": 5,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 1.1,
+  "scoreB": 2.774,
+  "centroid": [
+   47.7235,
+   10.32307
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ullrichstraße",
+  "hw": "residential",
+  "len": 440,
+  "degree": 4,
+  "addr": 20,
+  "poiStrong": 0,
+  "poiAll": 4,
+  "scoreB": 2.773,
+  "centroid": [
+   47.72925,
+   10.32782
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Edelweißweg",
+  "hw": "residential",
+  "len": 346,
+  "degree": 3,
+  "addr": 43,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.772,
+  "centroid": [
+   47.72023,
+   10.29862
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Parkstraße",
+  "hw": "residential",
+  "len": 828,
+  "degree": 3,
+  "addr": 42,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.765,
+  "centroid": [
+   47.72644,
+   10.30214
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Barbara-Hackl-Straße",
+  "hw": "residential",
+  "len": 230,
+  "degree": 5,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.761,
+  "centroid": [
+   47.71645,
+   10.30182
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Feldweg",
+  "hw": "residential",
+  "len": 296,
+  "degree": 5,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.761,
+  "centroid": [
+   47.76355,
+   10.33571
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Fuchsbühlstraße",
+  "hw": "residential",
+  "len": 348,
+  "degree": 4,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.758,
+  "centroid": [
+   47.72463,
+   10.30827
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gottesackerweg",
+  "hw": "residential",
+  "len": 390,
+  "degree": 4,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.758,
+  "centroid": [
+   47.73492,
+   10.31487
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Steufzgen",
+  "hw": "residential",
+  "len": 400,
+  "degree": 4,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.758,
+  "centroid": [
+   47.71333,
+   10.29459
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rathausstraße",
+  "hw": "pedestrian",
+  "len": 66,
+  "degree": 4,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 5,
+  "scoreB": 2.748,
+  "centroid": [
+   47.72625,
+   10.31611
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sibylla-Merian-Weg",
+  "hw": "living_street",
+  "len": 187,
+  "degree": 4,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.748,
+  "centroid": [
+   47.76119,
+   10.29225
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Oberer Haldenweg",
+  "hw": "residential",
+  "len": 491,
+  "degree": 2,
+  "addr": 102,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.739,
+  "centroid": [
+   47.74347,
+   10.29813
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wartenseestraße",
+  "hw": "residential",
+  "len": 136,
+  "degree": 6,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.733,
+  "centroid": [
+   47.72848,
+   10.30927
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Keplerstraße",
+  "hw": "residential",
+  "len": 364,
+  "degree": 3,
+  "addr": 37,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.728,
+  "centroid": [
+   47.71716,
+   10.30265
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Johann-Abt-Straße",
+  "hw": "tertiary",
+  "len": 341,
+  "degree": 3,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.716,
+  "centroid": [
+   47.75311,
+   10.32707
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Pettenkoferstraße",
+  "hw": "residential",
+  "len": 289,
+  "degree": 5,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 1.8,
+  "scoreB": 2.701,
+  "centroid": [
+   47.73131,
+   10.30367
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Karlstraße",
+  "hw": "residential",
+  "len": 325,
+  "degree": 4,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.672,
+  "centroid": [
+   47.70998,
+   10.32729
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Bleicher Bach",
+  "hw": "residential",
+  "len": 534,
+  "degree": 4,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.672,
+  "centroid": [
+   47.74556,
+   10.2984
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Dornierstraße",
+  "hw": "residential",
+  "len": 374,
+  "degree": 3,
+  "addr": 30,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.666,
+  "centroid": [
+   47.71777,
+   10.3026
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beim Thingerstobel",
+  "hw": "residential",
+  "len": 373,
+  "degree": 3,
+  "addr": 30,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.666,
+  "centroid": [
+   47.73114,
+   10.2931
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eschenweg",
+  "hw": "residential",
+  "len": 231,
+  "degree": 3,
+  "addr": 30,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.666,
+  "centroid": [
+   47.72136,
+   10.30357
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Georg-Queri-Straße",
+  "hw": "residential",
+  "len": 244,
+  "degree": 3,
+  "addr": 30,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.666,
+  "centroid": [
+   47.71441,
+   10.33826
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ahornhöhe",
+  "hw": "residential",
+  "len": 528,
+  "degree": 3,
+  "addr": 29,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.657,
+  "centroid": [
+   47.72985,
+   10.32487
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hinter'm Holz",
+  "hw": "residential",
+  "len": 312,
+  "degree": 4,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.651,
+  "centroid": [
+   47.7411,
+   10.29986
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schwedenstraße",
+  "hw": "residential",
+  "len": 176,
+  "degree": 3,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.646,
+  "centroid": [
+   47.72089,
+   10.32162
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bäckerstraße",
+  "hw": "residential",
+  "len": 159,
+  "degree": 3,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 8.3,
+  "scoreB": 2.646,
+  "centroid": [
+   47.72489,
+   10.32098
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Äußere Rottach",
+  "hw": "unclassified",
+  "len": 405,
+  "degree": 3,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.632,
+  "centroid": [
+   47.73618,
+   10.30647
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lindenweg",
+  "hw": "residential",
+  "len": 159,
+  "degree": 4,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.629,
+  "centroid": [
+   47.70011,
+   10.31608
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gartenstraße",
+  "hw": "residential",
+  "len": 96,
+  "degree": 2,
+  "addr": 70,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.627,
+  "centroid": [
+   47.70389,
+   10.32604
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Maximilianstraße",
+  "hw": "residential",
+  "len": 282,
+  "degree": 3,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.625,
+  "centroid": [
+   47.7097,
+   10.32929
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zeppelinstraße",
+  "hw": "unclassified",
+  "len": 777,
+  "degree": 5,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 1.1,
+  "scoreB": 2.621,
+  "centroid": [
+   47.76451,
+   10.32344
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Anette-Thoma-Weg",
+  "hw": "living_street",
+  "len": 264,
+  "degree": 3,
+  "addr": 36,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.62,
+  "centroid": [
+   47.76099,
+   10.29155
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Memeler Straße",
+  "hw": "residential",
+  "len": 150,
+  "degree": 6,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.612,
+  "centroid": [
+   47.73717,
+   10.29929
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ellharter Steig",
+  "hw": "residential",
+  "len": 163,
+  "degree": 6,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.612,
+  "centroid": [
+   47.71552,
+   10.30116
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Seggers",
+  "hw": "unclassified",
+  "len": 1340,
+  "degree": 3,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 2.606,
+  "centroid": [
+   47.74057,
+   10.31836
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Henkelstraße",
+  "hw": "residential",
+  "len": 285,
+  "degree": 3,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.602,
+  "centroid": [
+   47.7308,
+   10.33872
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Stuibenweg",
+  "hw": "residential",
+  "len": 408,
+  "degree": 2,
+  "addr": 62,
+  "poiStrong": 0,
+  "poiAll": 1.6,
+  "scoreB": 2.592,
+  "centroid": [
+   47.72155,
+   10.30829
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Brachgasse",
+  "hw": "residential",
+  "len": 267,
+  "degree": 3,
+  "addr": 23,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.59,
+  "centroid": [
+   47.73241,
+   10.30693
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Falkenweg",
+  "hw": "residential",
+  "len": 378,
+  "degree": 3,
+  "addr": 23,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.59,
+  "centroid": [
+   47.73644,
+   10.29604
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kantstraße",
+  "hw": "residential",
+  "len": 293,
+  "degree": 3,
+  "addr": 22,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.577,
+  "centroid": [
+   47.73366,
+   10.31393
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Höhenweg",
+  "hw": "residential",
+  "len": 128,
+  "degree": 2,
+  "addr": 58,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.572,
+  "centroid": [
+   47.72472,
+   10.33724
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Oberwies",
+  "hw": "residential",
+  "len": 701,
+  "degree": 2,
+  "addr": 57,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.567,
+  "centroid": [
+   47.71359,
+   10.33706
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Peter-Dörfler-Straße",
+  "hw": "residential",
+  "len": 333,
+  "degree": 3,
+  "addr": 21,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.564,
+  "centroid": [
+   47.73675,
+   10.32265
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Stadtmauer",
+  "hw": "residential",
+  "len": 205,
+  "degree": 4,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 3.8,
+  "scoreB": 2.55,
+  "centroid": [
+   47.72436,
+   10.31916
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eberhardstraße",
+  "hw": "residential",
+  "len": 298,
+  "degree": 4,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.55,
+  "centroid": [
+   47.72623,
+   10.30847
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Oberhalb der Iller",
+  "hw": "residential",
+  "len": 277,
+  "degree": 4,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 1.1,
+  "scoreB": 2.55,
+  "centroid": [
+   47.70262,
+   10.32163
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Holbeinstraße",
+  "hw": "residential",
+  "len": 167,
+  "degree": 7,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.537,
+  "centroid": [
+   47.7307,
+   10.3427
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Alten Holzplatz",
+  "hw": "residential",
+  "len": 157,
+  "degree": 3,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.535,
+  "centroid": [
+   47.72022,
+   10.32233
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rolandstraße",
+  "hw": "residential",
+  "len": 324,
+  "degree": 2,
+  "addr": 51,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.534,
+  "centroid": [
+   47.71037,
+   10.32606
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Letze",
+  "hw": "residential",
+  "len": 454,
+  "degree": 2,
+  "addr": 51,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.534,
+  "centroid": [
+   47.76544,
+   10.33775
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lechweg",
+  "hw": "living_street",
+  "len": 350,
+  "degree": 3,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.525,
+  "centroid": [
+   47.74793,
+   10.29562
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Franziskanerweg",
+  "hw": "residential",
+  "len": 194,
+  "degree": 3,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.52,
+  "centroid": [
+   47.72552,
+   10.33716
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Haslacher Straße",
+  "hw": "residential",
+  "len": 238,
+  "degree": 4,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.519,
+  "centroid": [
+   47.71725,
+   10.31309
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gaishornweg",
+  "hw": "residential",
+  "len": 522,
+  "degree": 3,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.503,
+  "centroid": [
+   47.7095,
+   10.3031
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Weiherstraße",
+  "hw": "residential",
+  "len": 397,
+  "degree": 3,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 1.1,
+  "scoreB": 2.503,
+  "centroid": [
+   47.73252,
+   10.30754
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Karl-Diem-Weg",
+  "hw": "living_street",
+  "len": 392,
+  "degree": 2,
+  "addr": 63,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.496,
+  "centroid": [
+   47.72869,
+   10.32044
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Dreherstraße",
+  "hw": "residential",
+  "len": 514,
+  "degree": 2,
+  "addr": 44,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.491,
+  "centroid": [
+   47.74381,
+   10.29924
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gewerbestraße",
+  "hw": "residential",
+  "len": 289,
+  "degree": 2,
+  "addr": 43,
+  "poiStrong": 0,
+  "poiAll": 8.5,
+  "scoreB": 2.484,
+  "centroid": [
+   47.7422,
+   10.30468
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hauffstraße",
+  "hw": "residential",
+  "len": 193,
+  "degree": 4,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.483,
+  "centroid": [
+   47.71364,
+   10.33588
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rottenkolberstraße",
+  "hw": "residential",
+  "len": 272,
+  "degree": 3,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.468,
+  "centroid": [
+   47.73094,
+   10.30043
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Albert-Einstein-Straße",
+  "hw": "residential",
+  "len": 236,
+  "degree": 3,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.449,
+  "centroid": [
+   47.70068,
+   10.32095
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mehlstraße",
+  "hw": "residential",
+  "len": 71,
+  "degree": 4,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 2.443,
+  "centroid": [
+   47.72507,
+   10.3183
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Fabrikstraße",
+  "hw": "residential",
+  "len": 136,
+  "degree": 4,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.443,
+  "centroid": [
+   47.70191,
+   10.32202
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Ignaz-Kiechle-Straße",
+  "hw": "unclassified",
+  "len": 4655,
+  "degree": 4,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 2.439,
+  "centroid": [
+   47.73511,
+   10.33676
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ringstraße",
+  "hw": "residential",
+  "len": 367,
+  "degree": 1,
+  "addr": 145,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.438,
+  "centroid": [
+   47.75193,
+   10.28305
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hengelerstraße",
+  "hw": "living_street",
+  "len": 182,
+  "degree": 3,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.435,
+  "centroid": [
+   47.73526,
+   10.30637
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rudolfstraße",
+  "hw": "residential",
+  "len": 117,
+  "degree": 2,
+  "addr": 36,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.432,
+  "centroid": [
+   47.72954,
+   10.32645
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Pfaudlerweg",
+  "hw": "residential",
+  "len": 347,
+  "degree": 3,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.428,
+  "centroid": [
+   47.71263,
+   10.29989
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sudetenweg",
+  "hw": "residential",
+  "len": 165,
+  "degree": 3,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.428,
+  "centroid": [
+   47.71836,
+   10.32604
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Boleite",
+  "hw": "residential",
+  "len": 567,
+  "degree": 3,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.428,
+  "centroid": [
+   47.71879,
+   10.31963
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Königsberger Straße",
+  "hw": "residential",
+  "len": 454,
+  "degree": 2,
+  "addr": 34,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.415,
+  "centroid": [
+   47.73678,
+   10.3026
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Jenischstraße",
+  "hw": "residential",
+  "len": 162,
+  "degree": 3,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 2.406,
+  "centroid": [
+   47.72139,
+   10.32129
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schleienweiher",
+  "hw": "residential",
+  "len": 182,
+  "degree": 3,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.406,
+  "centroid": [
+   47.73116,
+   10.30804
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Vogtstraße",
+  "hw": "residential",
+  "len": 173,
+  "degree": 3,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 5.3,
+  "scoreB": 2.406,
+  "centroid": [
+   47.7253,
+   10.31775
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Enzianweg",
+  "hw": "residential",
+  "len": 353,
+  "degree": 2,
+  "addr": 32,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.398,
+  "centroid": [
+   47.72193,
+   10.30006
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Biberacher Straße",
+  "hw": "residential",
+  "len": 388,
+  "degree": 2,
+  "addr": 32,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.398,
+  "centroid": [
+   47.71638,
+   10.28798
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Anna-Straubin-Straße",
+  "hw": "living_street",
+  "len": 408,
+  "degree": 2,
+  "addr": 45,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.397,
+  "centroid": [
+   47.7275,
+   10.34173
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Auf'm Plätzle",
+  "hw": "residential",
+  "len": 125,
+  "degree": 4,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 9.3,
+  "scoreB": 2.397,
+  "centroid": [
+   47.72598,
+   10.31395
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sankt Gallener Straße",
+  "hw": "residential",
+  "len": 476,
+  "degree": 2,
+  "addr": 31,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.388,
+  "centroid": [
+   47.71192,
+   10.27852
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schwabenweg",
+  "hw": "residential",
+  "len": 156,
+  "degree": 2,
+  "addr": 31,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.388,
+  "centroid": [
+   47.71763,
+   10.31312
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schützenstraße",
+  "hw": "living_street",
+  "len": 75,
+  "degree": 4,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 1.8,
+  "scoreB": 2.383,
+  "centroid": [
+   47.7248,
+   10.31883
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ueblherstraße",
+  "hw": "residential",
+  "len": 224,
+  "degree": 3,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 2.382,
+  "centroid": [
+   47.71643,
+   10.30728
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Dornstraße",
+  "hw": "residential",
+  "len": 156,
+  "degree": 3,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.382,
+  "centroid": [
+   47.72093,
+   10.32154
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Unterhalb Eggen",
+  "hw": "residential",
+  "len": 219,
+  "degree": 3,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.382,
+  "centroid": [
+   47.72014,
+   10.30229
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kollerbachstraße",
+  "hw": "unclassified",
+  "len": 1034,
+  "degree": 3,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.369,
+  "centroid": [
+   47.75222,
+   10.27709
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Erlenweg",
+  "hw": "residential",
+  "len": 84,
+  "degree": 2,
+  "addr": 29,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.369,
+  "centroid": [
+   47.70666,
+   10.31842
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Vor'm Stadtweiher",
+  "hw": "residential",
+  "len": 482,
+  "degree": 2,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.359,
+  "centroid": [
+   47.7131,
+   10.2907
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Nachtigallenweg",
+  "hw": "residential",
+  "len": 324,
+  "degree": 2,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.359,
+  "centroid": [
+   47.73293,
+   10.28997
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bei den Birken",
+  "hw": "residential",
+  "len": 177,
+  "degree": 3,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.356,
+  "centroid": [
+   47.71761,
+   10.3066
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zöllerstraße",
+  "hw": "residential",
+  "len": 152,
+  "degree": 3,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.356,
+  "centroid": [
+   47.70957,
+   10.32843
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Weiherbühlstraße",
+  "hw": "residential",
+  "len": 105,
+  "degree": 3,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.356,
+  "centroid": [
+   47.7319,
+   10.30824
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Rothkreuz",
+  "hw": "unclassified",
+  "len": 797,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 2.344,
+  "centroid": [
+   47.71099,
+   10.27671
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reichsstraße",
+  "hw": "living_street",
+  "len": 94,
+  "degree": 4,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 3.8,
+  "scoreB": 2.343,
+  "centroid": [
+   47.72544,
+   10.31891
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Linggstraße",
+  "hw": "residential",
+  "len": 243,
+  "degree": 4,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 2.3,
+  "scoreB": 2.342,
+  "centroid": [
+   47.72548,
+   10.31382
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Krokusweg",
+  "hw": "residential",
+  "len": 286,
+  "degree": 2,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.337,
+  "centroid": [
+   47.722,
+   10.29938
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Grasmückenweg",
+  "hw": "residential",
+  "len": 322,
+  "degree": 2,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.337,
+  "centroid": [
+   47.73294,
+   10.29393
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Zollhaus",
+  "hw": "residential",
+  "len": 363,
+  "degree": 2,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.337,
+  "centroid": [
+   47.75867,
+   10.29634
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hirschstraße",
+  "hw": "residential",
+  "len": 212,
+  "degree": 3,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.327,
+  "centroid": [
+   47.72031,
+   10.31298
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gerhart-Hauptmann-Straße",
+  "hw": "residential",
+  "len": 224,
+  "degree": 3,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.327,
+  "centroid": [
+   47.73362,
+   10.31287
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Herkomerstraße",
+  "hw": "residential",
+  "len": 229,
+  "degree": 2,
+  "addr": 25,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.326,
+  "centroid": [
+   47.71673,
+   10.29977
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wilhelmine-Reich-Straße",
+  "hw": "residential",
+  "len": 195,
+  "degree": 2,
+  "addr": 25,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.326,
+  "centroid": [
+   47.71784,
+   10.34053
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Friedrichshafener Straße",
+  "hw": "residential",
+  "len": 248,
+  "degree": 2,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.314,
+  "centroid": [
+   47.71822,
+   10.28622
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Heydeckerstraße",
+  "hw": "living_street",
+  "len": 270,
+  "degree": 2,
+  "addr": 33,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.307,
+  "centroid": [
+   47.70119,
+   10.31797
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "In der Brandstatt",
+  "hw": "living_street",
+  "len": 177,
+  "degree": 3,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 15,
+  "scoreB": 2.306,
+  "centroid": [
+   47.72711,
+   10.31556
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sängerstraße",
+  "hw": "living_street",
+  "len": 189,
+  "degree": 3,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.306,
+  "centroid": [
+   47.72919,
+   10.30778
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hans-Schnitzer-Weg",
+  "hw": "residential",
+  "len": 137,
+  "degree": 2,
+  "addr": 23,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.302,
+  "centroid": [
+   47.73052,
+   10.30043
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Röntgenweg",
+  "hw": "residential",
+  "len": 146,
+  "degree": 3,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.295,
+  "centroid": [
+   47.7305,
+   10.30314
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Allgäuer Straße",
+  "hw": "residential",
+  "len": 212,
+  "degree": 3,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.295,
+  "centroid": [
+   47.72073,
+   10.31276
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hoföschle",
+  "hw": "residential",
+  "len": 112,
+  "degree": 3,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.295,
+  "centroid": [
+   47.73148,
+   10.30919
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gebhartstraße",
+  "hw": "residential",
+  "len": 198,
+  "degree": 3,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.295,
+  "centroid": [
+   47.70459,
+   10.32392
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Käthe-Kollwitz-Weg",
+  "hw": "residential",
+  "len": 157,
+  "degree": 3,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.295,
+  "centroid": [
+   47.76036,
+   10.293
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Habichtweg",
+  "hw": "residential",
+  "len": 149,
+  "degree": 2,
+  "addr": 22,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.289,
+  "centroid": [
+   47.73458,
+   10.29624
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Öschstraße",
+  "hw": "residential",
+  "len": 236,
+  "degree": 2,
+  "addr": 22,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.289,
+  "centroid": [
+   47.72867,
+   10.34231
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Herzstraße",
+  "hw": "residential",
+  "len": 213,
+  "degree": 2,
+  "addr": 21,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.276,
+  "centroid": [
+   47.73027,
+   10.33893
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sandstraße",
+  "hw": "residential",
+  "len": 196,
+  "degree": 3,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.26,
+  "centroid": [
+   47.7245,
+   10.31021
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Trilschweg",
+  "hw": "residential",
+  "len": 412,
+  "degree": 3,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 1.1,
+  "scoreB": 2.26,
+  "centroid": [
+   47.7258,
+   10.33963
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Neudorfer Straße",
+  "hw": "residential",
+  "len": 158,
+  "degree": 3,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.26,
+  "centroid": [
+   47.7113,
+   10.32792
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Luitpoldstraße",
+  "hw": "residential",
+  "len": 137,
+  "degree": 3,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.26,
+  "centroid": [
+   47.71421,
+   10.32679
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ludwig-Thoma-Straße",
+  "hw": "residential",
+  "len": 151,
+  "degree": 3,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.26,
+  "centroid": [
+   47.71431,
+   10.33908
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zwingerstraße",
+  "hw": "living_street",
+  "len": 182,
+  "degree": 3,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 9.4,
+  "scoreB": 2.256,
+  "centroid": [
+   47.72493,
+   10.31499
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wangener Straße",
+  "hw": "residential",
+  "len": 271,
+  "degree": 2,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.247,
+  "centroid": [
+   47.7141,
+   10.28541
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Düwellstraße",
+  "hw": "residential",
+  "len": 277,
+  "degree": 2,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.247,
+  "centroid": [
+   47.71293,
+   10.30897
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hirschdorfer Weg",
+  "hw": "residential",
+  "len": 403,
+  "degree": 2,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 2.247,
+  "centroid": [
+   47.75838,
+   10.29721
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Trettachweg",
+  "hw": "residential",
+  "len": 127,
+  "degree": 2,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.247,
+  "centroid": [
+   47.71055,
+   10.30325
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Cambodunumweg",
+  "hw": "residential",
+  "len": 290,
+  "degree": 2,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 2.9000000000000004,
+  "scoreB": 2.232,
+  "centroid": [
+   47.72738,
+   10.32438
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Kreuzbergele",
+  "hw": "residential",
+  "len": 198,
+  "degree": 2,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.232,
+  "centroid": [
+   47.71239,
+   10.32779
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Fischersteige",
+  "hw": "pedestrian",
+  "len": 89,
+  "degree": 3,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 16.3,
+  "scoreB": 2.227,
+  "centroid": [
+   47.72583,
+   10.31568
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Arnikaweg",
+  "hw": "living_street",
+  "len": 197,
+  "degree": 2,
+  "addr": 25,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.226,
+  "centroid": [
+   47.72459,
+   10.29924
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Strigelstraße",
+  "hw": "residential",
+  "len": 110,
+  "degree": 3,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.22,
+  "centroid": [
+   47.71554,
+   10.31057
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Theaterstraße",
+  "hw": "residential",
+  "len": 110,
+  "degree": 3,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 3.5999999999999996,
+  "scoreB": 2.22,
+  "centroid": [
+   47.72761,
+   10.31737
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bleicheröschstraße",
+  "hw": "residential",
+  "len": 119,
+  "degree": 2,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.216,
+  "centroid": [
+   47.72933,
+   10.32566
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sailerstraße",
+  "hw": "residential",
+  "len": 185,
+  "degree": 2,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.216,
+  "centroid": [
+   47.71368,
+   10.33443
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Flachswiesenweg",
+  "hw": "residential",
+  "len": 320,
+  "degree": 2,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 1.2,
+  "scoreB": 2.216,
+  "centroid": [
+   47.73638,
+   10.35533
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Marienstraße",
+  "hw": "residential",
+  "len": 118,
+  "degree": 2,
+  "addr": 16,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.199,
+  "centroid": [
+   47.704,
+   10.3237
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Konebergweg",
+  "hw": "residential",
+  "len": 135,
+  "degree": 2,
+  "addr": 16,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.199,
+  "centroid": [
+   47.71399,
+   10.29378
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kleiner Kornhausplatz",
+  "hw": "residential",
+  "len": 76,
+  "degree": 4,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.189,
+  "centroid": [
+   47.72887,
+   10.30935
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Spitalhofstraße",
+  "hw": "unclassified",
+  "len": 310,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.182,
+  "centroid": [
+   47.7317,
+   10.33292
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Grüntenweg",
+  "hw": "residential",
+  "len": 109,
+  "degree": 1,
+  "addr": 61,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.181,
+  "centroid": [
+   47.70904,
+   10.30687
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Falchenstraße",
+  "hw": "residential",
+  "len": 274,
+  "degree": 2,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.18,
+  "centroid": [
+   47.7072,
+   10.33117
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Burghaldegasse",
+  "hw": "residential",
+  "len": 132,
+  "degree": 2,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.18,
+  "centroid": [
+   47.72389,
+   10.32175
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Innere Rottach",
+  "hw": "living_street",
+  "len": 343,
+  "degree": 2,
+  "addr": 21,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.176,
+  "centroid": [
+   47.73576,
+   10.30697
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Thermenstraße",
+  "hw": "residential",
+  "len": 217,
+  "degree": 3,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 1.4,
+  "scoreB": 2.174,
+  "centroid": [
+   47.7274,
+   10.32607
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Illerdamm",
+  "hw": "residential",
+  "len": 977,
+  "degree": 3,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 2.6,
+  "scoreB": 2.174,
+  "centroid": [
+   47.7298,
+   10.32016
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reiserweg",
+  "hw": "residential",
+  "len": 80,
+  "degree": 3,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.174,
+  "centroid": [
+   47.72954,
+   10.30533
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kremserstraße",
+  "hw": "residential",
+  "len": 313,
+  "degree": 1,
+  "addr": 57,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.161,
+  "centroid": [
+   47.70158,
+   10.32393
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Bach",
+  "hw": "residential",
+  "len": 395,
+  "degree": 1,
+  "addr": 57,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.161,
+  "centroid": [
+   47.75277,
+   10.29284
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Hohen Weg",
+  "hw": "residential",
+  "len": 337,
+  "degree": 2,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.161,
+  "centroid": [
+   47.72386,
+   10.29979
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ulrich-Mair-Straße",
+  "hw": "residential",
+  "len": 185,
+  "degree": 2,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.161,
+  "centroid": [
+   47.71794,
+   10.30755
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bleicherstraße",
+  "hw": "residential",
+  "len": 966,
+  "degree": 2,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 5.5,
+  "scoreB": 2.161,
+  "centroid": [
+   47.73994,
+   10.32568
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zucalliweg",
+  "hw": "residential",
+  "len": 178,
+  "degree": 2,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.161,
+  "centroid": [
+   47.71202,
+   10.30068
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kettelerweg",
+  "hw": "residential",
+  "len": 319,
+  "degree": 1,
+  "addr": 55,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.151,
+  "centroid": [
+   47.72408,
+   10.32722
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Danziger Straße",
+  "hw": "residential",
+  "len": 170,
+  "degree": 2,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 2.14,
+  "centroid": [
+   47.7385,
+   10.29841
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reichenberger Straße",
+  "hw": "residential",
+  "len": 171,
+  "degree": 2,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.14,
+  "centroid": [
+   47.71869,
+   10.32663
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kellenbergerstraße",
+  "hw": "residential",
+  "len": 178,
+  "degree": 2,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.14,
+  "centroid": [
+   47.72845,
+   10.33222
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Klosterwiese",
+  "hw": "residential",
+  "len": 238,
+  "degree": 1,
+  "addr": 52,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.134,
+  "centroid": [
+   47.72922,
+   10.33724
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Baumannweg",
+  "hw": "residential",
+  "len": 182,
+  "degree": 3,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.119,
+  "centroid": [
+   47.72895,
+   10.3051
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rosenauberg",
+  "hw": "residential",
+  "len": 172,
+  "degree": 3,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 2.119,
+  "centroid": [
+   47.71738,
+   10.32536
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Haggenmüllerstraße",
+  "hw": "residential",
+  "len": 154,
+  "degree": 2,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.118,
+  "centroid": [
+   47.72425,
+   10.30385
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Jägerstraße",
+  "hw": "residential",
+  "len": 176,
+  "degree": 2,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.118,
+  "centroid": [
+   47.72282,
+   10.31224
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": true,
+  "name": "Hintere Rottach",
+  "hw": "residential",
+  "len": 855,
+  "degree": 2,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 1.3,
+  "scoreB": 2.118,
+  "centroid": [
+   47.73062,
+   10.29521
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ravensburger Straße",
+  "hw": "residential",
+  "len": 184,
+  "degree": 2,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.118,
+  "centroid": [
+   47.71442,
+   10.28757
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Geschwister-Scholl-Straße",
+  "hw": "residential",
+  "len": 49,
+  "degree": 2,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.118,
+  "centroid": [
+   47.71159,
+   10.33271
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Brunellenweg",
+  "hw": "residential",
+  "len": 293,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.094,
+  "centroid": [
+   47.72353,
+   10.29814
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schwaighauser Weg",
+  "hw": "residential",
+  "len": 243,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 2.094,
+  "centroid": [
+   47.72212,
+   10.31018
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mühlweg",
+  "hw": "residential",
+  "len": 151,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.094,
+  "centroid": [
+   47.72731,
+   10.30713
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Föhrenweg",
+  "hw": "residential",
+  "len": 72,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.094,
+  "centroid": [
+   47.70723,
+   10.3187
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Multscherweg",
+  "hw": "residential",
+  "len": 138,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.094,
+  "centroid": [
+   47.73166,
+   10.34317
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Taxisweg",
+  "hw": "residential",
+  "len": 329,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.094,
+  "centroid": [
+   47.73898,
+   10.306
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Siedlerweg",
+  "hw": "residential",
+  "len": 277,
+  "degree": 1,
+  "addr": 45,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.092,
+  "centroid": [
+   47.72322,
+   10.33714
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wilhelm-Löhe-Weg",
+  "hw": "residential",
+  "len": 113,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.068,
+  "centroid": [
+   47.7307,
+   10.30346
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Aggensteinstraße",
+  "hw": "residential",
+  "len": 168,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.068,
+  "centroid": [
+   47.70993,
+   10.30868
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Welfenstraße",
+  "hw": "residential",
+  "len": 128,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.068,
+  "centroid": [
+   47.70945,
+   10.33584
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beim Scharfrichter",
+  "hw": "residential",
+  "len": 158,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.068,
+  "centroid": [
+   47.73951,
+   10.30973
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Allensteiner Weg",
+  "hw": "residential",
+  "len": 161,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.068,
+  "centroid": [
+   47.73733,
+   10.29831
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Waltenbergerallee",
+  "hw": "residential",
+  "len": 248,
+  "degree": 4,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.067,
+  "centroid": [
+   47.71177,
+   10.3053
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zölchstraße",
+  "hw": "residential",
+  "len": 271,
+  "degree": 1,
+  "addr": 41,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.064,
+  "centroid": [
+   47.7179,
+   10.29443
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Haubenschloßplatz",
+  "hw": "residential",
+  "len": 26,
+  "degree": 3,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 2.052,
+  "centroid": [
+   47.71711,
+   10.30679
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Auf dem Drumlin",
+  "hw": "residential",
+  "len": 117,
+  "degree": 3,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.052,
+  "centroid": [
+   47.72752,
+   10.33217
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Dompfaffweg",
+  "hw": "residential",
+  "len": 218,
+  "degree": 1,
+  "addr": 39,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.05,
+  "centroid": [
+   47.73513,
+   10.28746
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beim Rottacheck",
+  "hw": "residential",
+  "len": 207,
+  "degree": 2,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.039,
+  "centroid": [
+   47.73098,
+   10.29482
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ertingerweg",
+  "hw": "residential",
+  "len": 148,
+  "degree": 2,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.039,
+  "centroid": [
+   47.71603,
+   10.30176
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ziegelwiesstraße",
+  "hw": "residential",
+  "len": 195,
+  "degree": 2,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.039,
+  "centroid": [
+   47.70924,
+   10.32629
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Oskar-Maria-Graf-Straße",
+  "hw": "residential",
+  "len": 114,
+  "degree": 2,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.039,
+  "centroid": [
+   47.71482,
+   10.33814
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Margarethenstraße",
+  "hw": "residential",
+  "len": 132,
+  "degree": 2,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.039,
+  "centroid": [
+   47.72407,
+   10.30528
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Miesenbacher Straße",
+  "hw": "residential",
+  "len": 298,
+  "degree": 1,
+  "addr": 37,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.034,
+  "centroid": [
+   47.7028,
+   10.32506
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Großer Kornhausplatz",
+  "hw": "living_street",
+  "len": 48,
+  "degree": 3,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 1.3,
+  "scoreB": 2.019,
+  "centroid": [
+   47.72903,
+   10.30971
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "In der Eich",
+  "hw": "living_street",
+  "len": 284,
+  "degree": 2,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 2.018,
+  "centroid": [
+   47.70245,
+   10.31856
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ákosweg",
+  "hw": "living_street",
+  "len": 396,
+  "degree": 1,
+  "addr": 48,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 2.011,
+  "centroid": [
+   47.7034,
+   10.31728
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Adalbert-Stifter-Weg",
+  "hw": "residential",
+  "len": 81,
+  "degree": 2,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.008,
+  "centroid": [
+   47.73364,
+   10.31358
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hohenstaufenstraße",
+  "hw": "residential",
+  "len": 87,
+  "degree": 2,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.008,
+  "centroid": [
+   47.70949,
+   10.33499
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hochwegstraße",
+  "hw": "residential",
+  "len": 93,
+  "degree": 2,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 2.008,
+  "centroid": [
+   47.70391,
+   10.32535
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Friedrichstraße",
+  "hw": "residential",
+  "len": 194,
+  "degree": 2,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 2.008,
+  "centroid": [
+   47.71361,
+   10.32709
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mittelgasse",
+  "hw": "living_street",
+  "len": 92,
+  "degree": 2,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.994,
+  "centroid": [
+   47.72368,
+   10.32243
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Calgeerstraße",
+  "hw": "residential",
+  "len": 179,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 1.972,
+  "centroid": [
+   47.71413,
+   10.31615
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Pulvermühlweg",
+  "hw": "residential",
+  "len": 1212,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.972,
+  "centroid": [
+   47.71501,
+   10.27907
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Steile Straße",
+  "hw": "residential",
+  "len": 118,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.972,
+  "centroid": [
+   47.73243,
+   10.30813
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gesellenweg",
+  "hw": "residential",
+  "len": 171,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.972,
+  "centroid": [
+   47.73241,
+   10.30938
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gielsbergstraße",
+  "hw": "residential",
+  "len": 100,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.972,
+  "centroid": [
+   47.72775,
+   10.305
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Seeanger",
+  "hw": "residential",
+  "len": 144,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.972,
+  "centroid": [
+   47.71613,
+   10.30226
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Überlinger Straße",
+  "hw": "residential",
+  "len": 230,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.972,
+  "centroid": [
+   47.71548,
+   10.28658
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Elsterweg",
+  "hw": "residential",
+  "len": 126,
+  "degree": 2,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.972,
+  "centroid": [
+   47.73709,
+   10.29281
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Pulvergasse",
+  "hw": "living_street",
+  "len": 108,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.968,
+  "centroid": [
+   47.72318,
+   10.32256
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zeisigweg",
+  "hw": "living_street",
+  "len": 146,
+  "degree": 2,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.968,
+  "centroid": [
+   47.731,
+   10.29007
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Birkensteig",
+  "hw": "residential",
+  "len": 140,
+  "degree": 3,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 1.966,
+  "centroid": [
+   47.71942,
+   10.30661
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wertachweg",
+  "hw": "residential",
+  "len": 153,
+  "degree": 3,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.966,
+  "centroid": [
+   47.74922,
+   10.29381
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Weberei",
+  "hw": "living_street",
+  "len": 282,
+  "degree": 1,
+  "addr": 40,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.957,
+  "centroid": [
+   47.71888,
+   10.3208
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Höfatsweg",
+  "hw": "residential",
+  "len": 90,
+  "degree": 1,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.953,
+  "centroid": [
+   47.71137,
+   10.30313
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Oberfeld",
+  "hw": "residential",
+  "len": 150,
+  "degree": 1,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.953,
+  "centroid": [
+   47.73889,
+   10.29544
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Trienter Straße",
+  "hw": "residential",
+  "len": 330,
+  "degree": 1,
+  "addr": 27,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.943,
+  "centroid": [
+   47.71888,
+   10.33622
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Sutt",
+  "hw": "pedestrian",
+  "len": 97,
+  "degree": 2,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 7.4,
+  "scoreB": 1.939,
+  "centroid": [
+   47.7252,
+   10.31626
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Lützelburg",
+  "hw": "residential",
+  "len": 221,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.932,
+  "centroid": [
+   47.72201,
+   10.31945
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Krottenkopfstraße",
+  "hw": "residential",
+  "len": 121,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.932,
+  "centroid": [
+   47.71067,
+   10.30915
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Förderreutherweg",
+  "hw": "residential",
+  "len": 180,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.932,
+  "centroid": [
+   47.72179,
+   10.30461
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bischof-Haneberg-Straße",
+  "hw": "residential",
+  "len": 175,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.932,
+  "centroid": [
+   47.72931,
+   10.34329
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Linggener Straße",
+  "hw": "unclassified",
+  "len": 873,
+  "degree": 2,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 1.928,
+  "centroid": [
+   47.71702,
+   10.34264
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lämmlings",
+  "hw": "unclassified",
+  "len": 934,
+  "degree": 2,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 1.928,
+  "centroid": [
+   47.73029,
+   10.26699
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Nebelhornstraße",
+  "hw": "residential",
+  "len": 152,
+  "degree": 1,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.909,
+  "centroid": [
+   47.70947,
+   10.30864
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Liechtensteiner Straße",
+  "hw": "residential",
+  "len": 244,
+  "degree": 1,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.909,
+  "centroid": [
+   47.71287,
+   10.28155
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Steinbruchweg",
+  "hw": "residential",
+  "len": 304,
+  "degree": 1,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.909,
+  "centroid": [
+   47.71341,
+   10.33182
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Troppauer Weg",
+  "hw": "residential",
+  "len": 92,
+  "degree": 1,
+  "addr": 24,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.909,
+  "centroid": [
+   47.73718,
+   10.33474
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Rottach",
+  "hw": "residential",
+  "len": 106,
+  "degree": 1,
+  "addr": 23,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.897,
+  "centroid": [
+   47.73373,
+   10.29869
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Franz-Sperr-Straße",
+  "hw": "residential",
+  "len": 285,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.73053,
+   10.32464
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Merktstraße",
+  "hw": "residential",
+  "len": 198,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.886,
+  "centroid": [
+   47.72825,
+   10.32702
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Henggeweg",
+  "hw": "residential",
+  "len": 71,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.73569,
+   10.30801
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Georg-Krug-Straße",
+  "hw": "residential",
+  "len": 237,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.73791,
+   10.33622
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bürgermeister-Hummel-Straße",
+  "hw": "residential",
+  "len": 70,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.72605,
+   10.33513
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ulrich-Rist-Straße",
+  "hw": "residential",
+  "len": 82,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.72579,
+   10.33509
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hieronymus-Hau-Straße",
+  "hw": "residential",
+  "len": 94,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.7315,
+   10.3431
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Meisenweg",
+  "hw": "residential",
+  "len": 143,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.73415,
+   10.29219
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bleicher Weiher",
+  "hw": "residential",
+  "len": 303,
+  "degree": 2,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.886,
+  "centroid": [
+   47.74893,
+   10.29796
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sebastian-Kneipp-Straße",
+  "hw": "living_street",
+  "len": 124,
+  "degree": 1,
+  "addr": 31,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.883,
+  "centroid": [
+   47.72978,
+   10.33378
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gleiwitzer Straße",
+  "hw": "living_street",
+  "len": 133,
+  "degree": 1,
+  "addr": 30,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.873,
+  "centroid": [
+   47.71692,
+   10.33565
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Hehle",
+  "hw": "residential",
+  "len": 77,
+  "degree": 1,
+  "addr": 21,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.87,
+  "centroid": [
+   47.70835,
+   10.3321
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Schloßgut",
+  "hw": "residential",
+  "len": 267,
+  "degree": 1,
+  "addr": 21,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 1.87,
+  "centroid": [
+   47.72574,
+   10.33856
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Neisser Straße",
+  "hw": "living_street",
+  "len": 423,
+  "degree": 1,
+  "addr": 28,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.853,
+  "centroid": [
+   47.7159,
+   10.33913
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schwarzener Weg",
+  "hw": "unclassified",
+  "len": 142,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.852,
+  "centroid": [
+   47.74841,
+   10.28054
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hinter'm Siechenbach",
+  "hw": "residential",
+  "len": 104,
+  "degree": 3,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.844,
+  "centroid": [
+   47.73524,
+   10.32359
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kurt-Blaschke-Straße",
+  "hw": "residential",
+  "len": 281,
+  "degree": 3,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 3.1,
+  "scoreB": 1.844,
+  "centroid": [
+   47.74364,
+   10.30286
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Straboweg",
+  "hw": "residential",
+  "len": 213,
+  "degree": 1,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.842,
+  "centroid": [
+   47.72482,
+   10.33387
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Tilsiter Straße",
+  "hw": "residential",
+  "len": 343,
+  "degree": 1,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.842,
+  "centroid": [
+   47.73774,
+   10.30165
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Trinkwalderweg",
+  "hw": "residential",
+  "len": 228,
+  "degree": 1,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.842,
+  "centroid": [
+   47.76499,
+   10.3345
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Schlößle",
+  "hw": "pedestrian",
+  "len": 88,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 9.3,
+  "scoreB": 1.832,
+  "centroid": [
+   47.72622,
+   10.31453
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Angelica-Kauffmann-Weg",
+  "hw": "living_street",
+  "len": 94,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.832,
+  "centroid": [
+   47.76057,
+   10.29221
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Promenadestraße",
+  "hw": "pedestrian",
+  "len": 76,
+  "degree": 2,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 5.1,
+  "scoreB": 1.832,
+  "centroid": [
+   47.7265,
+   10.3139
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rosenau",
+  "hw": "living_street",
+  "len": 514,
+  "degree": 1,
+  "addr": 26,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.832,
+  "centroid": [
+   47.71923,
+   10.32409
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Berggässele",
+  "hw": "residential",
+  "len": 68,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.831,
+  "centroid": [
+   47.72905,
+   10.30564
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hermannstraße",
+  "hw": "residential",
+  "len": 113,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.831,
+  "centroid": [
+   47.71655,
+   10.30788
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Zu den Eschen",
+  "hw": "residential",
+  "len": 50,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.831,
+  "centroid": [
+   47.72177,
+   10.30292
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mittleres Entenmoos",
+  "hw": "residential",
+  "len": 43,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.831,
+  "centroid": [
+   47.73036,
+   10.3103
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eicher Kapellenweg",
+  "hw": "residential",
+  "len": 82,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.831,
+  "centroid": [
+   47.70387,
+   10.31481
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Unter'm Bleicherösch",
+  "hw": "residential",
+  "len": 138,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.831,
+  "centroid": [
+   47.72892,
+   10.32318
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Edisonstraße",
+  "hw": "residential",
+  "len": 104,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 4.5,
+  "scoreB": 1.831,
+  "centroid": [
+   47.74653,
+   10.32392
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Alpenrosenstraße",
+  "hw": "residential",
+  "len": 142,
+  "degree": 2,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 1.3,
+  "scoreB": 1.831,
+  "centroid": [
+   47.72119,
+   10.31681
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Hof Stiftallmey",
+  "hw": "residential",
+  "len": 278,
+  "degree": 1,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.826,
+  "centroid": [
+   47.71385,
+   10.28306
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Jakob-Zeller-Straße",
+  "hw": "residential",
+  "len": 267,
+  "degree": 1,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 1.826,
+  "centroid": [
+   47.76246,
+   10.29351
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Binzenrieder Weg",
+  "hw": "residential",
+  "len": 213,
+  "degree": 1,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.826,
+  "centroid": [
+   47.75271,
+   10.32068
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Straßacker",
+  "hw": "residential",
+  "len": 165,
+  "degree": 1,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.826,
+  "centroid": [
+   47.76358,
+   10.33444
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Frickenland",
+  "hw": "living_street",
+  "len": 392,
+  "degree": 1,
+  "addr": 25,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.821,
+  "centroid": [
+   47.76288,
+   10.33754
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Franz-Weiß-Straße",
+  "hw": "residential",
+  "len": 265,
+  "degree": 1,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.81,
+  "centroid": [
+   47.70903,
+   10.27711
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wiggenhöhe",
+  "hw": "residential",
+  "len": 174,
+  "degree": 1,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.81,
+  "centroid": [
+   47.76386,
+   10.3371
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Elisabeth-Duda-Hartnig-Straße",
+  "hw": "residential",
+  "len": 148,
+  "degree": 1,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.81,
+  "centroid": [
+   47.72006,
+   10.33994
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bad Dürkheimer Weg",
+  "hw": "residential",
+  "len": 172,
+  "degree": 1,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 1.81,
+  "centroid": [
+   47.73583,
+   10.33333
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Vilsweg",
+  "hw": "residential",
+  "len": 293,
+  "degree": 1,
+  "addr": 17,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.81,
+  "centroid": [
+   47.7462,
+   10.29407
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Staudach bei Mariaberg",
+  "hw": "unclassified",
+  "len": 1261,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.807,
+  "centroid": [
+   47.72887,
+   10.28689
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reutlinger Straße",
+  "hw": "residential",
+  "len": 282,
+  "degree": 1,
+  "addr": 16,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.793,
+  "centroid": [
+   47.71602,
+   10.28986
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Buchauer Weg",
+  "hw": "residential",
+  "len": 173,
+  "degree": 1,
+  "addr": 16,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.793,
+  "centroid": [
+   47.7157,
+   10.2832
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Oppelner Straße",
+  "hw": "living_street",
+  "len": 206,
+  "degree": 1,
+  "addr": 22,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.784,
+  "centroid": [
+   47.7167,
+   10.33478
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wessobrunner Straße",
+  "hw": "residential",
+  "len": 124,
+  "degree": 1,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.775,
+  "centroid": [
+   47.72742,
+   10.33515
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Fischer-von-Erlach-Straße",
+  "hw": "residential",
+  "len": 114,
+  "degree": 1,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.775,
+  "centroid": [
+   47.72777,
+   10.33509
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Buchenweg",
+  "hw": "residential",
+  "len": 76,
+  "degree": 1,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.775,
+  "centroid": [
+   47.70041,
+   10.31632
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lux-Maurus-Straße",
+  "hw": "residential",
+  "len": 164,
+  "degree": 1,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.775,
+  "centroid": [
+   47.73089,
+   10.34365
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Alfred-Kranzfelder-Straße",
+  "hw": "residential",
+  "len": 48,
+  "degree": 1,
+  "addr": 15,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.775,
+  "centroid": [
+   47.73919,
+   10.31058
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Völkstraße",
+  "hw": "residential",
+  "len": 112,
+  "degree": 2,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.765,
+  "centroid": [
+   47.71603,
+   10.31057
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Franz-Tröger-Straße",
+  "hw": "residential",
+  "len": 88,
+  "degree": 2,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.765,
+  "centroid": [
+   47.73178,
+   10.31148
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Milchgasse",
+  "hw": "residential",
+  "len": 40,
+  "degree": 2,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.765,
+  "centroid": [
+   47.72972,
+   10.3055
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sallerstraße",
+  "hw": "residential",
+  "len": 72,
+  "degree": 2,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.765,
+  "centroid": [
+   47.70663,
+   10.31717
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Manzweg",
+  "hw": "living_street",
+  "len": 191,
+  "degree": 1,
+  "addr": 20,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.757,
+  "centroid": [
+   47.70169,
+   10.31889
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gottlob-Schüßel-Weg",
+  "hw": "residential",
+  "len": 133,
+  "degree": 1,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.756,
+  "centroid": [
+   47.70759,
+   10.27498
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Häberlinweg",
+  "hw": "residential",
+  "len": 144,
+  "degree": 1,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 1.756,
+  "centroid": [
+   47.76224,
+   10.33532
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gebrüder-Asam-Straße",
+  "hw": "residential",
+  "len": 92,
+  "degree": 1,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.756,
+  "centroid": [
+   47.7281,
+   10.33509
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eichendorffweg",
+  "hw": "residential",
+  "len": 181,
+  "degree": 1,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.756,
+  "centroid": [
+   47.71531,
+   10.33536
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Leichtleweg",
+  "hw": "residential",
+  "len": 323,
+  "degree": 1,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.756,
+  "centroid": [
+   47.71994,
+   10.30908
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lena-Christ-Weg",
+  "hw": "living_street",
+  "len": 144,
+  "degree": 1,
+  "addr": 19,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.742,
+  "centroid": [
+   47.72276,
+   10.29444
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wurzacher Weg",
+  "hw": "residential",
+  "len": 108,
+  "degree": 1,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.735,
+  "centroid": [
+   47.71766,
+   10.2848
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bischof-Freundorfer-Weg",
+  "hw": "residential",
+  "len": 380,
+  "degree": 1,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 8.5,
+  "scoreB": 1.735,
+  "centroid": [
+   47.73328,
+   10.30424
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Althausstraße",
+  "hw": "residential",
+  "len": 212,
+  "degree": 1,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.735,
+  "centroid": [
+   47.73017,
+   10.33735
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Robert-Koch-Weg",
+  "hw": "residential",
+  "len": 166,
+  "degree": 1,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.735,
+  "centroid": [
+   47.72926,
+   10.30359
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beim Keck",
+  "hw": "residential",
+  "len": 202,
+  "degree": 1,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.735,
+  "centroid": [
+   47.73192,
+   10.3246
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Starenweg",
+  "hw": "residential",
+  "len": 96,
+  "degree": 1,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.735,
+  "centroid": [
+   47.73445,
+   10.29465
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Quiberonstraße",
+  "hw": "living_street",
+  "len": 155,
+  "degree": 1,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.726,
+  "centroid": [
+   47.70809,
+   10.32833
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Carl-Rabus-Straße",
+  "hw": "living_street",
+  "len": 247,
+  "degree": 1,
+  "addr": 18,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.726,
+  "centroid": [
+   47.71698,
+   10.33981
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Augarten",
+  "hw": "residential",
+  "len": 331,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.713,
+  "centroid": [
+   47.73727,
+   10.31989
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hohenemser Weg",
+  "hw": "residential",
+  "len": 88,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.713,
+  "centroid": [
+   47.71327,
+   10.28085
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Steinbichl",
+  "hw": "residential",
+  "len": 172,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.713,
+  "centroid": [
+   47.70525,
+   10.32438
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Linus-Seif-Platz",
+  "hw": "residential",
+  "len": 115,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.713,
+  "centroid": [
+   47.73067,
+   10.3421
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Steig",
+  "hw": "residential",
+  "len": 70,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.713,
+  "centroid": [
+   47.76464,
+   10.32053
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Max-Schaidhauf-Straße",
+  "hw": "residential",
+  "len": 47,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.713,
+  "centroid": [
+   47.70673,
+   10.33094
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "St.-Mang-Brücke",
+  "hw": "tertiary",
+  "len": 51,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.693,
+  "centroid": [
+   47.72509,
+   10.32283
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Heggersbach",
+  "hw": "living_street",
+  "len": 272,
+  "degree": 1,
+  "addr": 16,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.693,
+  "centroid": [
+   47.73084,
+   10.29165
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Jörg-Lederer-Weg",
+  "hw": "residential",
+  "len": 230,
+  "degree": 1,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.689,
+  "centroid": [
+   47.7121,
+   10.30434
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Adelharzer Weg",
+  "hw": "residential",
+  "len": 1102,
+  "degree": 1,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.689,
+  "centroid": [
+   47.70201,
+   10.30602
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Benzstraße",
+  "hw": "residential",
+  "len": 370,
+  "degree": 1,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.689,
+  "centroid": [
+   47.75545,
+   10.32302
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Balthasar-Neumann-Straße",
+  "hw": "residential",
+  "len": 108,
+  "degree": 1,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.689,
+  "centroid": [
+   47.72707,
+   10.3352
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Pater-Odilo-Weg",
+  "hw": "residential",
+  "len": 77,
+  "degree": 1,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.689,
+  "centroid": [
+   47.71034,
+   10.29757
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eichbergweg",
+  "hw": "residential",
+  "len": 233,
+  "degree": 1,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.689,
+  "centroid": [
+   47.75349,
+   10.32107
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Inge-Nimz-Weg",
+  "hw": "residential",
+  "len": 149,
+  "degree": 1,
+  "addr": 11,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.689,
+  "centroid": [
+   47.7259,
+   10.33319
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rudolf-Zorn-Straße",
+  "hw": "residential",
+  "len": 122,
+  "degree": 2,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.678,
+  "centroid": [
+   47.73113,
+   10.29916
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Anton-Fehr-Straße",
+  "hw": "residential",
+  "len": 139,
+  "degree": 2,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.678,
+  "centroid": [
+   47.73527,
+   10.33621
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Stoffels",
+  "hw": "unclassified",
+  "len": 505,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 1.2,
+  "scoreB": 1.676,
+  "centroid": [
+   47.71984,
+   10.26832
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bräuhausberg",
+  "hw": "living_street",
+  "len": 95,
+  "degree": 2,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.665,
+  "centroid": [
+   47.72956,
+   10.30961
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schraudystraße",
+  "hw": "residential",
+  "len": 116,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.663,
+  "centroid": [
+   47.71817,
+   10.29629
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Franz-Xaver-Unterseher-Weg",
+  "hw": "residential",
+  "len": 174,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.663,
+  "centroid": [
+   47.70985,
+   10.27777
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Lindenberg",
+  "hw": "residential",
+  "len": 197,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.663,
+  "centroid": [
+   47.72622,
+   10.33125
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Heubach",
+  "hw": "residential",
+  "len": 156,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.663,
+  "centroid": [
+   47.71135,
+   10.33061
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sligostraße",
+  "hw": "residential",
+  "len": 114,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.663,
+  "centroid": [
+   47.71793,
+   10.3384
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hoffeldweg",
+  "hw": "residential",
+  "len": 145,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.663,
+  "centroid": [
+   47.7302,
+   10.30572
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bei der Wagnerei",
+  "hw": "living_street",
+  "len": 244,
+  "degree": 1,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.656,
+  "centroid": [
+   47.75039,
+   10.28927
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reinhard-Furrer-Weg",
+  "hw": "living_street",
+  "len": 180,
+  "degree": 1,
+  "addr": 14,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.656,
+  "centroid": [
+   47.72565,
+   10.294
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Albert-Ott-Straße",
+  "hw": "residential",
+  "len": 329,
+  "degree": 3,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 4.8,
+  "scoreB": 1.636,
+  "centroid": [
+   47.71966,
+   10.31552
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Albert-Wehr-Platz",
+  "hw": "residential",
+  "len": 62,
+  "degree": 3,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.636,
+  "centroid": [
+   47.7256,
+   10.31341
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schleiengasse",
+  "hw": "residential",
+  "len": 60,
+  "degree": 3,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.636,
+  "centroid": [
+   47.72875,
+   10.30602
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Tierzuchtstraße",
+  "hw": "residential",
+  "len": 117,
+  "degree": 3,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 1.636,
+  "centroid": [
+   47.72029,
+   10.31746
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Oertelweg",
+  "hw": "living_street",
+  "len": 131,
+  "degree": 1,
+  "addr": 13,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.635,
+  "centroid": [
+   47.71067,
+   10.30675
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gebirgsjägerweg",
+  "hw": "residential",
+  "len": 126,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.71473,
+   10.30861
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gustav-Rett-Weg",
+  "hw": "residential",
+  "len": 80,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.70646,
+   10.27432
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hieberstraße",
+  "hw": "residential",
+  "len": 366,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 1.634,
+  "centroid": [
+   47.71323,
+   10.30351
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Dominikus-Zimmermann-Straße",
+  "hw": "residential",
+  "len": 90,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.72674,
+   10.33523
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Anni-Staehlin-Straße",
+  "hw": "residential",
+  "len": 107,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.71896,
+   10.3392
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hebelstraße",
+  "hw": "residential",
+  "len": 138,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.71304,
+   10.33459
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Agnes-Wyssach-Straße",
+  "hw": "residential",
+  "len": 100,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.72038,
+   10.33746
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Franz-von-Ried-Straße",
+  "hw": "residential",
+  "len": 109,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.73698,
+   10.30834
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Korbinianweg",
+  "hw": "residential",
+  "len": 69,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.634,
+  "centroid": [
+   47.74036,
+   10.30242
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Crescentia-Höß-Weg",
+  "hw": "living_street",
+  "len": 93,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.613,
+  "centroid": [
+   47.72451,
+   10.29445
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ernst-Mayr-Weg",
+  "hw": "living_street",
+  "len": 252,
+  "degree": 1,
+  "addr": 12,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.613,
+  "centroid": [
+   47.73347,
+   10.28745
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Leubastobel",
+  "hw": "residential",
+  "len": 131,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 1.602,
+  "centroid": [
+   47.76674,
+   10.33531
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hohe Gasse",
+  "hw": "residential",
+  "len": 160,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.602,
+  "centroid": [
+   47.7281,
+   10.3066
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ursula-von-Hattenberg-Weg",
+  "hw": "residential",
+  "len": 89,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.602,
+  "centroid": [
+   47.75262,
+   10.31818
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Ziegelstadel",
+  "hw": "residential",
+  "len": 179,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 1.602,
+  "centroid": [
+   47.7476,
+   10.29959
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Chemnitzer Weg",
+  "hw": "residential",
+  "len": 80,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.602,
+  "centroid": [
+   47.73653,
+   10.30479
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kuckuckweg",
+  "hw": "residential",
+  "len": 88,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.602,
+  "centroid": [
+   47.73504,
+   10.29422
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Messerschmittstraße",
+  "hw": "residential",
+  "len": 388,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.602,
+  "centroid": [
+   47.75552,
+   10.31944
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Klingener Weg",
+  "hw": "unclassified",
+  "len": 1507,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 1.4,
+  "scoreB": 1.599,
+  "centroid": [
+   47.71967,
+   10.35338
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Buchösch",
+  "hw": "unclassified",
+  "len": 1326,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.599,
+  "centroid": [
+   47.74482,
+   10.36195
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Oberes Entenmoos",
+  "hw": "living_street",
+  "len": 66,
+  "degree": 2,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.578,
+  "centroid": [
+   47.73017,
+   10.30975
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Spechtweg",
+  "hw": "living_street",
+  "len": 222,
+  "degree": 2,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.578,
+  "centroid": [
+   47.73788,
+   10.29464
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Konstanzer Straße",
+  "hw": "residential",
+  "len": 122,
+  "degree": 1,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.567,
+  "centroid": [
+   47.71454,
+   10.28202
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Maybachstraße",
+  "hw": "residential",
+  "len": 203,
+  "degree": 1,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.567,
+  "centroid": [
+   47.76298,
+   10.32144
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hugo-von-Höfl-Platz",
+  "hw": "residential",
+  "len": 103,
+  "degree": 1,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.567,
+  "centroid": [
+   47.73135,
+   10.34204
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Unter'm Bucharts",
+  "hw": "residential",
+  "len": 76,
+  "degree": 1,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.567,
+  "centroid": [
+   47.71114,
+   10.29642
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Marie-Juchacz-Weg",
+  "hw": "living_street",
+  "len": 113,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.563,
+  "centroid": [
+   47.72386,
+   10.2945
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Udo-Scholz-Weg",
+  "hw": "living_street",
+  "len": 102,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.563,
+  "centroid": [
+   47.72418,
+   10.29446
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Neubronnerstraße",
+  "hw": "living_street",
+  "len": 175,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.563,
+  "centroid": [
+   47.71316,
+   10.32952
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lisl-Zach-Weg",
+  "hw": "living_street",
+  "len": 168,
+  "degree": 1,
+  "addr": 10,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.563,
+  "centroid": [
+   47.72227,
+   10.29386
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Traubenweg",
+  "hw": "residential",
+  "len": 88,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.557,
+  "centroid": [
+   47.73005,
+   10.31074
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Honeggerstraße",
+  "hw": "residential",
+  "len": 69,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.557,
+  "centroid": [
+   47.70305,
+   10.32222
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Adam-Hönig-Straße",
+  "hw": "residential",
+  "len": 167,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.557,
+  "centroid": [
+   47.71045,
+   10.28869
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ankergässele",
+  "hw": "living_street",
+  "len": 41,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.534,
+  "centroid": [
+   47.72517,
+   10.32071
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Paul-Diethei-Straße",
+  "hw": "living_street",
+  "len": 111,
+  "degree": 1,
+  "addr": 9,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.534,
+  "centroid": [
+   47.71038,
+   10.30448
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wiesberg",
+  "hw": "residential",
+  "len": 71,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.527,
+  "centroid": [
+   47.71731,
+   10.31574
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ferdinand-Beutel-Weg",
+  "hw": "residential",
+  "len": 251,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.527,
+  "centroid": [
+   47.71965,
+   10.31978
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Elias-Holl-Straße",
+  "hw": "residential",
+  "len": 66,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.527,
+  "centroid": [
+   47.72639,
+   10.33523
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rübezahlweg",
+  "hw": "residential",
+  "len": 156,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.527,
+  "centroid": [
+   47.71737,
+   10.32795
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Brand",
+  "hw": "residential",
+  "len": 209,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.527,
+  "centroid": [
+   47.74915,
+   10.28512
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Magdalenenweg",
+  "hw": "residential",
+  "len": 87,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.527,
+  "centroid": [
+   47.75915,
+   10.29542
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Joseph-Kösel-Weg",
+  "hw": "residential",
+  "len": 101,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.527,
+  "centroid": [
+   47.7276,
+   10.30746
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Fasanenweg",
+  "hw": "residential",
+  "len": 82,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.527,
+  "centroid": [
+   47.73635,
+   10.2935
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Bachtelweiher",
+  "hw": "unclassified",
+  "len": 186,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 1.8,
+  "scoreB": 1.523,
+  "centroid": [
+   47.72078,
+   10.34348
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reisachmühle",
+  "hw": "unclassified",
+  "len": 275,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 1.2,
+  "scoreB": 1.523,
+  "centroid": [
+   47.75733,
+   10.27628
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Weihers",
+  "hw": "unclassified",
+  "len": 666,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 1.523,
+  "centroid": [
+   47.73513,
+   10.2626
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gerhard-Winkler-Weg",
+  "hw": "living_street",
+  "len": 218,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.502,
+  "centroid": [
+   47.72343,
+   10.29461
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Haslach",
+  "hw": "living_street",
+  "len": 41,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.502,
+  "centroid": [
+   47.71251,
+   10.31099
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hirschberger Weg",
+  "hw": "living_street",
+  "len": 108,
+  "degree": 1,
+  "addr": 8,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.502,
+  "centroid": [
+   47.71701,
+   10.3328
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Heinz-Templer-Weg",
+  "hw": "residential",
+  "len": 108,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.71391,
+   10.29477
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schlößleweg",
+  "hw": "residential",
+  "len": 171,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.73185,
+   10.31619
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Egerlandstraße",
+  "hw": "residential",
+  "len": 107,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.71731,
+   10.32587
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mörikeweg",
+  "hw": "residential",
+  "len": 105,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.71231,
+   10.33347
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Pfanderstraße",
+  "hw": "residential",
+  "len": 125,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.70057,
+   10.32374
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sopronstraße",
+  "hw": "residential",
+  "len": 116,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.71853,
+   10.33486
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Wald",
+  "hw": "residential",
+  "len": 68,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.75083,
+   10.28383
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Dohlenweg",
+  "hw": "residential",
+  "len": 81,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.73587,
+   10.29382
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Margaretha- und Josefinenweg",
+  "hw": "residential",
+  "len": 129,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.481,
+  "centroid": [
+   47.71544,
+   10.29705
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Glatzer Weg",
+  "hw": "living_street",
+  "len": 95,
+  "degree": 1,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.467,
+  "centroid": [
+   47.7159,
+   10.33301
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Jörgstraße",
+  "hw": "living_street",
+  "len": 130,
+  "degree": 1,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.467,
+  "centroid": [
+   47.72929,
+   10.33418
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Grünbaumgasse",
+  "hw": "living_street",
+  "len": 73,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 1.457,
+  "centroid": [
+   47.72576,
+   10.31712
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Horchlerstraße",
+  "hw": "pedestrian",
+  "len": 61,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 3.3,
+  "scoreB": 1.457,
+  "centroid": [
+   47.72684,
+   10.31337
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hasengasse",
+  "hw": "pedestrian",
+  "len": 39,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.457,
+  "centroid": [
+   47.72475,
+   10.31545
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lohgässele",
+  "hw": "pedestrian",
+  "len": 59,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 2.5,
+  "scoreB": 1.457,
+  "centroid": [
+   47.72548,
+   10.31516
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mühlberg",
+  "hw": "living_street",
+  "len": 58,
+  "degree": 2,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 3,
+  "scoreB": 1.457,
+  "centroid": [
+   47.72597,
+   10.3194
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Irisweg",
+  "hw": "living_street",
+  "len": 65,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.427,
+  "centroid": [
+   47.72505,
+   10.2996
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sedelmairweg",
+  "hw": "living_street",
+  "len": 54,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.427,
+  "centroid": [
+   47.71384,
+   10.33099
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Görlitzer Weg",
+  "hw": "living_street",
+  "len": 86,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.427,
+  "centroid": [
+   47.71645,
+   10.33301
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bregenzer Weg",
+  "hw": "living_street",
+  "len": 55,
+  "degree": 1,
+  "addr": 6,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.427,
+  "centroid": [
+   47.71412,
+   10.28107
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hafnergässele",
+  "hw": "residential",
+  "len": 29,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.72996,
+   10.30681
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eggener Berg",
+  "hw": "residential",
+  "len": 82,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.71953,
+   10.30162
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bachstelzenweg",
+  "hw": "residential",
+  "len": 295,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 1.426,
+  "centroid": [
+   47.73903,
+   10.29131
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Karrerstraße",
+  "hw": "residential",
+  "len": 92,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.71465,
+   10.31689
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Burgstallweg",
+  "hw": "residential",
+  "len": 103,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.73287,
+   10.29609
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Marianne-Ehrmann-Straße",
+  "hw": "residential",
+  "len": 54,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.71869,
+   10.33836
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Unterwanger Straße",
+  "hw": "residential",
+  "len": 300,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 3,
+  "scoreB": 1.426,
+  "centroid": [
+   47.7445,
+   10.30605
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "An der Stiftsbleiche",
+  "hw": "residential",
+  "len": 318,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.426,
+  "centroid": [
+   47.7493,
+   10.30144
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Alpenblick",
+  "hw": "residential",
+  "len": 98,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.72423,
+   10.33643
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ajener Weg",
+  "hw": "residential",
+  "len": 102,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.76456,
+   10.29738
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bertholdstraße",
+  "hw": "residential",
+  "len": 231,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.76297,
+   10.29495
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schillingweg",
+  "hw": "residential",
+  "len": 83,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.73031,
+   10.34217
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Haslacher Berg",
+  "hw": "residential",
+  "len": 121,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.426,
+  "centroid": [
+   47.71265,
+   10.31194
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ober'm Stadtweiher",
+  "hw": "residential",
+  "len": 49,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 1.4,
+  "scoreB": 1.426,
+  "centroid": [
+   47.70958,
+   10.28813
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beim Sonnenbad",
+  "hw": "unclassified",
+  "len": 460,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 1.6,
+  "scoreB": 1.401,
+  "centroid": [
+   47.72353,
+   10.2904
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Stürmers",
+  "hw": "unclassified",
+  "len": 333,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.401,
+  "centroid": [
+   47.72618,
+   10.27082
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Seuterstraße",
+  "hw": "living_street",
+  "len": 173,
+  "degree": 1,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 1.5,
+  "scoreB": 1.381,
+  "centroid": [
+   47.72153,
+   10.32318
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hermann-Dietze-Weg",
+  "hw": "residential",
+  "len": 85,
+  "degree": 1,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.359,
+  "centroid": [
+   47.70655,
+   10.27516
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Blütenweg",
+  "hw": "residential",
+  "len": 59,
+  "degree": 1,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.359,
+  "centroid": [
+   47.70362,
+   10.32689
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Drumlinweg",
+  "hw": "residential",
+  "len": 96,
+  "degree": 1,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.359,
+  "centroid": [
+   47.72787,
+   10.33069
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kapellenplatz",
+  "hw": "residential",
+  "len": 58,
+  "degree": 1,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.359,
+  "centroid": [
+   47.72977,
+   10.30862
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Spiehlerweg",
+  "hw": "residential",
+  "len": 127,
+  "degree": 1,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.359,
+  "centroid": [
+   47.71209,
+   10.30577
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bei der Rose",
+  "hw": "residential",
+  "len": 52,
+  "degree": 1,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 2,
+  "scoreB": 1.359,
+  "centroid": [
+   47.72818,
+   10.30977
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gutenbergstraße",
+  "hw": "residential",
+  "len": 87,
+  "degree": 1,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.359,
+  "centroid": [
+   47.72172,
+   10.31695
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lohmühltobel",
+  "hw": "residential",
+  "len": 182,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 1.3,
+  "scoreB": 1.349,
+  "centroid": [
+   47.72329,
+   10.32984
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Reitstallweg",
+  "hw": "residential",
+  "len": 63,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.349,
+  "centroid": [
+   47.72997,
+   10.31191
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Merksteige",
+  "hw": "residential",
+  "len": 56,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.349,
+  "centroid": [
+   47.72589,
+   10.33709
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lerpscherweg",
+  "hw": "residential",
+  "len": 109,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.349,
+  "centroid": [
+   47.73032,
+   10.33081
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Oberwang",
+  "hw": "residential",
+  "len": 415,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.349,
+  "centroid": [
+   47.74605,
+   10.30456
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Storchenstraße",
+  "hw": "residential",
+  "len": 76,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.349,
+  "centroid": [
+   47.7229,
+   10.3163
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Seufzgen",
+  "hw": "residential",
+  "len": 43,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.349,
+  "centroid": [
+   47.7108,
+   10.29919
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Holzbachweg",
+  "hw": "residential",
+  "len": 345,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 1.8,
+  "scoreB": 1.349,
+  "centroid": [
+   47.74705,
+   10.32008
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Elisabeth-Hörner-Weg",
+  "hw": "residential",
+  "len": 253,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.349,
+  "centroid": [
+   47.75126,
+   10.28176
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kirchberg",
+  "hw": "residential",
+  "len": 28,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.349,
+  "centroid": [
+   47.72852,
+   10.31075
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Heini-Klopfer-Weg",
+  "hw": "living_street",
+  "len": 190,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.326,
+  "centroid": [
+   47.72845,
+   10.32153
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Beuthener Weg",
+  "hw": "living_street",
+  "len": 69,
+  "degree": 1,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.326,
+  "centroid": [
+   47.71585,
+   10.33573
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Johannisweg",
+  "hw": "residential",
+  "len": 45,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.273,
+  "centroid": [
+   47.73385,
+   10.30736
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Feilbergbach",
+  "hw": "residential",
+  "len": 72,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.273,
+  "centroid": [
+   47.72161,
+   10.30239
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Gerhardingerweg",
+  "hw": "residential",
+  "len": 67,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.273,
+  "centroid": [
+   47.72775,
+   10.33869
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Stöcken",
+  "hw": "residential",
+  "len": 214,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.273,
+  "centroid": [
+   47.74504,
+   10.28591
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Wachtgässele",
+  "hw": "living_street",
+  "len": 35,
+  "degree": 2,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.249,
+  "centroid": [
+   47.72663,
+   10.31729
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kollerbach",
+  "hw": "unclassified",
+  "len": 52,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 1.193,
+  "centroid": [
+   47.75735,
+   10.26958
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ober'm Seggers",
+  "hw": "unclassified",
+  "len": 121,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.193,
+  "centroid": [
+   47.74167,
+   10.3198
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Letten",
+  "hw": "unclassified",
+  "len": 267,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.193,
+  "centroid": [
+   47.71763,
+   10.34576
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Sterklings",
+  "hw": "unclassified",
+  "len": 63,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.193,
+  "centroid": [
+   47.74648,
+   10.36903
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Stiftskeller",
+  "hw": "living_street",
+  "len": 83,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.173,
+  "centroid": [
+   47.73491,
+   10.30622
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Starzlachweg",
+  "hw": "living_street",
+  "len": 123,
+  "degree": 1,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.173,
+  "centroid": [
+   47.74612,
+   10.29679
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Säulingweg",
+  "hw": "residential",
+  "len": 76,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.151,
+  "centroid": [
+   47.712,
+   10.31321
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Orangerieweg",
+  "hw": "residential",
+  "len": 44,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.151,
+  "centroid": [
+   47.73017,
+   10.3128
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Tannergasse",
+  "hw": "residential",
+  "len": 55,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.151,
+  "centroid": [
+   47.76698,
+   10.33625
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Friedhofweg",
+  "hw": "residential",
+  "len": 139,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 1.151,
+  "centroid": [
+   47.70836,
+   10.33458
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Waisenbühlweg",
+  "hw": "residential",
+  "len": 43,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0.8,
+  "scoreB": 1.151,
+  "centroid": [
+   47.71489,
+   10.32578
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Theater",
+  "hw": "residential",
+  "len": 56,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 3.4000000000000004,
+  "scoreB": 1.151,
+  "centroid": [
+   47.7278,
+   10.31753
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Friedensweg",
+  "hw": "residential",
+  "len": 62,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.151,
+  "centroid": [
+   47.72643,
+   10.33989
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Floßerweg",
+  "hw": "residential",
+  "len": 53,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.151,
+  "centroid": [
+   47.73953,
+   10.30824
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Alfred-Kunz-Straße",
+  "hw": "residential",
+  "len": 158,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.151,
+  "centroid": [
+   47.71376,
+   10.31416
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Riederau",
+  "hw": "residential",
+  "len": 885,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 1.151,
+  "centroid": [
+   47.75645,
+   10.31091
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Illerhöhe",
+  "hw": "residential",
+  "len": 89,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 1.151,
+  "centroid": [
+   47.73473,
+   10.32296
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Breitachweg",
+  "hw": "residential",
+  "len": 370,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.151,
+  "centroid": [
+   47.7486,
+   10.29304
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rößlings",
+  "hw": "unclassified",
+  "len": 369,
+  "degree": 0,
+  "addr": 7,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.124,
+  "centroid": [
+   47.7166,
+   10.35577
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ostrachweg",
+  "hw": "living_street",
+  "len": 213,
+  "degree": 1,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 1.051,
+  "centroid": [
+   47.74682,
+   10.29546
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Moos",
+  "hw": "unclassified",
+  "len": 643,
+  "degree": 0,
+  "addr": 5,
+  "poiStrong": 0,
+  "poiAll": 0.8999999999999999,
+  "scoreB": 1.038,
+  "centroid": [
+   47.7243,
+   10.35229
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Schwarzen",
+  "hw": "unclassified",
+  "len": 542,
+  "degree": 0,
+  "addr": 4,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 0.983,
+  "centroid": [
+   47.74622,
+   10.27587
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Härtnagel",
+  "hw": "residential",
+  "len": 81,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 0.943,
+  "centroid": [
+   47.75218,
+   10.29881
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Entengässchen",
+  "hw": "residential",
+  "len": 43,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.943,
+  "centroid": [
+   47.72538,
+   10.31637
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Anwanden",
+  "hw": "residential",
+  "len": 67,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.943,
+  "centroid": [
+   47.72122,
+   10.31083
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Unterwang",
+  "hw": "residential",
+  "len": 376,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.6,
+  "scoreB": 0.943,
+  "centroid": [
+   47.74707,
+   10.30866
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rinnenweg",
+  "hw": "residential",
+  "len": 139,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 0.943,
+  "centroid": [
+   47.7372,
+   10.35306
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Kurat-Offner-Weg",
+  "hw": "residential",
+  "len": 53,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.943,
+  "centroid": [
+   47.75163,
+   10.28124
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Im Klostergarten",
+  "hw": "residential",
+  "len": 111,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.943,
+  "centroid": [
+   47.72822,
+   10.33739
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Aurelie-Deffner-Straße",
+  "hw": "residential",
+  "len": 203,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.943,
+  "centroid": [
+   47.73043,
+   10.34425
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Lauben unter der Bruck",
+  "hw": "unclassified",
+  "len": 96,
+  "degree": 0,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.916,
+  "centroid": [
+   47.72322,
+   10.28404
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Hinterholz",
+  "hw": "unclassified",
+  "len": 178,
+  "degree": 0,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.916,
+  "centroid": [
+   47.72359,
+   10.34647
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Elmatried",
+  "hw": "unclassified",
+  "len": 214,
+  "degree": 0,
+  "addr": 3,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.916,
+  "centroid": [
+   47.73929,
+   10.26871
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Am Lotterberg",
+  "hw": "living_street",
+  "len": 48,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.843,
+  "centroid": [
+   47.73567,
+   10.30279
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Rudolf-Geiss-Weg",
+  "hw": "living_street",
+  "len": 218,
+  "degree": 1,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 1,
+  "scoreB": 0.843,
+  "centroid": [
+   47.74873,
+   10.28279
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Tannen",
+  "hw": "unclassified",
+  "len": 512,
+  "degree": 0,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.83,
+  "centroid": [
+   47.72491,
+   10.36108
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Greinats",
+  "hw": "unclassified",
+  "len": 276,
+  "degree": 0,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.83,
+  "centroid": [
+   47.74673,
+   10.35951
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Vogelsang",
+  "hw": "unclassified",
+  "len": 134,
+  "degree": 0,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 0.83,
+  "centroid": [
+   47.75843,
+   10.35385
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Weidach",
+  "hw": "unclassified",
+  "len": 90,
+  "degree": 0,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.83,
+  "centroid": [
+   47.76441,
+   10.27266
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Batzen",
+  "hw": "unclassified",
+  "len": 268,
+  "degree": 0,
+  "addr": 2,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.83,
+  "centroid": [
+   47.77179,
+   10.26475
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ermengerster Straße",
+  "hw": "unclassified",
+  "len": 760,
+  "degree": 0,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 0.708,
+  "centroid": [
+   47.72443,
+   10.26796
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Eppenried",
+  "hw": "unclassified",
+  "len": 135,
+  "degree": 0,
+  "addr": 1,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.708,
+  "centroid": [
+   47.71817,
+   10.27501
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Motzen",
+  "hw": "unclassified",
+  "len": 212,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.5,
+  "centroid": [
+   47.76028,
+   10.34923
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Felben",
+  "hw": "unclassified",
+  "len": 327,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.5,
+  "centroid": [
+   47.75535,
+   10.3346
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Bühls",
+  "hw": "unclassified",
+  "len": 178,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.3,
+  "scoreB": 0.5,
+  "centroid": [
+   47.75506,
+   10.26808
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Mollenmühle",
+  "hw": "unclassified",
+  "len": 16,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.5,
+  "centroid": [
+   47.77185,
+   10.25286
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Dottenried",
+  "hw": "unclassified",
+  "len": 268,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.5,
+  "centroid": [
+   47.75032,
+   10.26857
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Burkarts",
+  "hw": "unclassified",
+  "len": 112,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.5,
+  "centroid": [
+   47.74878,
+   10.27464
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Leubastal",
+  "hw": "rest_area",
+  "len": 331,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0.5,
+  "scoreB": 0.25,
+  "centroid": [
+   47.76543,
+   10.32515
+  ],
+  "landmarks": []
+ },
+ {
+  "fair": false,
+  "ambiguous": false,
+  "name": "Ober'm Illerfeld",
+  "hw": "living_street",
+  "len": 384,
+  "degree": 0,
+  "addr": 0,
+  "poiStrong": 0,
+  "poiAll": 0,
+  "scoreB": 0.15,
+  "centroid": [
+   47.74438,
+   10.32047
+  ],
+  "landmarks": []
+ }
+]
