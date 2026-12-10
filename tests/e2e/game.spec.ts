@@ -1,0 +1,171 @@
+import type { Page } from '@playwright/test';
+import { expect, test } from './fixtures';
+
+interface TestApi {
+  target(): string;
+  streetPoint(name: string): [number, number] | null;
+  segmentCount(name: string): number;
+  revealNames(): string[];
+  revealSegments(): number;
+  otherStreetPoint(target: string): { name: string; point: [number, number] } | null;
+  preview(mode: 'core' | 'full', count: number): string[];
+  isCurated(name: string): boolean;
+  map: {
+    jumpTo(options: { center: [number, number]; zoom: number }): void;
+    project(point: [number, number]): { x: number; y: number };
+    getCanvas(): HTMLCanvasElement;
+    getBounds(): { contains(point: [number, number]): boolean };
+    getZoom(): number;
+    loaded(): boolean;
+  };
+}
+
+/** The app runs with a bare style: real MapLibre, real hit-testing, no tile network. */
+async function startCore(page: Page): Promise<void> {
+  await page.goto('/?style=bare&test=1&seed=42');
+  await expect(page.getByTestId('start-core')).toBeVisible();
+  await expect(page.getByTestId('count-core')).toHaveText('173');
+  await page.getByTestId('start-core').click();
+  await expect(page.getByTestId('hud-prompt')).not.toBeEmpty();
+}
+
+async function settle(page: Page): Promise<void> {
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+      ),
+  );
+}
+
+/** Centre the map on a street and return its screen position (viewport coordinates). */
+async function centreOn(page: Page, name: string): Promise<{ x: number; y: number }> {
+  const spot = await page.evaluate((street) => {
+    const api = (window as unknown as { __streetlearn: TestApi }).__streetlearn;
+    const lngLat = api.streetPoint(street);
+    if (!lngLat) throw new Error(`no geometry for ${street}`);
+    api.map.jumpTo({ center: lngLat, zoom: 15 });
+    const canvas = api.map.getCanvas();
+    const point = api.map.project(lngLat);
+    const rect = canvas.getBoundingClientRect();
+    return { x: point.x + rect.left, y: point.y + rect.top };
+  }, name);
+  await settle(page);
+  return spot;
+}
+
+async function screenPointOf(page: Page, lngLat: [number, number]): Promise<{ x: number; y: number }> {
+  return page.evaluate((target) => {
+    const api = (window as unknown as { __streetlearn: TestApi }).__streetlearn;
+    const point = api.map.project(target);
+    const rect = api.map.getCanvas().getBoundingClientRect();
+    return { x: point.x + rect.left, y: point.y + rect.top };
+  }, lngLat);
+}
+
+async function targetName(page: Page): Promise<string> {
+  const name = await page.getByTestId('prompt').textContent();
+  if (!name) throw new Error('no target street');
+  return name.trim();
+}
+
+test('clicking the target street reveals exactly that street and scores it', async ({ page }) => {
+  await startCore(page);
+  const target = await targetName(page);
+  const spot = await centreOn(page, target);
+
+  await page.mouse.click(spot.x, spot.y);
+
+  await expect(page.getByTestId('reveal-name')).toHaveText(target);
+  await expect(page.getByTestId('hud-score')).toHaveText('100 Punkte');
+
+  const revealed = await page.evaluate(
+    () => (window as unknown as { __streetlearn: TestApi }).__streetlearn.revealNames(),
+  );
+  expect(revealed).toEqual([target]);
+
+  const highlighted = await page.evaluate(
+    () => (window as unknown as { __streetlearn: TestApi }).__streetlearn.revealSegments(),
+  );
+  expect(highlighted).toBeGreaterThanOrEqual(1);
+});
+
+test('clicking a different street is a wrong guess and does not reveal anything', async ({ page }) => {
+  await startCore(page);
+  const target = await targetName(page);
+  await centreOn(page, target);
+
+  const other = await page.evaluate(
+    (street) => (window as unknown as { __streetlearn: TestApi }).__streetlearn.otherStreetPoint(street),
+    target,
+  );
+  expect(other, 'need a second street in view for this test').not.toBeNull();
+
+  const spot = await screenPointOf(page, other!.point);
+  await page.mouse.click(spot.x, spot.y);
+
+  await expect(page.getByTestId('hud-score')).toHaveText('0 Punkte');
+  await expect(page.getByTestId('reveal-name')).toBeHidden();
+  await expect(page.locator('#toast')).toHaveText('Nicht diese Straße');
+});
+
+test('the reveal flies to the street instead of zooming out to the whole city', async ({ page }) => {
+  await startCore(page);
+  const target = await targetName(page);
+  const spot = await centreOn(page, target);
+  await page.mouse.click(spot.x, spot.y);
+  await expect(page.getByTestId('reveal-name')).toHaveText(target);
+
+  await page.waitForTimeout(1400); // let the camera animation finish
+
+  const camera = await page.evaluate((street) => {
+    const api = (window as unknown as { __streetlearn: TestApi }).__streetlearn;
+    const lngLat = api.streetPoint(street)!;
+    return {
+      zoom: api.map.getZoom(),
+      contains: api.map.getBounds().contains(lngLat),
+    };
+  }, target);
+
+  expect(Number.isFinite(camera.zoom)).toBe(true);
+  expect(camera.zoom).toBeGreaterThan(13);
+  expect(camera.zoom).toBeLessThanOrEqual(16.5);
+  expect(camera.contains).toBe(true);
+});
+
+test('core mode only deals curated streets, full mode also deals the rest', async ({ page }) => {
+  await page.goto('/?style=bare&test=1&seed=42');
+  await expect(page.getByTestId('count-full')).toHaveText('503');
+  await expect(page.getByTestId('start-core')).toBeVisible();
+
+  const sample = await page.evaluate(() => {
+    const api = (window as unknown as { __streetlearn: TestApi }).__streetlearn;
+    return {
+      core: api.preview('core', 60),
+      full: api.preview('full', 60),
+    };
+  });
+
+  const coreCurated = await page.evaluate(
+    (names) => names.map((name) => (window as unknown as { __streetlearn: TestApi }).__streetlearn.isCurated(name)),
+    sample.core,
+  );
+  expect(coreCurated.every(Boolean)).toBe(true);
+  const notCurated = sample.full.filter((name) => !sample.core.includes(name));
+  expect(sample.core.length).toBe(60);
+  expect(new Set(sample.core).size).toBe(60);
+  expect(notCurated.length).toBeGreaterThan(0);
+});
+
+test('hovering snaps to the nearest street so a near miss still counts', async ({ page }) => {
+  await startCore(page);
+  const target = await targetName(page);
+  const spot = await centreOn(page, target);
+
+  // 8 px off the centre line: outside the painted line, inside the tolerance
+  await page.mouse.move(spot.x + 8, spot.y);
+  await settle(page);
+
+  await page.mouse.click(spot.x + 8, spot.y);
+  await expect(page.getByTestId('reveal-name')).toHaveText(target);
+});
