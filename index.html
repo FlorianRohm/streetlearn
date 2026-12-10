@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Straßen lernen: Kempten</title>
+    <meta
+      name="description"
+      content="Lerne die Straßennamen von Kempten auf einer Karte ohne Straßennamen."
+    />
+  </head>
+  <body>
+    <div id="map"></div>
+
+    <header id="hud" class="hud" hidden>
+      <div class="card hud-card">
+        <div class="hud-label">Finde die Straße</div>
+        <div class="hud-prompt" id="hud-prompt" data-testid="prompt"></div>
+        <div class="hud-stats">
+          <span id="hud-score"></span>
+          <span id="hud-streak" class="streak"></span>
+          <span id="hud-rounds"></span>
+          <button id="hud-abort" class="link" type="button">Beenden</button>
+        </div>
+      </div>
+    </header>
+
+    <section id="start" class="panel card">
+      <h1>Straßen lernen: Kempten</h1>
+      <p class="muted">
+        Die Straßennamen sind ausgeblendet. Bewege den Zeiger über die Karte &ndash; die Straße unter
+        dem Zeiger leuchtet auf. Klicke die Straße an, die gesucht ist.
+      </p>
+      <div class="buttons">
+        <button type="button" class="primary" data-mode="core" data-testid="start-core">
+          Kernstraßen <span id="count-core" class="count"></span>
+        </button>
+        <button type="button" data-mode="full">
+          Alle Straßen <span id="count-full" class="count"></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="reveal" class="panel card" hidden>
+      <div class="eyebrow" id="reveal-points"></div>
+      <h2 id="reveal-name" data-testid="reveal-name"></h2>
+      <p class="muted" id="reveal-meta"></p>
+      <ul id="reveal-landmarks" class="landmarks"></ul>
+      <div class="buttons">
+        <button type="button" class="primary" id="reveal-next" data-testid="next">Weiter</button>
+      </div>
+    </section>
+
+    <section id="summary" class="panel card" hidden>
+      <h2>Runde beendet</h2>
+      <p class="muted" id="summary-text" data-testid="summary"></p>
+      <div class="buttons">
+        <button type="button" class="primary" id="summary-again">Nochmal</button>
+        <button type="button" id="summary-back">Andere Auswahl</button>
+      </div>
+    </section>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <footer class="attribution">
+      Straßen: © OpenStreetMap contributors · Karte: OpenFreeMap
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
