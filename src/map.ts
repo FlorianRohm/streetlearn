@@ -2,7 +2,7 @@ import maplibregl from 'maplibre-gl';
 import type { Feature, FeatureCollection } from 'geojson';
 import { BASEMAP_ATTRIBUTION, streetsSource } from './attribution';
 import { polylineDistance } from './geometry';
-import { hideStreetLabels, type StyleHidingTarget } from './labels';
+import { hideNameLabels, type StyleLabelTarget } from './labels';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { GameData } from './data';
 import type { Hit } from './types';
@@ -143,7 +143,7 @@ export class StreetMap implements StreetMapPort {
   }
 
   private installLayers(): void {
-    hideStreetLabels(this.map as unknown as StyleHidingTarget);
+    hideNameLabels(this.map as unknown as StyleLabelTarget);
     if (this.map.getSource(STREETS)) return;
 
     this.map.addSource(STREETS, streetsSource(this.features));

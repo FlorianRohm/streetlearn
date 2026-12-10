@@ -53,9 +53,15 @@ wird nicht gemockt, sondern in Playwright gegen eine echte MapLibre-Instanz
 gefahren; der Controller-Test nutzt echtes DOM, echte Daten und nur eine
 Doppelung an der Kartengrenze.
 
-**Label-Hiding** matcht `type === 'symbol' && source-layer` enthält
-`transportation_name`. Das überlebt Style-Updates des Kachelanbieters, anders als
-eine Liste von Layer-IDs. Ein CI-Test prüft den Live-Style dagegen.
+**Label-Hiding** muss zwei Dinge verstecken, weil beide die Antwort verraten:
+Straßennamen (`transportation_name`) und Haltestellen — Bushaltestellen heißen
+nach der Straße, an der sie liegen, 65 davon in Kempten. Straßenlabels werden
+komplett abgeschaltet, bei Haltestellen wird nur der Text geleert (das Icon bleibt
+Orientierungshilfe). Wichtig: Die Haltestellen werden **doppelt** gezeichnet, vom
+eigenen `poi_transit`-Layer und von den generischen `poi_r*`-Layern, weil jeder
+POI einen `rank` hat — die Transit-Klassen werden deshalb zusätzlich aus den
+generischen POI-Layern gefiltert. Alles per Prädikat statt Layer-ID-Liste, ein
+CI-Test prüft den Live-Style dagegen.
 
 **Mehrteilige Straßen** sind normal (Kaufbeurer Straße hat drei getrennte Äste).
 Der Reveal filtert auf den Namen, nicht auf eine Segment-ID.
