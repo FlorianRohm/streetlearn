@@ -98,6 +98,8 @@ describe('published privacy notice', () => {
 
   it('names a controller and never spells out the mail address', () => {
     expect(page).toContain('Florian Rohm');
+    // the tagged address, so mail about the game can be filtered
+    expect(page).toContain('data-user="rohm.florian+streetlearn"');
     expect(page).not.toMatch(/\[(Vorname|E-Mail-Adresse)/);
     // the providers' own public contacts may appear; ours never written out
     const addresses = page.match(/[\w.+-]+@[\w-]+\.[a-z]{2,}/gi) ?? [];

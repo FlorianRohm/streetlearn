@@ -61,8 +61,12 @@
       <p>
         Florian Rohm<br />
         E-Mail:
-        <span id="contact-mail" data-user="rohm.florian" data-host="googlemail" data-tld="com"
-          >rohm.florian [at] googlemail [dot] com</span
+        <span
+          id="contact-mail"
+          data-user="rohm.florian+streetlearn"
+          data-host="googlemail"
+          data-tld="com"
+          >rohm.florian+streetlearn [at] googlemail [dot] com</span
         >
       </p>
       <script>
@@ -75,7 +79,8 @@
           var d = el.dataset;
           var addr = d.user + '\u0040' + d.host + '.' + d.tld;
           var a = document.createElement('a');
-          a.href = 'mailto:' + addr;
+          // encoded: some mail apps read a bare "+" in a mailto link as a space
+          a.href = 'mailto:' + encodeURIComponent(d.user) + '\u0040' + d.host + '.' + d.tld;
           a.textContent = addr;
           el.replaceChildren(a);
         })();
