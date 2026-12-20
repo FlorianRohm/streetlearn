@@ -8,38 +8,67 @@
       name="description"
       content="Lerne die Straßennamen von Kempten auf einer Karte ohne Straßennamen."
     />
+    <!-- PWA: absolute paths here are public/ files; Vite rewrites them to the relative base -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="theme-color" content="#e7e3da" />
+    <meta name="apple-mobile-web-app-title" content="Straßen Kempten" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
   </head>
   <body>
     <div id="map"></div>
 
     <header id="hud" class="hud" hidden>
       <div class="card hud-card">
-        <div class="hud-label">Finde die Straße</div>
-        <div class="hud-prompt" id="hud-prompt" data-testid="prompt"></div>
+        <div class="hud-question">
+          <div class="hud-label">
+            Finde die Straße <span id="hud-attempt" class="attempt" data-testid="attempt"></span>
+          </div>
+          <div class="hud-prompt" id="hud-prompt" data-testid="prompt"></div>
+        </div>
         <div class="hud-stats">
-          <span id="hud-score"></span>
+          <span id="hud-score" data-testid="hud-score"></span>
           <span id="hud-streak" class="streak"></span>
           <span id="hud-rounds"></span>
-          <button id="hud-reveal" class="link" type="button" data-testid="give-up">Auflösen</button>
-          <button id="hud-abort" class="link" type="button">Beenden</button>
+          <!-- Beenden last and the group pushed right: hiding Auflösen must not move it -->
+          <span class="hud-actions">
+            <button id="hud-reveal" class="link" type="button" data-testid="give-up">Auflösen</button>
+            <button id="hud-abort" class="link" type="button">Beenden</button>
+          </span>
         </div>
       </div>
     </header>
 
-    <section id="start" class="panel card">
+    <p id="boot" class="panel card">Karte wird geladen &hellip;</p>
+
+    <section id="start" class="panel card" hidden>
       <h1>Straßen lernen: Kempten</h1>
-      <p class="muted">
+      <p class="muted" id="start-intro" data-testid="start-intro">
         Die Straßennamen sind ausgeblendet. Bewege den Zeiger über die Karte &ndash; die Straße unter
         dem Zeiger leuchtet auf. Klicke die Straße an, die gesucht ist.
       </p>
+      <p class="muted rules">
+        Drei Versuche pro Straße: 100, 75 oder 50 Punkte. Nur Treffer im ersten Versuch verlängern
+        die Serie.
+      </p>
       <div class="buttons">
         <button type="button" class="primary" data-mode="core" data-testid="start-core">
-          Kernstraßen <span id="count-core" class="count"></span>
+          Kernstraßen <span id="count-core" class="count" data-testid="count-core"></span>
         </button>
         <button type="button" data-mode="full">
-          Alle Straßen <span id="count-full" class="count"></span>
+          Alle Straßen <span id="count-full" class="count" data-testid="count-full"></span>
         </button>
       </div>
+      <p class="install" id="install" data-testid="install" hidden>
+        <button type="button" class="link" id="install-button" hidden>Als App installieren</button>
+        <span id="install-ios" hidden>
+          Als App: in Safari auf <strong>Teilen</strong> tippen, dann
+          <strong>Zum Home-Bildschirm</strong>.
+        </span>
+      </p>
+      <p class="legal"><a href="./datenschutz.html" data-testid="privacy-link">Datenschutz</a></p>
     </section>
 
     <section id="reveal" class="panel card" hidden>
@@ -55,6 +84,11 @@
     <section id="summary" class="panel card" hidden>
       <h2>Runde beendet</h2>
       <p class="muted" id="summary-text" data-testid="summary"></p>
+      <p class="record" id="summary-record" data-testid="summary-record"></p>
+      <div id="summary-review" hidden>
+        <div class="eyebrow review-title">Zum Wiederholen</div>
+        <ul id="summary-missed" class="missed" data-testid="summary-missed"></ul>
+      </div>
       <div class="buttons">
         <button type="button" class="primary" id="summary-again">Nochmal</button>
         <button type="button" id="summary-back">Andere Auswahl</button>
@@ -62,10 +96,6 @@
     </section>
 
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-
-    <footer class="attribution">
-      Straßen: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · Karte: <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>
-    </footer>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

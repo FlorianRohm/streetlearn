@@ -58,6 +58,9 @@ class FakeMap implements StreetMapPort {
   resetView(): void {
     this.calls.push('reset');
   }
+  lastCall(): string | undefined {
+    return this.calls.at(-1);
+  }
 
   click(hit: Hit | null, settled = true): void {
     this.clickCb?.({ hit, settled });
@@ -84,6 +87,8 @@ function startGame(mode: Mode = 'core', seed = 42, customData?: GameData) {
     onNext: () => game?.next(),
     onAbort: () => game?.abort(),
     onReveal: () => game?.giveUp(),
+    onBack: () => game?.backToStart(),
+    onReview: (name) => game?.review(name),
   });
   game = new Game(data, map, ui, seed, storage);
   (document.querySelector(`[data-mode="${mode}"]`) as HTMLButtonElement).click();
@@ -155,7 +160,9 @@ describe('game flow', () => {
 
     map.click(hit(other, 99));
 
-    expect(el('toast').textContent).toBe('Nicht diese Straße');
+    // the wrong street is named: it is not the answer, and it is one more name learnt
+    expect(el('toast').textContent).toBe(`Das war ${other}`);
+    expect(el('hud-attempt').textContent).toContain('Versuch 2 von 3');
     expect(el('reveal').hidden).toBe(true);
     expect(el('hud-score').textContent).toBe('0 Punkte');
     expect(map.calls).toContain('wrong:99');
@@ -350,7 +357,7 @@ describe('auflösen', () => {
 
     expect(el('reveal').hidden).toBe(false);
     expect(el('reveal-name').textContent).toBe(target);
-    expect(el('toast').textContent).toBe('Nach 3 Versuchen aufgelöst');
+    expect(el('toast').textContent).toBe('Das war Dritte falsche. Nach 3 Versuchen aufgelöst');
     expect(el('reveal-points').textContent).toContain('3 Fehlversuche');
     // not the 25-point floor: giving up earns nothing
     expect(el('hud-score').textContent).toBe('0 Punkte');
@@ -388,7 +395,130 @@ describe('auflösen', () => {
     el('reveal-next').click();
     el('hud-abort').click();
 
-    expect(el('summary-text').textContent).toContain('1 Straßen gefunden');
+    expect(el('summary-text').textContent).toContain('1 Straße gefunden');
     expect(el('summary-text').textContent).toContain('1 aufgelöst');
+  });
+
+  it('does not count zero misses when the street is given up straight away', () => {
+    startGame();
+
+    el('hud-reveal').click();
+
+    expect(el('reveal-points').textContent).toBe('Aufgelöst');
+  });
+});
+
+describe('hud', () => {
+  it('starts every round on the first of three tries', () => {
+    const { map } = startGame();
+    expect(el('hud-attempt').textContent).toContain('Versuch 1 von 3');
+
+    map.click(hit('Falsch', 901));
+    map.click(hit(targetName()));
+    el('reveal-next').click();
+
+    expect(el('hud-attempt').textContent).toContain('Versuch 1 von 3');
+  });
+
+  it('drops the answered question while the reveal panel shows the answer', () => {
+    const { map } = startGame();
+    expect(el('hud').classList.contains('is-revealed')).toBe(false);
+
+    map.click(hit(targetName()));
+    expect(el('hud').classList.contains('is-revealed')).toBe(true);
+
+    el('reveal-next').click();
+    expect(el('hud').classList.contains('is-revealed')).toBe(false);
+  });
+
+  it('moves the camera only once the reveal panel is up, so it can measure it', () => {
+    const { map } = startGame();
+    const target = targetName();
+
+    map.click(hit(target));
+
+    expect(el('reveal').hidden).toBe(false);
+    expect(map.lastCall()).toBe(`fly:${target}`);
+  });
+});
+
+describe('summary', () => {
+  function finishWith(context: ReturnType<typeof startGame>, firstTry: boolean) {
+    if (!firstTry) context.map.click(hit('Falsch', 777));
+    context.map.click(hit(targetName()));
+    el('reveal-next').click();
+  }
+
+  it('tells this game\'s streak apart from the all-time record', () => {
+    const context = startGame();
+    finishWith(context, true);
+    finishWith(context, true);
+    finishWith(context, false);
+    el('hud-abort').click();
+
+    expect(el('summary-text').textContent).toContain('beste Serie 2');
+    expect(el('summary-record').classList.contains('is-new')).toBe(true);
+    expect(el('summary-record').textContent).toBe('Neuer Rekord: Serie 2!');
+  });
+
+  it('does not call an old record new', () => {
+    const context = startGame();
+    finishWith(context, true);
+    el('hud-abort').click();
+    el('summary-again').click();
+    el('hud-abort').click();
+
+    expect(el('summary-text').textContent).toContain('beste Serie 0');
+    expect(el('summary-record').textContent).toBe('Dein Rekord: Serie 1');
+    expect(el('summary-record').classList.contains('is-new')).toBe(false);
+  });
+
+  it('lists every street that was not a first-try hit, and shows it again on a tap', () => {
+    const context = startGame();
+    const hitFirst = targetName();
+    finishWith(context, true);
+    const missed = targetName();
+    finishWith(context, false);
+    const givenUp = targetName();
+    el('hud-reveal').click();
+    el('reveal-next').click();
+    el('hud-abort').click();
+
+    const items = [...el('summary-missed').querySelectorAll('li')].map((li) => li.textContent);
+    expect(el('summary-review').hidden).toBe(false);
+    expect(items).toEqual([`${missed}1 Fehlversuch`, `${givenUp}aufgelöst`]);
+    expect(items.join()).not.toContain(hitFirst);
+
+    (el('summary-missed').querySelectorAll('button')[1] as HTMLButtonElement).click();
+    expect(context.map.calls.slice(-2)).toEqual([`reveal:${givenUp}`, `fly:${givenUp}`]);
+  });
+
+  it('hides the review list after a perfect game', () => {
+    const context = startGame();
+    finishWith(context, true);
+    el('hud-abort').click();
+
+    expect(el('summary-review').hidden).toBe(true);
+  });
+
+  it('takes the map back to the whole city on the way to the start screen', () => {
+    const context = startGame();
+    finishWith(context, false);
+    el('hud-abort').click();
+    el('summary-back').click();
+
+    expect(el('start').hidden).toBe(false);
+    expect(context.map.calls.slice(-2)).toEqual(['reveal:-', 'reset']);
+  });
+});
+
+describe('reveal panel', () => {
+  it('mentions separate sections only for streets that really have them', () => {
+    const { map, data } = startGame();
+    const target = targetName();
+    map.click(hit(target));
+
+    const parts = data.index.streets[target]!.parts;
+    expect(el('reveal-meta').textContent?.includes('getrennte Abschnitte')).toBe(parts > 1);
   });
 });

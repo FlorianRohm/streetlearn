@@ -23,14 +23,22 @@ Basemap (nur für Tests).
 
 - **Klick-Modus.** Beim Hovern wird das Segment unter dem Zeiger hervorgehoben,
   der Klick übernimmt genau diese Straße. Der Zeiger hat 12 px Toleranz, ein
-  Klick knapp neben der Linie zählt also.
-- **Richtig:** 100 Punkte, 75 nach einem Fehlklick, 25 nach zwei, danach
-  Mindestwert. Serie zählt nur fehlerfreie Runden.
-- **Falsch:** kurz rotes Aufblitzen der getroffenen Straße, der Name wird nicht
-  verraten.
+  Klick knapp neben der Linie zählt also. Auf Touch-Geräten gibt es kein Hovern;
+  der Starttext sagt dort „Tippe" statt „Klicke".
+- **Richtig:** 100 Punkte, 75 nach einem Fehlklick, 50 nach zwei. Serie zählt nur
+  fehlerfreie Runden. Die Kopfzeile zeigt „Versuch n von 3".
+- **Falsch:** kurz rotes Aufblitzen der getroffenen Straße, und der Toast nennt
+  ihren Namen („Das war …"). Das verrät die gesuchte Straße nicht, bringt aber
+  einen Namen mehr bei.
 - **Auflösen:** jederzeit über den Button in der Kopfzeile, und automatisch nach
   drei Fehlversuchen. Die Straße wird gezeigt und fliegt ins Bild, gibt aber
   0 Punkte und bricht die Serie — sonst wäre Auflösen eine billige Punktquelle.
+- **Zusammenfassung:** beste Serie dieses Spiels, der Rekord über alle Spiele
+  (`localStorage`) und eine Liste aller Straßen, die nicht im ersten Versuch
+  saßen. Ein Tipp auf einen Eintrag zeigt die Straße noch einmal.
+- **„Getrennte Abschnitte"** heißt: Teile, die sich nicht berühren. OSM zerlegt
+  eine Straße in viele Ways; `parts` in `index.json` fasst Ways mit gemeinsamem
+  Knoten zusammen.
 - **Endlos** bis „Beenden". Zwei Decks: *Kernstraßen* (173 kuratierte) und
   *Alle Straßen* (503).
 - Reihenfolge: leichte Tiers zuerst, innerhalb eines Tiers gemischt.
@@ -71,10 +79,16 @@ Das ist Absicht: dass die Kaufbeurer Straße mehrere getrennte Arme hat, ist Tei
 des Lernstoffs und wird so sichtbar. Degenerierte BBoxen werden abgefangen,
 `prefers-reduced-motion` schaltet die Animation ab.
 
-**Attribution** kommt vollständig von uns: Der OpenFreeMap-Style bringt weder
-`metadata`- noch Source-Attribution mit. Das GeoJSON-Source trägt deshalb den
-OSM-Hinweis (ODbL), der Attribution-Control zusätzlich den OpenFreeMap-Credit,
-und im UI steht die Zeile dauerhaft sichtbar.
+**Attribution** liefert der Basemap-Source selbst: MapLibre baut den Control aus
+`customAttribution` **und** der `attribution` jedes Source, und die von
+OpenFreeMap steht in der **TileJSON** — nicht im Style-JSON, deshalb taucht sie
+erst zur Laufzeit auf. Sie lautet „OpenFreeMap © OpenMapTiles Data from
+OpenStreetMap" (mit Link auf die OSM-Copyright-Seite) und deckt Basemap und
+Straßen-Extrakt ab. Eigene Credits werden deshalb **nicht** ergänzt: eine zweite
+Zeile im UI und eine Source-Attribution machten den Control ~730 px breit, er
+überlappte das untere Panel. Das Panel weicht ihm aus, wenn es nötig ist
+(`--attrib-space`, gemessen in `src/main.ts`), statt an festen Breakpoints zu
+springen.
 
 ## Daten
 
@@ -83,7 +97,7 @@ und im UI steht die Zeile dauerhaft sichtbar.
 | Datei | Inhalt |
 |---|---|
 | `streets.geojson` | 2130 LineStrings (ein OSM-Way pro Feature), Properties `name`, `segId` |
-| `index.json` | pro Straße: `tier`, `curated`, `district`, `segments`, `len`, `landmarks` |
+| `index.json` | pro Straße: `tier`, `curated`, `district`, `segments` (OSM-Ways), `parts` (zusammenhängende Teile), `len`, `landmarks` |
 
 Erzeugt aus dem OSM-Extrakt in `data/kempten/`:
 
@@ -105,7 +119,22 @@ spielbar.
 ### Lizenz der Daten
 
 Die Strassengeometrie ist eine Ableitung aus OpenStreetMap und steht unter
-**ODbL 1.0**. Siehe `LICENSE-DATA`. Attribution ist im UI eingebaut.
+**ODbL 1.0** (`LICENSE-DATA`, Quelle Geofabrik-Extrakt Bayern, Stand 2026-12-10).
+Die Attribution steht im Karten-Control; mit der Seite wird zusätzlich
+`public/data/LICENSE.txt` als `/data/LICENSE.txt` ausgeliefert, weil jeder
+Besucher `streets.geojson` herunterlädt.
+
+## Lizenzen
+
+| Was | Lizenz | Datei |
+|---|---|---|
+| Anwendungscode | MIT | `LICENSE` → `/LICENSE.txt` |
+| Straßendaten (`public/data/`) | ODbL 1.0 | `LICENSE-DATA` → `/data/LICENSE.txt` |
+| MapLibre GL JS u. a. | BSD-3-Clause, MIT (mapbox-gl-js, glfx.js, d3-color) | `public/THIRD-PARTY-NOTICES.txt` |
+| Basemap-Kacheln/Style | siehe OpenFreeMap | Credit im Karten-Control, zur Laufzeit aus der TileJSON |
+
+`THIRD-PARTY-NOTICES.txt` wird von `scripts/third-party-notices.mjs` aus den
+`dependencies` erzeugt (`npm run notices`, läuft als `prebuild` automatisch).
 
 ## Tests
 
@@ -116,7 +145,7 @@ Die Strassengeometrie ist eine Ableitung aus OpenStreetMap und steht unter
 | `tests/unit/game.test.ts` | Vitest + happy-dom | echter Controller + echtes UI + echte Daten, Map als Port |
 | `tests/unit/data.test.ts` | Vitest | Datenaufbau: Modi, BBoxen, Reveal-Ausschnitt |
 | `tests/unit/geometry.test.ts` | Vitest | Trefferdistanz (Punkt/Polylinie, Klemmung, entartete Segmente) |
-| `tests/unit/attribution.test.ts` | Vitest | Lizenz-Credits vorhanden und am Source verdrahtet |
+| `tests/unit/attribution.test.ts` | Vitest | keine doppelten Credits am Straßen-Source |
 | `tests/data/invariants.test.ts` | Vitest | die eingecheckten Artefakte: Namen, Koordinaten, Segmente, Tiers, Landmarken |
 | `tests/e2e/game.spec.ts` | Playwright | Klick → Reveal, Fehlklick, Kamera, Hover-Toleranz, Modi |
 
@@ -133,6 +162,43 @@ E2E-Tests nicht; sie sind das Gate in CI.
 `.github/workflows/pages.yml`: Typecheck → Tests → E2E → Build → Pages.
 `vite base './'`, damit der Build unter `/<repo>/` ohne Anpassung läuft;
 `public/.nojekyll` verhindert Jekyll-Verarbeitung.
+
+Mit ausgeliefert werden `LICENSE.txt`, `THIRD-PARTY-NOTICES.txt` und
+`data/LICENSE.txt` (alle aus `public/`), weil der Build das gebündelte
+MapLibre-JavaScript (BSD-3) und die ODbL-Datenbank enthält.
+
+Datenschutz: keine Cookies, kein Tracking, keine externen Assets außer
+Kacheln/Sprite/Glyphs von `tiles.openfreemap.org`; `localStorage` speichert nur
+die beste Serie. Die IP-Adressen sieht der Hoster (GitHub Pages) und
+OpenFreeMap als Kachel-Anbieter. Das steht in `public/datenschutz.html`
+(verlinkt im Startpanel); `tests/unit/licensing.test.ts` prüft, dass die Seite
+Kachel-Host und `localStorage`-Schlüssel weiter korrekt nennt. Die
+Kontaktadresse steht dort nie ausgeschrieben im HTML; ein kleines Inline-Skript
+setzt den `mailto:`-Link erst im Browser zusammen.
+
+## Als App (PWA)
+
+Installierbar über `public/manifest.webmanifest` (Icons in `public/icons/`,
+gezeichnet als `icon.svg`, die PNGs daraus gerendert). `start_url` und `scope`
+sind `./`, damit es unter `/<repo>/` auf GitHub Pages funktioniert.
+
+- **Service Worker:** Quelle `src/sw/sw.js`; das Plugin `service-worker` in
+  `vite.config.ts` schreibt nach dem Build `dist/sw.js` mit der Liste aller
+  Build-Dateien und einem Hash über deren Inhalt als Version. Jede Änderung an
+  einer ausgelieferten Datei erzeugt damit eine neue Version.
+- **Offline:** Das Spiel selbst (HTML, JS, CSS, Straßendaten) ist nach dem ersten
+  Besuch komplett offline verfügbar. Kartenkacheln von OpenFreeMap werden nur
+  gecacht, wenn sie angesehen wurden (max. 1200 Einträge); nie angesehene
+  Gegenden bleiben offline leer.
+- **Updates:** Eine neue Version aktiviert sich sofort; die offene Seite läuft
+  mit dem weiter, was sie schon geladen hat, der nächste Start ist neu.
+- **Installieren:** Chrome/Android zeigen im Startpanel „Als App installieren".
+  Safari bietet keinen Dialog, dort steht der Weg über Teilen → Zum
+  Home-Bildschirm.
+- Nicht registriert im Dev-Server und mit `?test=1`: Ein Service Worker würde
+  Requests vor Playwrights `page.route()` beantworten. Die Browser-Tests
+  blockieren ihn deshalb; das Projekt `pwa` (`tests/e2e/pwa.spec.ts`) prüft
+  Manifest, Cache und Offline-Start gegen `vite preview` auf `localhost`.
 
 ## Bekannte Grenzen
 

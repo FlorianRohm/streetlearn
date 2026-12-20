@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test';
-import { expect, test } from './fixtures';
+import { expect, settle, test, waitForBoot } from './fixtures';
 
 interface TestApi {
   target(): string;
@@ -26,17 +26,9 @@ async function startCore(page: Page): Promise<void> {
   await page.goto('/?style=bare&test=1&seed=42');
   await expect(page.getByTestId('start-core')).toBeVisible();
   await expect(page.getByTestId('count-core')).toHaveText('173');
+  await waitForBoot(page);
   await page.getByTestId('start-core').click();
-  await expect(page.getByTestId('hud-prompt')).not.toBeEmpty();
-}
-
-async function settle(page: Page): Promise<void> {
-  await page.evaluate(
-    () =>
-      new Promise<void>((resolve) =>
-        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
-      ),
-  );
+  await expect(page.getByTestId('prompt')).not.toBeEmpty();
 }
 
 /** Centre the map on a street and return its screen position (viewport coordinates). */
@@ -80,6 +72,8 @@ test('clicking the target street reveals exactly that street and scores it', asy
   await expect(page.getByTestId('reveal-name')).toHaveText(target);
   await expect(page.getByTestId('hud-score')).toHaveText('100 Punkte');
 
+  // queryRenderedFeatures reads the last drawn frame: give it one
+  await settle(page);
   const revealed = await page.evaluate(
     () => (window as unknown as { __streetlearn: TestApi }).__streetlearn.revealNames(),
   );
@@ -107,7 +101,10 @@ test('clicking a different street is a wrong guess and does not reveal anything'
 
   await expect(page.getByTestId('hud-score')).toHaveText('0 Punkte');
   await expect(page.getByTestId('reveal-name')).toBeHidden();
-  await expect(page.locator('#toast')).toHaveText('Nicht diese Straße');
+  // names the street that was hit, which may be a neighbour of the one aimed at
+  await expect(page.locator('#toast')).toHaveText(/^Das war \S/);
+  await expect(page.locator('#toast')).not.toContainText(target);
+  await expect(page.getByTestId('attempt')).toContainText('Versuch 2 von 3');
 });
 
 test('the reveal frames every branch of the street', async ({ page }) => {

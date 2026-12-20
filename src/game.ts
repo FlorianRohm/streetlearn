@@ -1,6 +1,6 @@
 import type { GameData } from './data';
 import { createSequence, judge, pointsFor, type Sequence } from './logic';
-import type { PointerResult, StreetMapPort } from './map';
+import type { Insets, PointerResult, StreetMapPort } from './map';
 import type { Mode, Phase } from './types';
 
 /** Three misses and the round reveals itself: without the answer there is nothing to learn. */
@@ -10,7 +10,8 @@ export interface RevealView {
   name: string;
   district: string;
   landmarks: Array<{ label: string; name: string | null }>;
-  segments: number;
+  /** pieces of road that do not touch each other; 1 for an ordinary street */
+  parts: number;
   points: number;
   attempts: number;
   firstTry: boolean;
@@ -18,11 +19,23 @@ export interface RevealView {
   solved: boolean;
 }
 
+/** A street that was not hit on the first try, kept so the summary can show it again. */
+export interface MissedStreet {
+  name: string;
+  solved: boolean;
+  attempts: number;
+}
+
 export interface SummaryView {
   score: number;
   found: number;
   revealed: number;
-  bestStreak: number;
+  /** longest first-try streak of this game */
+  runBest: number;
+  /** longest streak ever, across games (localStorage) */
+  record: number;
+  newRecord: boolean;
+  missed: MissedStreet[];
   mode: Mode;
 }
 
@@ -30,15 +43,21 @@ export interface StatsView {
   score: number;
   streak: number;
   rounds: number;
+  /** 1-based number of the try the player is on */
+  attempt: number;
+  maxAttempts: number;
 }
 
 export interface UiPort {
+  showStart(): void;
   showPlaying(view: StatsView & { prompt: string }): void;
   showStats(view: StatsView): void;
   showReveal(view: RevealView): void;
   showSummary(view: SummaryView): void;
   toast(message: string): void;
   setCursor(pointer: boolean): void;
+  /** how much of the map the visible panels cover, so the camera can keep clear of them */
+  insets(): Insets;
 }
 
 export interface StoragePort {
@@ -79,6 +98,9 @@ export class Game {
   private found = 0;
   private revealed = 0;
   private bestStreak = 0;
+  private runBest = 0;
+  private recordAtStart = 0;
+  private missed: MissedStreet[] = [];
 
   constructor(
     private readonly data: GameData,
@@ -110,9 +132,12 @@ export class Game {
     this.found = 0;
     this.revealed = 0;
     this.attempts = 0;
+    this.runBest = 0;
+    this.recordAtStart = this.bestStreak;
+    this.missed = [];
     this.map.setReveal(null);
-    this.map.resetView();
     this.nextRound();
+    this.map.resetView(this.ui.insets());
   }
 
   next(): void {
@@ -128,9 +153,39 @@ export class Game {
       score: this.score,
       found: this.found,
       revealed: this.revealed,
-      bestStreak: this.bestStreak,
+      runBest: this.runBest,
+      record: this.bestStreak,
+      newRecord: this.bestStreak > this.recordAtStart,
+      missed: [...this.missed],
       mode: this.mode,
     });
+    this.map.resetView(this.ui.insets());
+  }
+
+  /** Summary → start screen: the map goes back to the whole city. */
+  backToStart(): void {
+    this.phase = 'idle';
+    this.map.setReveal(null);
+    this.map.setHover(null);
+    this.ui.showStart();
+    this.map.resetView(this.ui.insets());
+  }
+
+  /** Show a street from the summary's list again; only meaningful on the summary. */
+  review(name: string): void {
+    if (this.phase !== 'summary') return;
+    this.map.setReveal(name);
+    this.map.flyToStreet(name, this.ui.insets());
+  }
+
+  private stats() {
+    return {
+      score: this.score,
+      streak: this.streak,
+      rounds: this.found,
+      attempt: Math.min(this.attempts + 1, MAX_ATTEMPTS),
+      maxAttempts: MAX_ATTEMPTS,
+    };
   }
 
   private nextRound(): void {
@@ -139,12 +194,7 @@ export class Game {
     this.phase = 'playing';
     this.map.setReveal(null);
     this.map.setHover(null);
-    this.ui.showPlaying({
-      prompt: this.target,
-      score: this.score,
-      streak: this.streak,
-      rounds: this.found,
-    });
+    this.ui.showPlaying({ prompt: this.target, ...this.stats() });
   }
 
   private handleMove(result: PointerResult): void {
@@ -176,10 +226,12 @@ export class Game {
       if (this.attempts >= MAX_ATTEMPTS) {
         // after three misses the round is over: seeing the answer is the point
         this.finishRound(false);
-        this.ui.toast(`Nach ${MAX_ATTEMPTS} Versuchen aufgelöst`);
+        this.ui.toast(`Das war ${result.hit.name}. Nach ${MAX_ATTEMPTS} Versuchen aufgelöst`);
         return;
       }
-      this.ui.toast('Nicht diese Straße');
+      // naming the wrong street gives nothing away and teaches one more name
+      this.ui.showStats(this.stats());
+      this.ui.toast(`Das war ${result.hit.name}`);
       return;
     }
     this.ui.toast('Keine Straße getroffen');
@@ -199,8 +251,10 @@ export class Game {
     this.score += points;
     if (solved) this.found += 1;
     else this.revealed += 1;
+    if (!firstTry) this.missed.push({ name: this.target, solved, attempts: this.attempts });
     if (firstTry) {
       this.streak += 1;
+      this.runBest = Math.max(this.runBest, this.streak);
       if (this.streak > this.bestStreak) {
         this.bestStreak = this.streak;
         this.storage.set(BEST_STREAK_KEY, String(this.bestStreak));
@@ -210,20 +264,21 @@ export class Game {
     }
 
     this.phase = 'revealed';
-    this.ui.showStats({ score: this.score, streak: this.streak, rounds: this.found });
+    this.ui.showStats(this.stats());
     this.map.setHover(null);
     this.map.setReveal(this.target);
-    this.map.flyToStreet(this.target);
     this.ui.setCursor(false);
     this.ui.showReveal({
       name: this.target,
       district: meta?.district ?? '',
       landmarks: (meta?.landmarks ?? []).map((l) => ({ label: l.label, name: l.name })),
-      segments: meta?.segments ?? 0,
+      parts: meta?.parts ?? 1,
       points,
       attempts: this.attempts,
       firstTry,
       solved,
     });
+    // after the panel is up: its real height decides where the street can go
+    this.map.flyToStreet(this.target, this.ui.insets());
   }
 }

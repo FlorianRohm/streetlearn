@@ -113,7 +113,21 @@ describe('index.json', () => {
     // otherwise the reveal would show only one branch
     for (const name of ['Kaufbeurer Straße', 'Haubensteigweg', 'Wettmannsberger Weg']) {
       expect(index.streets[name].segments, name).toBeGreaterThanOrEqual(2);
+      expect(index.streets[name].parts, name).toBeGreaterThanOrEqual(2);
     }
+  });
+
+  it('counts connected pieces of road, not OSM ways', () => {
+    // two ways meeting end to end: one street on the ground, one part for the player
+    expect(index.streets['Spickelstraße'].segments).toBe(2);
+    expect(index.streets['Spickelstraße'].parts).toBe(1);
+    for (const [name, meta] of Object.entries(index.streets as Record<string, { segments: number; parts: number }>)) {
+      expect(meta.parts, name).toBeGreaterThanOrEqual(1);
+      expect(meta.parts, name).toBeLessThanOrEqual(meta.segments);
+    }
+    // most streets are one piece; a jump back to "every way is a section" would show here
+    const split = Object.values(index.streets as Record<string, { parts: number }>).filter((m) => m.parts > 1);
+    expect(split.length).toBeLessThan(60);
   });
 
   it('carries landmarks only for streets that have them, with sane weights', () => {

@@ -8,7 +8,10 @@ export interface StreetMeta {
   tier: number;
   curated: boolean;
   district: string;
+  /** OSM ways under this name */
   segments: number;
+  /** groups of those ways that touch each other: 2+ means separate pieces of road */
+  parts: number;
   len: number;
   hw: string;
   landmarks: Landmark[];

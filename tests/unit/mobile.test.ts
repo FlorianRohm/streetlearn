@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { hitTolerance, HIT_TOLERANCE_PX, revealPadding } from '../../src/map';
+import { hitTolerance, HIT_TOLERANCE_PX, overviewPadding, revealPadding } from '../../src/map';
 
 /**
  * These constants decide whether the game is playable on a phone at all, so
@@ -42,5 +42,32 @@ describe('revealPadding', () => {
       expect(Number.isFinite(value)).toBe(true);
       expect(value).toBeGreaterThanOrEqual(0);
     }
+  });
+});
+
+describe('measured panels', () => {
+  const phone = { clientWidth: 390, clientHeight: 664 };
+
+  it('keeps the street above a reveal panel taller than any fixed guess', () => {
+    // the reveal panel on an iPhone 13: about 255 px from the bottom edge
+    const padding = revealPadding(phone, { top: 95, bottom: 255 });
+
+    expect(padding.bottom).toBeGreaterThanOrEqual(255);
+    expect(padding.top).toBeGreaterThanOrEqual(95);
+  });
+
+  it('always leaves a third of the screen for the map', () => {
+    const padding = revealPadding(phone, { top: 300, bottom: 500 });
+
+    expect(phone.clientHeight - padding.top - padding.bottom).toBeGreaterThanOrEqual(phone.clientHeight / 3 - 1);
+    expect(padding.top).toBeGreaterThan(0);
+    expect(padding.bottom).toBeGreaterThan(padding.top);
+  });
+
+  it('fits the city overview above the start panel', () => {
+    const padding = overviewPadding(phone, { top: 0, bottom: 240 });
+
+    expect(padding.bottom).toBeGreaterThanOrEqual(240);
+    expect(padding.top).toBeLessThan(60);
   });
 });

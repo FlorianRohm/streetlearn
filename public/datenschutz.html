@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Datenschutz – Straßen lernen: Kempten</title>
+    <meta name="robots" content="noindex" />
+    <!-- deliberately self-contained: no external fonts, scripts or styles -->
+    <style>
+      body {
+        margin: 0;
+        padding: 32px 20px 48px;
+        font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.55;
+        color: #111827;
+        background: #f6f4ef;
+      }
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 26px;
+        margin: 0 0 20px;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 28px 0 6px;
+      }
+      p,
+      li {
+        font-size: 15px;
+      }
+      a {
+        color: #1d4ed8;
+      }
+      code {
+        font-size: 0.9em;
+        background: #ebe7de;
+        padding: 1px 4px;
+        border-radius: 4px;
+      }
+      .back {
+        display: inline-block;
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="./">&larr; Zurück zum Spiel</a>
+      <h1>Datenschutzhinweis</h1>
+
+      <p>
+        Dieses Spiel ist ein privates, nicht kommerzielles Projekt. Es verwendet keine Cookies, kein
+        Tracking und keine Analyse-Werkzeuge, und es gibt keine Benutzerkonten. Trotzdem werden beim
+        Aufruf technisch bedingt Daten verarbeitet; das steht hier.
+      </p>
+
+      <h2>Verantwortlich</h2>
+      <p>
+        Florian Rohm<br />
+        E-Mail:
+        <span id="contact-mail" data-user="rohm.florian" data-host="googlemail" data-tld="com"
+          >rohm.florian [at] googlemail [dot] com</span
+        >
+      </p>
+      <script>
+        // The full address never appears in the HTML, so scrapers that read
+        // the raw page don't find it. The browser joins the parts into a
+        // mailto link; without JavaScript the readable text above stays.
+        (function () {
+          var el = document.getElementById('contact-mail');
+          if (!el) return;
+          var d = el.dataset;
+          var addr = d.user + '\u0040' + d.host + '.' + d.tld;
+          var a = document.createElement('a');
+          a.href = 'mailto:' + addr;
+          a.textContent = addr;
+          el.replaceChildren(a);
+        })();
+      </script>
+
+      <h2>Hosting: GitHub Pages</h2>
+      <p>
+        Die Seite wird über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc., 88 Colin P
+        Kelly Jr St, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub Ihre IP-Adresse
+        und technische Angaben wie Browser, Uhrzeit und abgerufene Datei, um die Seite auszuliefern
+        und den Dienst abzusichern. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert.
+        Rechtsgrundlage ist unser berechtigtes Interesse an einer zuverlässigen Bereitstellung der
+        Seite (Art. 6 Abs. 1 lit. f DSGVO). Näheres im
+        <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement"
+          >Datenschutzhinweis von GitHub</a
+        >.
+      </p>
+
+      <h2>Kartenkacheln: OpenFreeMap</h2>
+      <p>
+        Die Hintergrundkarte (Kacheln, Symbole und Schriftzeichen) wird beim Spielen direkt von
+        <code>tiles.openfreemap.org</code> geladen, einem frei nutzbaren Kartendienst
+        (<a href="https://openfreemap.org/">openfreemap.org</a>). Dabei erhält der Betreiber Ihre
+        IP-Adresse und die Angabe, welcher Kartenausschnitt abgerufen wird. Ohne diese Abrufe lässt
+        sich die Karte nicht anzeigen. Rechtsgrundlage ist unser berechtigtes Interesse an einer
+        funktionierenden Kartendarstellung (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
+      <p>
+        Die Straßendaten selbst stammen von OpenStreetMap, werden aber zusammen mit dem Spiel von
+        GitHub Pages ausgeliefert; dabei entsteht keine Verbindung zu OpenStreetMap.
+      </p>
+
+      <h2>Speicherung im Browser</h2>
+      <p>
+        Das Spiel speichert Ihre beste Serie im lokalen Speicher Ihres Browsers (<code
+          >localStorage</code
+        >, Schlüssel <code>streetlearn:v1:bestStreak</code>). Der Wert verlässt Ihr Gerät nicht und
+        wird an niemanden übertragen. Er dient nur der Spielfunktion, die Sie aufrufen
+        (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können ihn jederzeit löschen, indem Sie die Websitedaten
+        dieser Seite in Ihrem Browser entfernen.
+      </p>
+      <p>
+        Damit das Spiel auch als App und bei schlechter Verbindung funktioniert, legt ein
+        sogenannter Service Worker die Dateien des Spiels sowie bereits angesehene
+        Kartenausschnitte von OpenFreeMap im Zwischenspeicher Ihres Browsers ab. Auch diese Daten
+        bleiben auf Ihrem Gerät, werden nicht ausgewertet und dienen nur der Bereitstellung des
+        Spiels (§ 25 Abs. 2 Nr. 2 TDDDG). Sie werden gelöscht, wenn Sie die Websitedaten entfernen
+        oder die App deinstallieren.
+      </p>
+
+      <h2>Ihre Rechte</h2>
+      <p>
+        Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung
+        sowie das Recht, der Verarbeitung auf Grundlage berechtigter Interessen zu widersprechen
+        (Art. 15–18 und 21 DSGVO). Wenden Sie sich dazu an die oben genannte Adresse. Da wir selbst
+        keine Daten über Sie speichern, betreffen solche Anfragen in der Praxis die oben genannten
+        Anbieter. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, etwa
+        bei der Behörde Ihres Wohnorts (Art. 77 DSGVO).
+      </p>
+
+      <p><small>Stand: Dezember 2026</small></p>
+    </main>
+  </body>
+</html>

@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { test as base, expect } from '@playwright/test';
+import { test as base, expect, type Page } from '@playwright/test';
 
 /**
  * Serve the real build output (dist/) to the browser without a web server.
@@ -52,3 +52,34 @@ export const test = base.extend({
 });
 
 export { expect };
+
+/**
+ * The start panel is in the HTML from the first paint, but the game is only
+ * wired up after the map and data are ready — a tap before that does nothing.
+ */
+export async function waitForBoot(page: Page): Promise<void> {
+  await page.waitForFunction(() => Boolean((window as unknown as { __streetlearn?: unknown }).__streetlearn));
+}
+
+/**
+ * Wait until MapLibre has finished re-tiling after a camera move and drawn a
+ * frame with the street source. Anything clicked earlier is dropped by the app
+ * ("Karte lädt noch …"), and queryRenderedFeatures would read a stale frame.
+ */
+export async function settle(page: Page): Promise<void> {
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        const api = (window as unknown as {
+          __streetlearn: { map: { loaded(): boolean; isSourceLoaded(id: string): boolean } };
+        }).__streetlearn;
+        let readyFrames = 0;
+        const tick = () => {
+          readyFrames = api.map.loaded() && api.map.isSourceLoaded('streets') ? readyFrames + 1 : 0;
+          if (readyFrames >= 2) resolve();
+          else requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      }),
+  );
+}

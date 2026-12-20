@@ -1,4 +1,5 @@
-import type { RevealView, StatsView, SummaryView, UiPort } from './game';
+import type { MissedStreet, RevealView, StatsView, SummaryView, UiPort } from './game';
+import type { Insets } from './map';
 import type { Mode } from './types';
 
 export interface UiHandlers {
@@ -6,6 +7,25 @@ export interface UiHandlers {
   onNext(): void;
   onAbort(): void;
   onReveal(): void;
+  onBack(): void;
+  onReview(name: string): void;
+}
+
+const TOUCH_INTRO =
+  'Die Straßennamen sind ausgeblendet. Tippe auf die Straße, die gesucht ist. ' +
+  'Mit zwei Fingern zoomst du hinein.';
+
+/** German singular/plural for the handful of nouns the panels count. */
+function count(n: number, one: string, many: string): string {
+  return `${n} ${n === 1 ? one : many}`;
+}
+
+function attemptsText(n: number): string {
+  return count(n, 'Fehlversuch', 'Fehlversuche');
+}
+
+function missedLabel(street: MissedStreet): string {
+  return street.solved ? attemptsText(street.attempts) : 'aufgelöst';
 }
 
 function byId<T extends HTMLElement>(id: string): T {
@@ -21,7 +41,9 @@ export class Ui implements UiPort {
   private readonly scoreEl = byId('hud-score');
   private readonly streakEl = byId('hud-streak');
   private readonly roundsEl = byId('hud-rounds');
+  private readonly attemptEl = byId('hud-attempt');
   private readonly startEl = byId('start');
+  private readonly bootEl = document.getElementById('boot');
   private readonly revealEl = byId('reveal');
   private readonly revealNameEl = byId('reveal-name');
   private readonly revealMetaEl = byId('reveal-meta');
@@ -29,6 +51,9 @@ export class Ui implements UiPort {
   private readonly revealListEl = byId('reveal-landmarks');
   private readonly summaryEl = byId('summary');
   private readonly summaryTextEl = byId('summary-text');
+  private readonly summaryRecordEl = byId('summary-record');
+  private readonly summaryReviewEl = byId('summary-review');
+  private readonly summaryMissedEl = byId('summary-missed');
   private readonly giveUpEl = byId('hud-reveal');
   private readonly toastEl = byId('toast');
   private toastTimer = 0;
@@ -46,7 +71,12 @@ export class Ui implements UiPort {
     byId('hud-abort').addEventListener('click', () => this.handlers.onAbort());
     byId('hud-reveal').addEventListener('click', () => this.handlers.onReveal());
     byId('summary-again').addEventListener('click', () => this.handlers.onStart(this.lastMode));
-    byId('summary-back').addEventListener('click', () => this.showStart());
+    byId('summary-back').addEventListener('click', () => this.handlers.onBack());
+
+    // a phone has no pointer to move and nothing lights up before the tap
+    if (window.matchMedia?.('(pointer: coarse)').matches) {
+      byId('start-intro').textContent = TOUCH_INTRO;
+    }
   }
 
   setCounts(core: number, full: number): void {
@@ -55,6 +85,7 @@ export class Ui implements UiPort {
   }
 
   showStart(): void {
+    this.hideBoot();
     this.hud.hidden = true;
     this.revealEl.hidden = true;
     this.summaryEl.hidden = true;
@@ -66,6 +97,7 @@ export class Ui implements UiPort {
     this.revealEl.hidden = true;
     this.summaryEl.hidden = true;
     this.hud.hidden = false;
+    this.hud.classList.remove('is-revealed');
     this.promptEl.textContent = view.prompt;
     this.giveUpEl.hidden = false;
     this.showStats(view);
@@ -75,24 +107,22 @@ export class Ui implements UiPort {
     this.scoreEl.textContent = `${view.score} Punkte`;
     this.streakEl.textContent = view.streak > 0 ? `Serie ${view.streak}` : '';
     this.roundsEl.textContent = `${view.rounds} gefunden`;
+    this.attemptEl.textContent = `· Versuch ${view.attempt} von ${view.maxAttempts}`;
   }
 
   showReveal(view: RevealView): void {
     this.revealNameEl.textContent = view.name;
     this.revealMetaEl.textContent = [
       view.district ? `Ortsteil ${view.district}` : '',
-      view.segments > 1 ? `${view.segments} getrennte Abschnitte` : '',
+      view.parts > 1 ? `${view.parts} getrennte Abschnitte` : '',
     ]
       .filter(Boolean)
       .join(' · ');
 
     this.giveUpEl.hidden = true;
-    const attempts = `${view.attempts} Fehlversuch${view.attempts === 1 ? '' : 'e'}`;
-    this.revealPointsEl.textContent = !view.solved
-      ? `Aufgelöst · ${attempts}`
-      : view.firstTry
-        ? `+${view.points} Punkte`
-        : `+${view.points} Punkte · ${attempts}`;
+    const parts = [view.solved ? `+${view.points} Punkte` : 'Aufgelöst'];
+    if (view.attempts > 0) parts.push(attemptsText(view.attempts));
+    this.revealPointsEl.textContent = parts.join(' · ');
 
     this.revealListEl.replaceChildren(
       ...view.landmarks.map((landmark) => {
@@ -114,6 +144,8 @@ export class Ui implements UiPort {
 
     this.startEl.hidden = true;
     this.hud.hidden = false;
+    // the question is answered in the panel below; the HUD keeps only the score
+    this.hud.classList.add('is-revealed');
     this.revealEl.hidden = false;
     byId('reveal-next').focus({ preventScroll: true });
   }
@@ -123,22 +155,76 @@ export class Ui implements UiPort {
     this.hud.hidden = true;
     this.startEl.hidden = true;
     this.summaryEl.hidden = false;
-    const revealed = view.revealed > 0 ? ` · ${view.revealed} aufgelöst` : '';
-    this.summaryTextEl.textContent =
-      `${view.found} Straßen gefunden${revealed} · ${view.score} Punkte · ` +
-      `längste Serie ${view.bestStreak} (${view.mode === 'full' ? 'alle Straßen' : 'Kernstraßen'})`;
+    this.summaryTextEl.textContent = [
+      `${count(view.found, 'Straße', 'Straßen')} gefunden`,
+      view.revealed > 0 ? `${view.revealed} aufgelöst` : '',
+      `${view.score} Punkte`,
+      `beste Serie ${view.runBest}`,
+    ]
+      .filter(Boolean)
+      .join(' · ');
+    this.summaryTextEl.append(` (${view.mode === 'full' ? 'alle Straßen' : 'Kernstraßen'})`);
+
+    this.summaryRecordEl.textContent = view.newRecord
+      ? `Neuer Rekord: Serie ${view.record}!`
+      : view.record > 0
+        ? `Dein Rekord: Serie ${view.record}`
+        : '';
+    this.summaryRecordEl.classList.toggle('is-new', view.newRecord);
+    this.summaryRecordEl.hidden = !this.summaryRecordEl.textContent;
+
+    this.summaryMissedEl.replaceChildren(
+      ...view.missed.map((street) => {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'missed-street';
+        const name = document.createElement('span');
+        name.textContent = street.name;
+        const label = document.createElement('span');
+        label.className = 'missed-label';
+        label.textContent = missedLabel(street);
+        button.append(name, label);
+        button.addEventListener('click', () => {
+          for (const other of this.summaryMissedEl.querySelectorAll('.missed-street')) {
+            other.classList.toggle('is-active', other === button);
+          }
+          this.handlers.onReview(street.name);
+        });
+        item.append(button);
+        return item;
+      }),
+    );
+    this.summaryReviewEl.hidden = view.missed.length === 0;
+  }
+
+  insets(): Insets {
+    const box = this.mapEl.getBoundingClientRect();
+    const top = this.hud.hidden ? 0 : this.hud.getBoundingClientRect().bottom - box.top;
+    let bottom = 0;
+    for (const panel of [this.startEl, this.revealEl, this.summaryEl]) {
+      if (panel.hidden) continue;
+      bottom = Math.max(bottom, box.bottom - panel.getBoundingClientRect().top);
+    }
+    return { top: Math.max(0, top), bottom: Math.max(0, bottom) };
   }
 
   toast(message: string): void {
     this.toastEl.textContent = message;
     this.toastEl.hidden = false;
     window.clearTimeout(this.toastTimer);
+    // a street name has to be read, not just noticed
+    const duration = Math.min(3200, 1400 + message.length * 35);
     this.toastTimer = window.setTimeout(() => {
       this.toastEl.hidden = true;
-    }, 1400);
+    }, duration);
   }
 
   setCursor(pointer: boolean): void {
     this.mapEl.style.cursor = pointer ? 'pointer' : '';
+  }
+
+  private hideBoot(): void {
+    if (this.bootEl) this.bootEl.hidden = true;
   }
 }

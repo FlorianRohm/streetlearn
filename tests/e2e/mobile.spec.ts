@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test';
-import { expect, test } from './fixtures';
+import { expect, settle, test, waitForBoot } from './fixtures';
 
 /**
  * Phone-sized viewport with touch. No hover exists here, so the tap itself has
@@ -35,15 +35,14 @@ async function centreOn(page: Page, name: string): Promise<{ x: number; y: numbe
     const rect = canvas.getBoundingClientRect();
     return { x: point.x + rect.left, y: point.y + rect.top };
   }, name);
-  await page.evaluate(
-    () => new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))),
-  );
+  await settle(page);
   return spot;
 }
 
 test('a tap on the street resolves the round on a phone viewport', async ({ page }) => {
   await page.goto('/?style=bare&test=1&seed=42');
   await expect(page.getByTestId('start-core')).toBeVisible();
+  await waitForBoot(page);
   await page.getByTestId('start-core').tap();
 
   const target = (await page.getByTestId('prompt').textContent())?.trim();
@@ -55,6 +54,8 @@ test('a tap on the street resolves the round on a phone viewport', async ({ page
   await expect(page.getByTestId('reveal-name')).toHaveText(target!);
   await expect(page.getByTestId('hud-score')).toHaveText('100 Punkte');
 
+  // queryRenderedFeatures reads the last drawn frame: give it one
+  await settle(page);
   const revealed = await page.evaluate(
     () => (window as unknown as { __streetlearn: PhoneApi }).__streetlearn.revealNames(),
   );
@@ -63,6 +64,7 @@ test('a tap on the street resolves the round on a phone viewport', async ({ page
 
 test('the reveal panel and the give-up button fit the phone width', async ({ page }) => {
   await page.goto('/?style=bare&test=1&seed=42');
+  await waitForBoot(page);
   await page.getByTestId('start-core').tap();
 
   const giveUp = page.getByTestId('give-up');

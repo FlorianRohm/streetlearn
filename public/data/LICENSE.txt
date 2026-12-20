@@ -1,0 +1,21 @@
+Straßendaten — streets.geojson und index.json
+=============================================
+
+Abgeleitet aus OpenStreetMap (Geofabrik-Extrakt Bayern, Stadtgrenze Kempten,
+Relation 62701). Stand des Extrakts: 2026-12-10.
+
+© OpenStreetMap contributors
+
+Die Daten stehen unter der Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+https://www.openstreetmap.org/copyright
+
+Namensnennung ist erforderlich; abgeleitete Datenbanken müssen unter derselben
+Lizenz weitergegeben werden.
+
+Der Anwendungscode (nicht diese Daten) steht unter der MIT-Lizenz — siehe
+LICENSE.txt im Wurzelverzeichnis dieser Seite, Lizenztexte gebündelter
+Bibliotheken in THIRD-PARTY-NOTICES.txt.
+
+Basiskarte: Vektorkacheln und Style von OpenFreeMap (https://openfreemap.org),
+Daten darin ebenfalls © OpenStreetMap contributors.

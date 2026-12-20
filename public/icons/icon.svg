@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- full-bleed background so the same art works as a maskable icon;
+       everything that matters sits inside the central 80 % safe zone -->
+  <rect width="512" height="512" fill="#f3efe6"/>
+  <g fill="none" stroke="#c9c2b3" stroke-width="18" stroke-linecap="round">
+    <path d="M60 150 L452 118"/>
+    <path d="M40 300 L470 336"/>
+    <path d="M150 40 L176 472"/>
+    <path d="M360 50 C330 200 380 320 340 470"/>
+  </g>
+  <path d="M96 404 C170 360 200 250 262 236 C330 220 352 160 420 104"
+        fill="none" stroke="#15803d" stroke-width="40" stroke-linecap="round"/>
+  <circle cx="262" cy="236" r="34" fill="#1d4ed8" stroke="#fff" stroke-width="12"/>
+</svg>

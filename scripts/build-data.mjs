@@ -64,6 +64,8 @@ const longEnough = (name) => {
 // ---- geometry: one feature per way ----
 const features = [];
 const segmentsPerName = new Map();
+// node ids of every kept way, per name: ways that share a node are one piece of road
+const nodeSetsPerName = new Map();
 const namesSeen = new Set();
 let skippedOutside = 0;
 let skippedShort = 0;
@@ -89,6 +91,28 @@ for (const way of raw.ways) {
   });
   namesSeen.add(t.name);
   segmentsPerName.set(t.name, (segmentsPerName.get(t.name) ?? 0) + 1);
+  const sets = nodeSetsPerName.get(t.name) ?? [];
+  sets.push(new Set(way.refs));
+  nodeSetsPerName.set(t.name, sets);
+}
+
+/**
+ * How many pieces of road a street really is. OSM splits one continuous street
+ * into many ways (at every bridge, speed limit or lane change), so the way count
+ * says nothing to a player; ways that share a node are joined into one part.
+ */
+function connectedParts(sets) {
+  const parent = sets.map((_, i) => i);
+  const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
+  const owner = new Map();
+  sets.forEach((nodes, i) => {
+    for (const node of nodes) {
+      const j = owner.get(node);
+      if (j === undefined) owner.set(node, i);
+      else parent[find(i)] = find(j);
+    }
+  });
+  return new Set(sets.map((_, i) => find(i))).size;
 }
 
 // ---- index ----
@@ -112,6 +136,7 @@ for (const name of namesSeen) {
     curated: Boolean(c),
     district: c ? c.district : districtOf(m ? m.centroid : centerLatLon),
     segments: segmentsPerName.get(name),
+    parts: connectedParts(nodeSetsPerName.get(name)),
     len: m ? Math.round(m.len) : 0,
     hw: m ? m.hw : 'residential',
     landmarks: c ? c.landmarks.map((l) => ({ w: l.w, label: l.t, name: l.n ?? null })) : [],
@@ -127,6 +152,7 @@ for (const [name, s] of Object.entries(streets)) {
   if (!name.trim()) problems.push('empty street name');
   if (!(s.tier >= 1 && s.tier <= 4)) problems.push(`tier out of range: ${name}=${s.tier}`);
   if (!(s.segments >= 1)) problems.push(`no segments: ${name}`);
+  if (!(s.parts >= 1 && s.parts <= s.segments)) problems.push(`parts out of range: ${name}=${s.parts}`);
 }
 if (!features.length) problems.push('no features generated');
 if (problems.length) {

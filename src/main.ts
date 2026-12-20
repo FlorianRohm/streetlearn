@@ -3,6 +3,7 @@ import { loadGameData } from './data';
 import { Game } from './game';
 import { createSequence } from './logic';
 import { StreetMap } from './map';
+import { registerServiceWorker, setupInstallHint } from './pwa';
 import type { Mode } from './types';
 import { Ui } from './ui';
 
@@ -14,12 +15,47 @@ const seed = Number.isFinite(seedParam) && seedParam > 0 ? seedParam : Math.floo
 
 function fatal(message: string): void {
   const start = document.getElementById('start');
+  const boot = document.getElementById('boot');
+  if (boot) boot.hidden = true;
   const notes = document.createElement('p');
   notes.className = 'muted';
   notes.textContent = message;
   start?.append(notes);
   start?.removeAttribute('hidden');
 }
+
+/**
+ * Keep the bottom panel clear of the map's credit.
+ *
+ * The credit is not a fixed width: MapLibre fills the control from the basemap
+ * source's TileJSON at runtime, so it is wider with the real style than in the
+ * bare test style and can wrap. Measuring it beats any breakpoint — the panel
+ * only moves when the two would actually touch, and it stays put otherwise.
+ */
+function reserveAttributionSpace(): void {
+  const control = document.querySelector<HTMLElement>('#map .maplibregl-ctrl-attrib');
+  if (!control) return;
+
+  const update = (): void => {
+    const rect = control.getBoundingClientRect();
+    if (!rect.width) return;
+    const panelWidth = Math.min(460, window.innerWidth - 24);
+    const panelRight = window.innerWidth / 2 + panelWidth / 2;
+    const collides = rect.left - panelRight < 12;
+    // 10 px control margin + 10 px breathing room
+    const space = collides ? Math.ceil(rect.height) + 20 : 0;
+    document.documentElement.style.setProperty('--attrib-space', `${space}px`);
+  };
+
+  new ResizeObserver(update).observe(control);
+  window.addEventListener('resize', update);
+  update();
+}
+
+// not in dev (Vite serves unbundled modules) and not under test (it would
+// bypass Playwright's request routing)
+registerServiceWorker(import.meta.env.PROD && !testMode);
+setupInstallHint();
 
 async function boot(): Promise<void> {
   const container = document.getElementById('map');
@@ -31,6 +67,8 @@ async function boot(): Promise<void> {
     onNext: () => game?.next(),
     onAbort: () => game?.abort(),
     onReveal: () => game?.giveUp(),
+    onBack: () => game?.backToStart(),
+    onReview: (name: string) => game?.review(name),
   });
 
   const data = await loadGameData(import.meta.env.BASE_URL);
@@ -38,10 +76,11 @@ async function boot(): Promise<void> {
   await map.ready;
 
   game = new Game(data, map, ui, seed);
-  map.resetView();
-
   ui.setCounts(data.namesFor('core').length, data.namesFor('full').length);
   ui.showStart();
+  reserveAttributionSpace();
+  // after the panel is laid out: the city has to fit above it, not behind it
+  map.resetView(ui.insets());
 
   if (testMode) {
     window.__streetlearn = {

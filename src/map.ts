@@ -1,6 +1,6 @@
 import maplibregl from 'maplibre-gl';
 import type { Feature, FeatureCollection } from 'geojson';
-import { BASEMAP_ATTRIBUTION, streetsSource } from './attribution';
+import { streetsSource } from './attribution';
 import { polylineDistance } from './geometry';
 import { hideNameLabels, type StyleLabelTarget } from './labels';
 import 'maplibre-gl/dist/maplibre-gl.css';
@@ -30,19 +30,51 @@ export function hitTolerance(coarsePointer: boolean): number {
   return coarsePointer ? 26 : HIT_TOLERANCE_PX;
 }
 
+/** Pixels of the map covered by the HUD (top) and the open panel (bottom). */
+export interface Insets {
+  top: number;
+  bottom: number;
+}
+
+type Size = { clientHeight: number; clientWidth: number };
+
 /**
- * HUD on top, reveal panel at the bottom: a symmetric 64 px padding would hide
- * the street behind one of them, especially on a phone.
+ * Padding that keeps the camera's target clear of the panels. The panels are
+ * measured, not guessed: on a phone the reveal panel is far taller than any
+ * fixed share of the screen. Whatever the panels claim, at least a third of the
+ * height stays for the map — better a street that grazes a panel than a camera
+ * squeezed into nothing.
  */
-export function revealPadding(container: { clientHeight: number; clientWidth: number }) {
+function clearOf(container: Size, insets: Insets, margin: number) {
   const height = Math.max(320, container.clientHeight);
   const width = Math.max(320, container.clientWidth);
-  return {
-    top: Math.round(Math.min(130, height * 0.2)),
-    bottom: Math.round(Math.min(240, height * 0.32)),
-    left: Math.round(Math.min(56, width * 0.1)),
-    right: Math.round(Math.min(56, width * 0.1)),
-  };
+  let top = Math.max(0, insets.top) + margin;
+  let bottom = Math.max(0, insets.bottom) + margin;
+  const budget = height * (2 / 3);
+  if (top + bottom > budget) {
+    const scale = budget / (top + bottom);
+    top *= scale;
+    bottom *= scale;
+  }
+  const side = Math.round(Math.min(56, width * 0.1));
+  return { top: Math.round(top), bottom: Math.round(bottom), left: side, right: side };
+}
+
+/**
+ * HUD on top, reveal panel at the bottom: a symmetric 64 px padding would hide
+ * the street behind one of them, especially on a phone. Without measured insets
+ * (panel not laid out yet) it falls back to typical sizes.
+ */
+export function revealPadding(container: Size, insets?: Insets) {
+  const height = Math.max(320, container.clientHeight);
+  const fallback = { top: Math.min(110, height * 0.18), bottom: Math.min(220, height * 0.3) };
+  return clearOf(container, insets ?? fallback, 20);
+}
+
+/** The overview: the whole city, beside whatever panel is open. */
+export function overviewPadding(container: Size, insets: Insets = { top: 0, bottom: 0 }) {
+  const padding = clearOf(container, insets, 24);
+  return { ...padding, left: 24, right: 24 };
 }
 
 export interface PointerResult {
@@ -58,8 +90,8 @@ export interface StreetMapPort {
   setHover(segId: number | null): void;
   setReveal(name: string | null): void;
   flashWrong(segId: number): void;
-  flyToStreet(name: string): void;
-  resetView(): void;
+  flyToStreet(name: string, insets?: Insets): void;
+  resetView(insets?: Insets): void;
 }
 
 export class StreetMap implements StreetMapPort {
@@ -90,7 +122,8 @@ export class StreetMap implements StreetMapPort {
       style: options.bare ? BARE_STYLE : BASEMAP_STYLE,
       center: options.center,
       zoom: 12,
-      attributionControl: { compact: true, customAttribution: BASEMAP_ATTRIBUTION },
+      // the credit comes from the basemap source's TileJSON (see attribution.ts)
+      attributionControl: { compact: true },
       dragRotate: false,
     });
     this.map.touchZoomRotate.disableRotation();
@@ -148,17 +181,18 @@ export class StreetMap implements StreetMapPort {
 
     this.map.addSource(STREETS, streetsSource(this.features));
 
-    // deliberately almost invisible: the basemap already draws the roads,
-    // this layer exists to be queried and highlighted.
+    // Mostly there to be queried and highlighted. Zoomed in, the basemap draws
+    // the roads and this layer fades out; zoomed out, the basemap drops minor
+    // roads, so this layer shows which streets are in play at all.
     this.map.addLayer({
       id: STREETS,
       type: 'line',
       source: STREETS,
       layout: { 'line-cap': 'round', 'line-join': 'round' },
       paint: {
-        'line-color': '#0f172a',
-        'line-opacity': 0.05,
-        'line-width': ['interpolate', ['linear'], ['zoom'], 10, 2, 16, 5],
+        'line-color': '#334155',
+        'line-opacity': ['interpolate', ['linear'], ['zoom'], 11, 0.22, 14, 0.12, 16, 0.05],
+        'line-width': ['interpolate', ['linear'], ['zoom'], 10, 1, 13, 2, 16, 5],
       },
     });
     this.map.addLayer({
@@ -278,7 +312,7 @@ export class StreetMap implements StreetMapPort {
     }, 1200);
   }
 
-  flyToStreet(name: string): void {
+  flyToStreet(name: string, insets?: Insets): void {
     const street = this.data.byName.get(name);
     if (!street) return;
     // deliberately the whole bounding box, including every branch: seeing that a
@@ -296,18 +330,18 @@ export class StreetMap implements StreetMapPort {
         [w, s],
         [e, n],
       ],
-      { padding: revealPadding(this.map.getContainer()), maxZoom: 16.5, duration },
+      { padding: revealPadding(this.map.getContainer(), insets), maxZoom: 16.5, duration },
     );
   }
 
-  resetView(): void {
+  resetView(insets?: Insets): void {
     const bounds = this.data.cityBounds();
     this.map.fitBounds(
       [
         [bounds[0], bounds[1]],
         [bounds[2], bounds[3]],
       ],
-      { padding: 24, maxZoom: 12.5, duration: 0 },
+      { padding: overviewPadding(this.map.getContainer(), insets), maxZoom: 12.5, duration: 0 },
     );
   }
 }

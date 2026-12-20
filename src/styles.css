@@ -6,6 +6,9 @@
   --accent: #1d4ed8;
   --ok: #15803d;
   --card: rgba(255, 255, 255, 0.94);
+  /* set from main.ts to the height of the map's credit whenever it would sit
+     under the bottom panel; 0 while the two are beside each other */
+  --attrib-space: 0px;
 }
 
 * {
@@ -86,16 +89,35 @@ body {
   font-weight: 600;
 }
 
-#hud-reveal {
+.hud-actions {
   margin-left: auto;
+  display: inline-flex;
+  gap: 12px;
+}
+
+#hud-reveal {
   color: var(--ink);
   font-weight: 600;
+}
+
+.attempt {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* the answer is in the reveal panel: the HUD shrinks to the score line */
+.hud.is-revealed .hud-question {
+  display: none;
+}
+
+.hud.is-revealed .hud-stats {
+  margin-top: 0;
 }
 
 .panel {
   position: fixed;
   left: 50%;
-  bottom: max(24px, env(safe-area-inset-bottom));
+  bottom: calc(max(24px, env(safe-area-inset-bottom)) + var(--attrib-space, 0px));
   transform: translateX(-50%);
   width: min(460px, calc(100vw - 24px));
   padding: 20px;
@@ -171,6 +193,85 @@ button.link {
   text-decoration: underline;
 }
 
+.rules {
+  font-size: 13px;
+}
+
+.record {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.record.is-new {
+  color: var(--ok);
+}
+
+.review-title {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.missed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  /* a long game must not push the buttons off a phone screen */
+  max-height: min(32vh, 220px);
+  overflow-y: auto;
+  border-top: 1px solid var(--line);
+}
+
+.missed li {
+  border-bottom: 1px solid var(--line);
+}
+
+.missed-street {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 4px;
+  border: none;
+  border-radius: 0;
+  background: none;
+  text-align: left;
+  font-size: 15px;
+}
+
+.missed-street.is-active {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+.missed-label {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.install {
+  margin: 12px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.install .link {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.legal {
+  margin: 14px 0 0;
+  font-size: 12px;
+}
+
+.legal a {
+  color: var(--muted);
+}
+
 .count {
   opacity: 0.7;
   font-weight: 400;
@@ -204,7 +305,7 @@ button.link {
 .toast {
   position: fixed;
   left: 50%;
-  bottom: calc(max(24px, env(safe-area-inset-bottom)) + 210px);
+  bottom: calc(max(24px, env(safe-area-inset-bottom)) + var(--attrib-space, 0px) + 210px);
   transform: translateX(-50%);
   background: rgba(17, 24, 39, 0.9);
   color: #fff;
@@ -215,30 +316,18 @@ button.link {
   pointer-events: none;
 }
 
-.attribution {
-  position: fixed;
-  left: max(8px, env(safe-area-inset-left));
-  bottom: max(6px, env(safe-area-inset-bottom));
-  font-size: 11px;
-  color: rgba(17, 24, 39, 0.55);
-  z-index: 5;
-  pointer-events: none;
-}
-
-.attribution a {
-  color: inherit;
-  pointer-events: auto;
+/*
+ * One credit, coming from the basemap source (see attribution.ts). A second
+ * line in the page duplicated it, and the control itself sat behind the bottom
+ * panel until the panel learned to make room (the --attrib-space above). Keep
+ * the control clear of the home indicator.
+ */
+#map .maplibregl-ctrl-bottom-right,
+#map .maplibregl-ctrl-bottom-left {
+  bottom: env(safe-area-inset-bottom);
 }
 
 .maplibregl-ctrl-attrib {
   font-size: 11px;
 }
 
-@media (max-width: 520px) {
-  .panel {
-    bottom: 12px;
-  }
-  .toast {
-    bottom: calc(12px + 230px);
-  }
-}

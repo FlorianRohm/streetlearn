@@ -7,6 +7,8 @@ import { defineConfig, devices } from '@playwright/test';
  */
 const channel = process.env.PW_CHANNEL === 'none' ? undefined : (process.env.PW_CHANNEL ?? 'chrome');
 
+const PWA_PORT = 4174;
+
 export default defineConfig({
   testDir: 'tests/e2e',
   timeout: 45_000,
@@ -20,5 +22,25 @@ export default defineConfig({
     channel,
     trace: 'retain-on-failure',
   },
-  projects: [{ name: 'browser', use: { ...devices['Desktop Chrome'], channel } }],
+  projects: [
+    {
+      name: 'browser',
+      testIgnore: /pwa\.spec\.ts/,
+      // a service worker would answer requests before page.route() sees them
+      use: { ...devices['Desktop Chrome'], channel, serviceWorkers: 'block' },
+    },
+    {
+      // the installed-app checks need a real origin: service workers only run
+      // on https or localhost, never on the routed streetlearn.local
+      name: 'pwa',
+      testMatch: /pwa\.spec\.ts/,
+      use: { ...devices['Desktop Chrome'], channel, baseURL: `http://localhost:${PWA_PORT}` },
+    },
+  ],
+  webServer: {
+    command: `npx vite preview --port ${PWA_PORT} --strictPort`,
+    url: `http://localhost:${PWA_PORT}/`,
+    reuseExistingServer: !process.env.CI,
+    timeout: 30_000,
+  },
 });

@@ -1,24 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { BASEMAP_ATTRIBUTION, OSM_ATTRIBUTION, streetsSource } from '../../src/attribution';
+import { streetsSource } from '../../src/attribution';
 
-// The OpenFreeMap style ships no attribution of its own, so these credits are
-// the only thing that keeps the deployment licence-compliant.
+/**
+ * MapLibre pulls the basemap credit out of the source's TileJSON at runtime
+ * ("OpenFreeMap © OpenMapTiles Data from OpenStreetMap", OSM copyright link).
+ * That single line covers the street extract too. A second credit on our own
+ * source duplicated every name and blew the control up to ~730 px, which then
+ * overlapped the bottom panel — so this is a regression guard, not a formality.
+ */
 describe('attribution', () => {
-  it('credits OpenStreetMap with a copyright link and the licence', () => {
-    expect(OSM_ATTRIBUTION).toContain('OpenStreetMap contributors');
-    expect(OSM_ATTRIBUTION).toContain('https://www.openstreetmap.org/copyright');
-    expect(OSM_ATTRIBUTION).toContain('ODbL');
-  });
-
-  it('credits the tile provider separately', () => {
-    expect(BASEMAP_ATTRIBUTION).toContain('OpenFreeMap');
-    expect(BASEMAP_ATTRIBUTION).toContain('https://openfreemap.org');
-  });
-
-  it('attaches the OSM credit to the street source so MapLibre shows it', () => {
+  it('leaves the credits to the basemap source instead of duplicating them', () => {
     const source = streetsSource({ type: 'FeatureCollection', features: [] });
+
     expect(source.type).toBe('geojson');
     expect(source.promoteId).toBe('segId');
-    expect(source.attribution).toBe(OSM_ATTRIBUTION);
+    expect(source).not.toHaveProperty('attribution');
   });
 });

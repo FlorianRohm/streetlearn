@@ -1,15 +1,24 @@
-Strassendaten (public/data/streets.geojson, public/data/index.json und die
-Quelldaten unter data/kempten/) sind abgeleitet aus OpenStreetMap.
+Straßendaten
+=============
 
-© OpenStreetMap contributors, verfügbar unter der Open Database License (ODbL) 1.0
-https://opendatacommons.org/licenses/odbl/1-0/
+public/data/streets.geojson, public/data/index.json und die Quelldaten unter
+data/kempten/ sind abgeleitet aus OpenStreetMap (Geofabrik-Extrakt Bayern,
+Stadtgrenze Kempten, Relation 62701). Stand des Extrakts: 2026-12-10.
+
+© OpenStreetMap contributors, verfügbar unter der Open Database License
+(ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Siehe auch https://www.openstreetmap.org/copyright
 
 Die Daten dürfen geteilt, verändert und genutzt werden, solange Namensnennung
 erfolgt, abgeleitete Datenbanken unter derselben Lizenz weitergegeben werden und
-der Quelltext offen bleibt. Siehe https://www.openstreetmap.org/copyright
+der Quelltext offen bleibt.
 
-Die Anwendung selbst (Code) steht unter keiner gesonderten Lizenz, solange keine
-LIZENZ-Datei im Wurzelverzeichnis liegt.
+Mit der Seite wird eine Kopie dieses Hinweises ausgeliefert:
+public/data/LICENSE.txt → /data/LICENSE.txt.
+
+Der Anwendungscode steht unter der MIT-Lizenz, siehe LICENSE. Die Lizenzen der
+gebündelten Bibliotheken stehen in public/THIRD-PARTY-NOTICES.txt.
 
 Basiskarte: Vektorkacheln und Style von OpenFreeMap (https://openfreemap.org),
-Daten darin ebenfalls © OpenStreetMap contributors.
+Daten darin ebenfalls © OpenStreetMap contributors. Der Credit wird zur Laufzeit
+aus der TileJSON des Styles in den Attribution-Control übernommen.
