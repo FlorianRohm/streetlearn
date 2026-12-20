@@ -28,6 +28,12 @@ class FakeStorage implements StoragePort {
   set(key: string, value: string): void {
     this.values.set(key, value);
   }
+  remove(key: string): void {
+    this.values.delete(key);
+  }
+  get size(): number {
+    return this.values.size;
+  }
 }
 
 class FakeMap implements StreetMapPort {
@@ -76,11 +82,12 @@ function el(id: string): HTMLElement {
   return node;
 }
 
-function startGame(mode: Mode = 'core', seed = 42, customData?: GameData) {
+function startGame(mode: Mode = 'core', seed = 42, customData?: GameData, stored: Record<string, string> = {}) {
   document.body.innerHTML = bodyMarkup;
   const data = customData ?? buildGameData(index, features);
   const map = new FakeMap();
   const storage = new FakeStorage();
+  for (const [key, value] of Object.entries(stored)) storage.set(key, value);
   let game: Game | undefined;
   const ui = new Ui({
     onStart: (chosen) => game?.start(chosen),
@@ -89,8 +96,10 @@ function startGame(mode: Mode = 'core', seed = 42, customData?: GameData) {
     onReveal: () => game?.giveUp(),
     onBack: () => game?.backToStart(),
     onReview: (name) => game?.review(name),
+    onRemember: (on) => game?.setRememberRecord(on),
   });
   game = new Game(data, map, ui, seed, storage);
+  ui.setRemember(game.remembersRecord);
   (document.querySelector(`[data-mode="${mode}"]`) as HTMLButtonElement).click();
   return { game, map, data, storage };
 }
@@ -239,14 +248,15 @@ describe('game flow', () => {
 });
 
 describe('rounds and progress', () => {
-  it('adds up score and streak over several rounds and persists the best streak', () => {
+  it('adds up score and streak over several rounds without storing anything', () => {
     const { targets, storage } = playSession(42, 3);
 
     expect(targets).toHaveLength(3);
     expect(new Set(targets).size).toBe(3);
     expect(el('hud-score').textContent).toBe('300 Punkte');
     expect(el('hud-streak').textContent).toBe('Serie 3');
-    expect(storage.get('streetlearn:v1:bestStreak')).toBe('3');
+    // remembering is opt-in: a game without it leaves the device untouched
+    expect(storage.size).toBe(0);
   });
 
   it('reproduces the same street order for the same seed', () => {
@@ -469,7 +479,7 @@ describe('summary', () => {
     el('hud-abort').click();
 
     expect(el('summary-text').textContent).toContain('beste Serie 0');
-    expect(el('summary-record').textContent).toBe('Dein Rekord: Serie 1');
+    expect(el('summary-record').textContent).toBe('Rekord in diesem Besuch: Serie 1');
     expect(el('summary-record').classList.contains('is-new')).toBe(false);
   });
 
@@ -520,5 +530,54 @@ describe('reveal panel', () => {
 
     const parts = data.index.streets[target]!.parts;
     expect(el('reveal-meta').textContent?.includes('getrennte Abschnitte')).toBe(parts > 1);
+  });
+});
+
+describe('remembering the record', () => {
+  const KEY = 'streetlearn:v1:bestStreak';
+  const toggle = (testId: string) => document.querySelector(`[data-testid="${testId}"]`) as HTMLInputElement;
+  const firstTryRound = (context: ReturnType<typeof startGame>) => {
+    context.map.click(hit(targetName()));
+    el('reveal-next').click();
+  };
+
+  it('starts switched off, on the start panel and in the summary', () => {
+    startGame();
+
+    expect(toggle('remember').checked).toBe(false);
+    expect(toggle('remember-summary').checked).toBe(false);
+  });
+
+  it('stores the record of this visit at the moment it is switched on, and every new one after', () => {
+    const context = startGame();
+    firstTryRound(context);
+    firstTryRound(context);
+    expect(context.storage.get(KEY)).toBeNull();
+
+    toggle('remember').checked = true;
+    toggle('remember').dispatchEvent(new Event('change'));
+    expect(context.storage.get(KEY)).toBe('2');
+    expect(toggle('remember-summary').checked).toBe(true);
+
+    firstTryRound(context);
+    expect(context.storage.get(KEY)).toBe('3');
+  });
+
+  it('deletes the stored value when switched off', () => {
+    const context = startGame('core', 42, undefined, { [KEY]: '7' });
+    expect(toggle('remember').checked).toBe(true);
+
+    toggle('remember-summary').checked = false;
+    toggle('remember-summary').dispatchEvent(new Event('change'));
+
+    expect(context.storage.get(KEY)).toBeNull();
+    expect(toggle('remember').checked).toBe(false);
+  });
+
+  it('picks up a stored record on the next visit and calls it the record', () => {
+    startGame('core', 42, undefined, { [KEY]: '7' });
+    el('hud-abort').click();
+
+    expect(el('summary-record').textContent).toBe('Dein Rekord: Serie 7');
   });
 });

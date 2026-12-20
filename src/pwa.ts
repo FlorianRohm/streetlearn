@@ -9,12 +9,36 @@ interface InstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
 }
 
-export function registerServiceWorker(enabled: boolean): void {
+/**
+ * Offline storage only where it was asked for: installing the app is the
+ * request for an app that works on its own. A visitor in a browser tab asked
+ * for a web page, so a tab gets no worker and no cache (§ 25 TDDDG) — and one
+ * left over from an earlier version of the site is removed.
+ */
+export function setupServiceWorker(enabled: boolean, standalone: boolean = isStandalone()): void {
   if (!enabled || !('serviceWorker' in navigator)) return;
-  // relative: resolves to /<repo>/sw.js on GitHub Pages, and that folder is its scope
-  navigator.serviceWorker.register('./sw.js').catch((error: unknown) => {
-    console.warn('service worker not registered', error);
-  });
+  if (standalone) {
+    // relative: resolves to /<repo>/sw.js on GitHub Pages, and that folder is its scope
+    navigator.serviceWorker.register('./sw.js').catch((error: unknown) => {
+      console.warn('service worker not registered', error);
+    });
+    return;
+  }
+  void removeServiceWorker();
+}
+
+/** Unregister this site's worker and delete its caches, if a tab still has them. */
+export async function removeServiceWorker(): Promise<void> {
+  try {
+    const registrations = await navigator.serviceWorker.getRegistrations();
+    await Promise.all(registrations.map((registration) => registration.unregister()));
+    if ('caches' in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.filter((key) => key.startsWith('streetlearn-')).map((key) => caches.delete(key)));
+    }
+  } catch (error) {
+    console.warn('service worker cleanup failed', error);
+  }
 }
 
 export function isStandalone(): boolean {

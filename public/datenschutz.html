@@ -84,56 +84,88 @@
       <h2>Hosting: GitHub Pages</h2>
       <p>
         Die Seite wird über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc., 88 Colin P
-        Kelly Jr St, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub Ihre IP-Adresse
-        und technische Angaben wie Browser, Uhrzeit und abgerufene Datei, um die Seite auszuliefern
-        und den Dienst abzusichern. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert.
-        Rechtsgrundlage ist unser berechtigtes Interesse an einer zuverlässigen Bereitstellung der
-        Seite (Art. 6 Abs. 1 lit. f DSGVO). Näheres im
+        Kelly Jr St, San Francisco, CA 94107, USA. Beim Aufruf erhält GitHub Ihre IP-Adresse und
+        technische Angaben wie Browser, Uhrzeit und abgerufene Datei, die zum Ausliefern der Seite
+        nötig sind. Nach eigener Angabe protokolliert GitHub die IP-Adresse jedes Besuchs einer
+        GitHub-Pages-Seite und speichert sie aus Sicherheitsgründen
+        (<a
+          href="https://docs.github.com/de/pages/getting-started-with-github-pages/about-github-pages#data-collection"
+          >GitHub-Dokumentation</a
+        >). Eine Speicherdauer nennt GitHub dafür nicht; es gilt der
         <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement"
           >Datenschutzhinweis von GitHub</a
-        >.
+        >. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist mein
+        berechtigtes Interesse an einer zuverlässigen Bereitstellung der Seite (Art. 6 Abs. 1
+        lit. f DSGVO).
       </p>
 
-      <h2>Kartenkacheln: OpenFreeMap</h2>
+      <h2>Hintergrundkarte: OpenFreeMap</h2>
       <p>
-        Die Hintergrundkarte (Kacheln, Symbole und Schriftzeichen) wird beim Spielen direkt von
-        <code>tiles.openfreemap.org</code> geladen, einem frei nutzbaren Kartendienst
-        (<a href="https://openfreemap.org/">openfreemap.org</a>). Dabei erhält der Betreiber Ihre
-        IP-Adresse und die Angabe, welcher Kartenausschnitt abgerufen wird. Ohne diese Abrufe lässt
-        sich die Karte nicht anzeigen. Rechtsgrundlage ist unser berechtigtes Interesse an einer
-        funktionierenden Kartendarstellung (Art. 6 Abs. 1 lit. f DSGVO).
+        Die Hintergrundkarte (Kacheln, Symbole und Schriftzeichen) lädt Ihr Browser beim Spielen
+        direkt von <code>tiles.openfreemap.org</code>. Betreiber ist die Hyperknot Software Kft.,
+        Petőfi Sándor utca 48., 2724 Újlengyel, Ungarn. Die Anfragen laufen über Cloudflare, das
+        OpenFreeMap als Auftragsverarbeiter einsetzt; die Server stehen bei Hetzner in Deutschland
+        und Finnland. OpenFreeMap ist für diese Daten selbst verantwortlich.
+      </p>
+      <p>
+        Jede Anfrage enthält Ihre IP-Adresse und den angezeigten Kartenausschnitt &ndash; also die
+        Gegend, die Sie sich gerade ansehen, nicht Ihren Standort. Nach Angabe von OpenFreeMap
+        enthalten die regulären Zugriffsprotokolle weder IP-Adressen noch die abgerufenen
+        Adressen; Fehlerprotokolle können beides enthalten. Zugriffs- und Fehlerprotokolle werden
+        nach 7 Tagen gelöscht, Protokolle zu Sicherheitsvorfällen nach höchstens 30 Tagen.
+        Einzelheiten im
+        <a href="https://openfreemap.org/privacy/">Datenschutzhinweis von OpenFreeMap</a>
+        (Kontakt: privacy@openfreemap.org). Ohne diese Abrufe lässt sich die Karte nicht anzeigen.
+        Rechtsgrundlage ist mein berechtigtes Interesse an einer funktionierenden Kartendarstellung
+        (Art. 6 Abs. 1 lit. f DSGVO).
       </p>
       <p>
         Die Straßendaten selbst stammen von OpenStreetMap, werden aber zusammen mit dem Spiel von
         GitHub Pages ausgeliefert; dabei entsteht keine Verbindung zu OpenStreetMap.
       </p>
 
-      <h2>Speicherung im Browser</h2>
+      <h2>Speicherung auf Ihrem Gerät</h2>
       <p>
-        Das Spiel speichert Ihre beste Serie im lokalen Speicher Ihres Browsers (<code
-          >localStorage</code
-        >, Schlüssel <code>streetlearn:v1:bestStreak</code>). Der Wert verlässt Ihr Gerät nicht und
-        wird an niemanden übertragen. Er dient nur der Spielfunktion, die Sie aufrufen
-        (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können ihn jederzeit löschen, indem Sie die Websitedaten
-        dieser Seite in Ihrem Browser entfernen.
+        Im Browser speichert das Spiel von sich aus nichts auf Ihrem Gerät. Ihre Bestleistung gilt
+        zunächst nur für den aktuellen Besuch.
       </p>
       <p>
-        Damit das Spiel auch als App und bei schlechter Verbindung funktioniert, legt ein
-        sogenannter Service Worker die Dateien des Spiels sowie bereits angesehene
-        Kartenausschnitte von OpenFreeMap im Zwischenspeicher Ihres Browsers ab. Auch diese Daten
-        bleiben auf Ihrem Gerät, werden nicht ausgewertet und dienen nur der Bereitstellung des
-        Spiels (§ 25 Abs. 2 Nr. 2 TDDDG). Sie werden gelöscht, wenn Sie die Websitedaten entfernen
-        oder die App deinstallieren.
+        <strong>Bestleistung merken (freiwillig).</strong> Wenn Sie
+        &bdquo;Bestleistung auf diesem Gerät merken&ldquo; einschalten, speichert das Spiel Ihre
+        längste Serie im lokalen Speicher Ihres Browsers (<code>localStorage</code>, Schlüssel
+        <code>streetlearn:v1:bestStreak</code>). Gespeichert wird nur diese Zahl; sie verlässt Ihr
+        Gerät nicht. Rechtsgrundlage ist Ihre Einwilligung (§ 25 Abs. 1 TDDDG). Ausschalten
+        widerruft sie und löscht den Wert sofort.
+      </p>
+      <p>
+        <strong>Als App installiert.</strong> Wenn Sie das Spiel als App installieren, legt ein
+        sogenannter Service Worker die Dateien des Spiels und die Kartenausschnitte, die Sie in der
+        App ansehen, im Zwischenspeicher ab, damit die App auch ohne Verbindung startet. Das geschieht
+        nur in der installierten App, nicht beim Spielen im Browser. Die Daten bleiben auf Ihrem
+        Gerät und dienen nur dem Betrieb der App, die Sie mit der Installation angefordert haben
+        (§ 25 Abs. 2 Nr. 2 TDDDG).
+      </p>
+      <p>
+        Sie können die gespeicherte Bestleistung und die zwischengespeicherten Karten löschen,
+        indem Sie die Websitedaten dieser Website in Ihrem Browser entfernen.
       </p>
 
       <h2>Ihre Rechte</h2>
       <p>
         Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung
-        sowie das Recht, der Verarbeitung auf Grundlage berechtigter Interessen zu widersprechen
-        (Art. 15–18 und 21 DSGVO). Wenden Sie sich dazu an die oben genannte Adresse. Da wir selbst
-        keine Daten über Sie speichern, betreffen solche Anfragen in der Praxis die oben genannten
-        Anbieter. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, etwa
-        bei der Behörde Ihres Wohnorts (Art. 77 DSGVO).
+        (Art. 15&ndash;18 DSGVO). Wenden Sie sich dazu an die oben genannte Adresse. Ich selbst
+        erhalte beim Spielen keine Daten über Sie; die Protokolle von GitHub und OpenFreeMap führen
+        diese Anbieter, Sie können sich auch direkt an sie wenden. Außerdem können Sie sich bei einer
+        Datenschutz-Aufsichtsbehörde beschweren, etwa bei der Behörde Ihres Wohnorts (Art. 77
+        DSGVO).
+      </p>
+
+      <h2>Widerspruchsrecht (Art. 21 DSGVO)</h2>
+      <p>
+        Soweit die Verarbeitung auf berechtigten Interessen beruht (Art. 6 Abs. 1 lit. f DSGVO),
+        können Sie ihr aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit
+        widersprechen. Wenden Sie sich dazu an die oben genannte Adresse oder direkt an GitHub bzw.
+        OpenFreeMap.
       </p>
 
       <p><small>Stand: Dezember 2026</small></p>

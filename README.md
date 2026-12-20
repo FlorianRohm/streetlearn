@@ -168,8 +168,10 @@ Mit ausgeliefert werden `LICENSE.txt`, `THIRD-PARTY-NOTICES.txt` und
 MapLibre-JavaScript (BSD-3) und die ODbL-Datenbank enthält.
 
 Datenschutz: keine Cookies, kein Tracking, keine externen Assets außer
-Kacheln/Sprite/Glyphs von `tiles.openfreemap.org`; `localStorage` speichert nur
-die beste Serie. Die IP-Adressen sieht der Hoster (GitHub Pages) und
+Kacheln/Sprite/Glyphs von `tiles.openfreemap.org`. Im Browser-Tab speichert das
+Spiel nichts auf dem Gerät: die beste Serie nur nach Opt-in („Bestleistung auf
+diesem Gerät merken", der Schlüssel selbst ist die Einwilligung), Service Worker
+und Caches nur in der installierten App. Die IP-Adressen sieht der Hoster (GitHub Pages) und
 OpenFreeMap als Kachel-Anbieter. Das steht in `public/datenschutz.html`
 (verlinkt im Startpanel); `tests/unit/licensing.test.ts` prüft, dass die Seite
 Kachel-Host und `localStorage`-Schlüssel weiter korrekt nennt. Die
@@ -182,6 +184,10 @@ Installierbar über `public/manifest.webmanifest` (Icons in `public/icons/`,
 gezeichnet als `icon.svg`, die PNGs daraus gerendert). `start_url` und `scope`
 sind `./`, damit es unter `/<repo>/` auf GitHub Pages funktioniert.
 
+- **Nur in der installierten App** (`display-mode: standalone`): Ein Browser-Tab
+  registriert keinen Service Worker und entfernt einen alten samt Caches (§ 25
+  TDDDG, siehe `src/pwa.ts`). Chrome bietet die Installation trotzdem an; das
+  prüft `tests/e2e/pwa.spec.ts` über `Page.getInstallabilityErrors`.
 - **Service Worker:** Quelle `src/sw/sw.js`; das Plugin `service-worker` in
   `vite.config.ts` schreibt nach dem Build `dist/sw.js` mit der Liste aller
   Build-Dateien und einem Hash über deren Inhalt als Version. Jede Änderung an
@@ -197,8 +203,10 @@ sind `./`, damit es unter `/<repo>/` auf GitHub Pages funktioniert.
   Home-Bildschirm.
 - Nicht registriert im Dev-Server und mit `?test=1`: Ein Service Worker würde
   Requests vor Playwrights `page.route()` beantworten. Die Browser-Tests
-  blockieren ihn deshalb; das Projekt `pwa` (`tests/e2e/pwa.spec.ts`) prüft
-  Manifest, Cache und Offline-Start gegen `vite preview` auf `localhost`.
+  blockieren ihn deshalb; das Projekt `pwa` (`tests/e2e/pwa.spec.ts`) prüft gegen
+  `vite preview` auf `localhost`: Manifest, Cache und Offline-Start der App sowie
+  die Aussagen des Datenschutzhinweises (ein Besuch im Tab hinterlässt nichts,
+  spricht nur mit OpenFreeMap, der Rekord erst nach Opt-in).
 
 ## Bekannte Grenzen
 

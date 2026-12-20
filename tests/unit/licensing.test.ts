@@ -65,9 +65,29 @@ describe('published privacy notice', () => {
     expect(page).toContain(key);
   });
 
-  it('mentions the offline cache of the installed app', () => {
+  it('mentions the offline cache, and only for the installed app', () => {
     expect(page).toContain('Service Worker');
-    expect(page).toContain('Kartenausschnitte');
+    expect(page).toContain('nur in der installierten App');
+    // an uninstall does not reliably clear site data on every platform
+    expect(page).not.toMatch(/deinstall/i);
+  });
+
+  it('names the tile operator, its processor and its own notice', () => {
+    expect(page).toContain('Hyperknot Software Kft.');
+    expect(page).toContain('Cloudflare');
+    expect(page).toContain('https://openfreemap.org/privacy/');
+    expect(page).toContain('nicht Ihren Standort');
+  });
+
+  it('asks for consent before storing the record, as the game does', () => {
+    expect(page).toContain('Bestleistung auf diesem Gerät merken');
+    expect(page).toContain('§ 25 Abs. 1 TDDDG');
+    expect(read('index.html')).toContain('Bestleistung auf diesem Gerät merken');
+  });
+
+  it('gives the right to object its own section and does not send people away', () => {
+    expect(page).toContain('<h2>Widerspruchsrecht (Art. 21 DSGVO)</h2>');
+    expect(page).not.toContain('in der Praxis');
   });
 
   it('loads nothing from outside the site itself', () => {
@@ -79,7 +99,10 @@ describe('published privacy notice', () => {
   it('names a controller and never spells out the mail address', () => {
     expect(page).toContain('Florian Rohm');
     expect(page).not.toMatch(/\[(Vorname|E-Mail-Adresse)/);
-    expect(page).not.toMatch(/[\w.+-]+@[\w-]+\.[a-z]{2,}/i);
+    // the providers' own public contacts may appear; ours never written out
+    const addresses = page.match(/[\w.+-]+@[\w-]+\.[a-z]{2,}/gi) ?? [];
+    expect(addresses.filter((address) => !address.endsWith('@openfreemap.org'))).toEqual([]);
+    expect(page).not.toContain('googlemail.com');
     expect(page).not.toContain('mailto:rohm');
   });
 });

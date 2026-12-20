@@ -9,6 +9,7 @@ export interface UiHandlers {
   onReveal(): void;
   onBack(): void;
   onReview(name: string): void;
+  onRemember(on: boolean): void;
 }
 
 const TOUCH_INTRO =
@@ -72,11 +73,26 @@ export class Ui implements UiPort {
     byId('hud-reveal').addEventListener('click', () => this.handlers.onReveal());
     byId('summary-again').addEventListener('click', () => this.handlers.onStart(this.lastMode));
     byId('summary-back').addEventListener('click', () => this.handlers.onBack());
+    for (const toggle of this.rememberToggles()) {
+      toggle.addEventListener('change', () => {
+        this.setRemember(toggle.checked);
+        this.handlers.onRemember(toggle.checked);
+      });
+    }
 
     // a phone has no pointer to move and nothing lights up before the tap
     if (window.matchMedia?.('(pointer: coarse)').matches) {
       byId('start-intro').textContent = TOUCH_INTRO;
     }
+  }
+
+  /** Start panel and summary each carry the switch; they always show the same state. */
+  setRemember(on: boolean): void {
+    for (const toggle of this.rememberToggles()) toggle.checked = on;
+  }
+
+  private rememberToggles(): HTMLInputElement[] {
+    return [...document.querySelectorAll<HTMLInputElement>('.remember-toggle')];
   }
 
   setCounts(core: number, full: number): void {
@@ -168,7 +184,9 @@ export class Ui implements UiPort {
     this.summaryRecordEl.textContent = view.newRecord
       ? `Neuer Rekord: Serie ${view.record}!`
       : view.record > 0
-        ? `Dein Rekord: Serie ${view.record}`
+        ? view.remembered
+          ? `Dein Rekord: Serie ${view.record}`
+          : `Rekord in diesem Besuch: Serie ${view.record}`
         : '';
     this.summaryRecordEl.classList.toggle('is-new', view.newRecord);
     this.summaryRecordEl.hidden = !this.summaryRecordEl.textContent;

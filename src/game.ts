@@ -35,6 +35,8 @@ export interface SummaryView {
   /** longest streak ever, across games (localStorage) */
   record: number;
   newRecord: boolean;
+  /** whether the record is kept on this device or only for this visit */
+  remembered: boolean;
   missed: MissedStreet[];
   mode: Mode;
 }
@@ -63,9 +65,16 @@ export interface UiPort {
 export interface StoragePort {
   get(key: string): string | null;
   set(key: string, value: string): void;
+  remove(key: string): void;
 }
 
-const BEST_STREAK_KEY = 'streetlearn:v1:bestStreak';
+/**
+ * The record survives the visit only if the player asks for it (§ 25 TDDDG:
+ * a record across visits is not needed to play a round). The key itself is
+ * the opt-in — present means "remember", absent means nothing is stored — so
+ * there is no second key that would have to be stored to remember a "no".
+ */
+export const BEST_STREAK_KEY = 'streetlearn:v1:bestStreak';
 
 export function browserStorage(): StoragePort {
   return {
@@ -83,6 +92,13 @@ export function browserStorage(): StoragePort {
         /* private mode / disabled storage: not worth failing a round over */
       }
     },
+    remove(key) {
+      try {
+        window.localStorage.removeItem(key);
+      } catch {
+        /* see set() */
+      }
+    },
   };
 }
 
@@ -97,7 +113,9 @@ export class Game {
   private streak = 0;
   private found = 0;
   private revealed = 0;
+  /** best streak of this visit, or across visits once remembering is on */
   private bestStreak = 0;
+  private remembering = false;
   private runBest = 0;
   private recordAtStart = 0;
   private missed: MissedStreet[] = [];
@@ -110,7 +128,9 @@ export class Game {
     private readonly storage: StoragePort = browserStorage(),
   ) {
     this.sequence = createSequence(data.namesFor('core'), (name) => data.tierOf(name), seed);
-    this.bestStreak = Number(this.storage.get(BEST_STREAK_KEY) ?? 0) || 0;
+    const stored = this.storage.get(BEST_STREAK_KEY);
+    this.remembering = stored !== null;
+    this.bestStreak = Number(stored ?? 0) || 0;
 
     this.map.onPointerMove((result) => this.handleMove(result));
     this.map.onPointerClick((result) => this.handleClick(result));
@@ -122,6 +142,17 @@ export class Game {
 
   get best(): number {
     return this.bestStreak;
+  }
+
+  get remembersRecord(): boolean {
+    return this.remembering;
+  }
+
+  /** Opt in or out of keeping the record on this device; opting out deletes it. */
+  setRememberRecord(on: boolean): void {
+    this.remembering = on;
+    if (on) this.storage.set(BEST_STREAK_KEY, String(this.bestStreak));
+    else this.storage.remove(BEST_STREAK_KEY);
   }
 
   start(mode: Mode): void {
@@ -155,6 +186,7 @@ export class Game {
       revealed: this.revealed,
       runBest: this.runBest,
       record: this.bestStreak,
+      remembered: this.remembering,
       newRecord: this.bestStreak > this.recordAtStart,
       missed: [...this.missed],
       mode: this.mode,
@@ -257,7 +289,7 @@ export class Game {
       this.runBest = Math.max(this.runBest, this.streak);
       if (this.streak > this.bestStreak) {
         this.bestStreak = this.streak;
-        this.storage.set(BEST_STREAK_KEY, String(this.bestStreak));
+        if (this.remembering) this.storage.set(BEST_STREAK_KEY, String(this.bestStreak));
       }
     } else {
       this.streak = 0;

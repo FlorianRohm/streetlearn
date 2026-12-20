@@ -3,7 +3,7 @@ import { loadGameData } from './data';
 import { Game } from './game';
 import { createSequence } from './logic';
 import { StreetMap } from './map';
-import { registerServiceWorker, setupInstallHint } from './pwa';
+import { setupInstallHint, setupServiceWorker } from './pwa';
 import type { Mode } from './types';
 import { Ui } from './ui';
 
@@ -53,8 +53,8 @@ function reserveAttributionSpace(): void {
 }
 
 // not in dev (Vite serves unbundled modules) and not under test (it would
-// bypass Playwright's request routing)
-registerServiceWorker(import.meta.env.PROD && !testMode);
+// bypass Playwright's request routing); in a browser tab not at all, see pwa.ts
+setupServiceWorker(import.meta.env.PROD && !testMode);
 setupInstallHint();
 
 async function boot(): Promise<void> {
@@ -69,6 +69,7 @@ async function boot(): Promise<void> {
     onReveal: () => game?.giveUp(),
     onBack: () => game?.backToStart(),
     onReview: (name: string) => game?.review(name),
+    onRemember: (on: boolean) => game?.setRememberRecord(on),
   });
 
   const data = await loadGameData(import.meta.env.BASE_URL);
@@ -76,6 +77,7 @@ async function boot(): Promise<void> {
   await map.ready;
 
   game = new Game(data, map, ui, seed);
+  ui.setRemember(game.remembersRecord);
   ui.setCounts(data.namesFor('core').length, data.namesFor('full').length);
   ui.showStart();
   reserveAttributionSpace();

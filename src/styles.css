@@ -251,6 +251,30 @@ button.link {
   white-space: nowrap;
 }
 
+.remember {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 12px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.remember input {
+  margin: 2px 0 0;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+  flex: none;
+}
+
+.remember small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+
 .install {
   margin: 12px 0 0;
   font-size: 13px;
