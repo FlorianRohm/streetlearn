@@ -2,7 +2,12 @@
  *
  * Built by the `service-worker` plugin in vite.config.ts: it replaces the two
  * placeholders below with the build's file list and a hash of their contents,
- * and writes the result to dist/sw.js. This file is never bundled.
+ * and writes the result to dist/app/sw.js. This file is never bundled.
+ *
+ * It lives in app/ and is registered there, so its scope is the installed
+ * app's copy of the page only: browser tabs at the site root are never
+ * controlled by it, even where they share storage with the app (Chrome).
+ * The file list is relative to the site root, one folder up.
  *
  * - The game itself (HTML, JS, CSS, street data, icons) is cached at install,
  *   so the app opens without a network.
@@ -15,12 +20,16 @@
 const VERSION = '__SW_VERSION__';
 const PRECACHE = /** @type {string[]} */ (__SW_PRECACHE__);
 
-const APP_CACHE = `streetlearn-app-${VERSION}`;
-const TILE_CACHE = 'streetlearn-tiles-v1';
+// not the names of the first version (streetlearn-app-*, streetlearn-tiles-v1):
+// a browser tab deletes those, and must never delete these
+const APP_CACHE = `streetlearn-installed-app-${VERSION}`;
+const APP_PREFIX = 'streetlearn-installed-app-';
+const TILE_CACHE = 'streetlearn-installed-tiles-v1';
 const TILE_HOST = 'tiles.openfreemap.org';
 const TILE_LIMIT = 1200;
 
-const scoped = (path) => new URL(path, self.registration.scope).href;
+const SITE_ROOT = new URL('../', self.registration.scope);
+const scoped = (path) => new URL(path, SITE_ROOT).href;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -38,7 +47,7 @@ self.addEventListener('activate', (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key.startsWith('streetlearn-app-') && key !== APP_CACHE)
+            .filter((key) => key.startsWith(APP_PREFIX) && key !== APP_CACHE)
             .map((key) => caches.delete(key)),
         ),
       )
@@ -77,7 +86,7 @@ async function fromApp(request) {
     return await fetch(request);
   } catch (error) {
     if (request.mode === 'navigate') {
-      const shell = await cache.match(scoped('./index.html'), APP_MATCH);
+      const shell = await cache.match(scoped('app/index.html'), APP_MATCH);
       if (shell) return shell;
     }
     throw error;

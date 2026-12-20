@@ -3,7 +3,7 @@ import { loadGameData } from './data';
 import { Game } from './game';
 import { createSequence } from './logic';
 import { StreetMap } from './map';
-import { setupInstallHint, setupServiceWorker } from './pwa';
+import { inAppFolder, isStandalone, redirectTarget, setupInstallHint, setupServiceWorker, siteRoot } from './pwa';
 import type { Mode } from './types';
 import { Ui } from './ui';
 
@@ -52,9 +52,15 @@ function reserveAttributionSpace(): void {
   update();
 }
 
+// the installed app and browser tabs each run their own copy of this page, see pwa.ts
+const redirect = import.meta.env.PROD
+  ? redirectTarget(isStandalone(), inAppFolder(), window.location.search)
+  : null;
+if (redirect) window.location.replace(redirect);
+
 // not in dev (Vite serves unbundled modules) and not under test (it would
-// bypass Playwright's request routing); in a browser tab not at all, see pwa.ts
-setupServiceWorker(import.meta.env.PROD && !testMode);
+// bypass Playwright's request routing)
+setupServiceWorker(import.meta.env.PROD && !testMode && !redirect);
 setupInstallHint();
 
 async function boot(): Promise<void> {
@@ -72,7 +78,8 @@ async function boot(): Promise<void> {
     onRemember: (on: boolean) => game?.setRememberRecord(on),
   });
 
-  const data = await loadGameData(import.meta.env.BASE_URL);
+  // site root, not the page's folder: the app copy in app/ reads the same data
+  const data = await loadGameData(siteRoot());
   const map = new StreetMap({ container, bare, center: data.index.center, data });
   await map.ready;
 
@@ -138,7 +145,7 @@ async function boot(): Promise<void> {
   }
 }
 
-boot().catch((error: unknown) => {
+if (!redirect) boot().catch((error: unknown) => {
   console.error(error);
   fatal(`Daten konnten nicht geladen werden: ${error instanceof Error ? error.message : String(error)}`);
 });

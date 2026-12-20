@@ -45,7 +45,8 @@ describe('published licensing files', () => {
 });
 
 describe('published privacy notice', () => {
-  const page = read('public/datenschutz.html');
+  // whitespace collapsed: the HTML is wrapped mid-sentence
+  const page = read('public/datenschutz.html').replace(/\s+/g, ' ');
 
   it('is linked from the start panel with a path that survives the relative base', () => {
     expect(read('index.html')).toContain('href="./datenschutz.html"');
@@ -68,6 +69,10 @@ describe('published privacy notice', () => {
   it('mentions the offline cache, and only for the installed app', () => {
     expect(page).toContain('Service Worker');
     expect(page).toContain('nur in der installierten App');
+    expect(page).toContain('damit sie offline startet');
+    expect(page).toContain('auch ohne Verbindung sehen');
+    // the offer to install already says what the app stores
+    expect(read('index.html').replace(/\s+/g, ' ')).toContain('Kartenausschnitte, die du in ihr ansiehst');
     // an uninstall does not reliably clear site data on every platform
     expect(page).not.toMatch(/deinstall/i);
   });
@@ -77,6 +82,8 @@ describe('published privacy notice', () => {
     expect(page).toContain('Cloudflare');
     expect(page).toContain('https://openfreemap.org/privacy/');
     expect(page).toContain('nicht Ihren Standort');
+    // only tile URLs reveal the map area; fonts and symbols do not
+    expect(page).toContain('Bei Kartenkacheln lässt die angefragte');
   });
 
   it('asks for consent before storing the record, as the game does', () => {

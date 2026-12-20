@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type BrowserContext, type Page } from '@playwright/test';
 
 /**
  * The privacy notice's claims and the installed app, against the real build on
@@ -132,13 +132,39 @@ test.describe('in a browser tab', () => {
 });
 
 test.describe('as an installed app', () => {
-  test('the manifest makes the app installable from its own folder', async ({ page, request }) => {
+  const APP = '/app/?style=bare';
+
+  /** OpenFreeMap without the internet, for the worker too: a style with one tile source, empty tiles. */
+  async function serveTiles(context: BrowserContext): Promise<void> {
+    await context.route(`https://${TILE_HOST}/**`, async (route) => {
+      const url = new URL(route.request().url());
+      const cors = { 'access-control-allow-origin': '*' };
+      if (url.pathname.startsWith('/styles/')) {
+        await route.fulfill({
+          headers: cors,
+          json: {
+            version: 8,
+            sources: { omt: { type: 'vector', tiles: [`https://${TILE_HOST}/test/{z}/{x}/{y}.pbf`], maxzoom: 14 } },
+            layers: [{ id: 'roads', type: 'line', source: 'omt', 'source-layer': 'transportation' }],
+          },
+        });
+      } else {
+        await route.fulfill({ headers: { ...cors, 'content-type': 'application/x-protobuf' }, body: '' });
+      }
+    });
+  }
+
+  const tileCount = (page: Page) =>
+    page.evaluate(async () => (await (await caches.open('streetlearn-installed-tiles-v1')).keys()).length);
+
+  test('the manifest installs the app into its own folder', async ({ page, request }) => {
     await page.goto('/?style=bare');
     const href = await page.locator('link[rel="manifest"]').getAttribute('href');
     expect(href, 'relative, or it breaks under /<repo>/ on GitHub Pages').toBe('./manifest.webmanifest');
 
     const manifest = await (await request.get('/manifest.webmanifest')).json();
-    expect(manifest.start_url).toBe('./');
+    expect(manifest.start_url).toBe('./app/');
+    expect(manifest.id).toBe('./app/');
     expect(manifest.scope).toBe('./');
     expect(manifest.display).toBe('standalone');
     const sizes = manifest.icons.map((icon: { sizes: string }) => icon.sizes);
@@ -149,9 +175,23 @@ test.describe('as an installed app', () => {
     }
   });
 
+  test('an installed app that opens the site root moves into its folder', async ({ page }) => {
+    await asInstalledApp(page);
+    await page.goto('/?style=bare&seed=3');
+    await page.waitForURL('**/app/?style=bare&seed=3');
+    await booted(page);
+  });
+
+  test('a browser tab that follows a link into the app folder is sent back', async ({ page }) => {
+    await page.goto('/app/?style=bare');
+    await page.waitForURL((url) => url.pathname === '/');
+    await booted(page);
+    expect((await deviceState(page)).workers).toBe(0);
+  });
+
   test('starts without a network once it has been opened', async ({ page, context }) => {
     await asInstalledApp(page);
-    await page.goto('/?style=bare');
+    await page.goto(APP);
     await booted(page);
     await controlledByWorker(page);
 
@@ -161,43 +201,98 @@ test.describe('as an installed app', () => {
     await page.getByTestId('start-core').click();
     await expect(page.getByTestId('prompt')).not.toBeEmpty();
 
-    await page.goto('/datenschutz.html');
+    await page.goto('/app/datenschutz.html');
     await expect(page.locator('h1')).toHaveText('Datenschutzhinweis');
     await context.setOffline(false);
   });
 
   test('caches exactly the files of this build', async ({ page, request }) => {
     await asInstalledApp(page);
-    await page.goto('/?style=bare');
+    await page.goto(APP);
     await controlledByWorker(page);
 
-    const source = await (await request.get('/sw.js')).text();
+    const source = await (await request.get('/app/sw.js')).text();
     expect(source).not.toContain('__SW_');
 
     const cached = await page.evaluate(async () => {
       const names = await caches.keys();
-      const app = names.find((name) => name.startsWith('streetlearn-app-'));
+      const app = names.find((name) => name.startsWith('streetlearn-installed-app-'));
       if (!app) return [];
       const keys = await (await caches.open(app)).keys();
       return keys.map((key) => new URL(key.url).pathname);
     });
     const script = await page.locator('script[type="module"]').getAttribute('src');
+    expect(script).toMatch(/^\.\.\/assets\//);
     expect(cached).toEqual(
-      expect.arrayContaining(['/', '/index.html', '/data/streets.geojson', '/data/index.json', script!.slice(1)]),
+      expect.arrayContaining([
+        '/app/',
+        '/app/index.html',
+        '/app/datenschutz.html',
+        '/data/streets.geojson',
+        '/data/index.json',
+        script!.slice(2),
+      ]),
     );
   });
 
-  test('a browser tab removes a worker and caches left over from before', async ({ page, context }) => {
-    await asInstalledApp(page);
-    await page.goto('/?style=bare');
-    await controlledByWorker(page);
-    expect((await deviceState(page)).workers).toBe(1);
-    await page.close();
+  test('a browser tab next to the installed app caches no tiles and leaves the app alone', async ({ context }) => {
+    // the review's check: install, then use the site in a normal tab and look at new areas
+    await serveTiles(context);
+    const app = await context.newPage();
+    await asInstalledApp(app);
+    await app.goto('/app/');
+    await booted(app);
+    await controlledByWorker(app);
+    await app.reload();
+    await booted(app);
+    await expect.poll(() => tileCount(app), { message: 'the app itself caches what it shows' }).toBeGreaterThan(0);
+    const before = await tileCount(app);
 
-    // same browser profile, but a plain tab: what a visitor of the old version sees next
     const tab = await context.newPage();
-    await tab.goto('/?style=bare');
+    // MapLibre fetches tiles from web workers: counted here, not in the page's performance entries
+    let tabTiles = 0;
+    tab.on('request', (request) => {
+      if (request.url().includes('/test/')) tabTiles += 1;
+    });
+    // ?test=1 only for the camera hook; whether a worker controls the tab is the browser's call
+    await tab.goto('/?test=1');
     await booted(tab);
-    await expect.poll(async () => deviceState(tab)).toEqual({ localStorage: [], caches: [], workers: 0 });
+    expect(await tab.evaluate(() => navigator.serviceWorker.controller), 'the app worker must not control a tab').toBeNull();
+    // look somewhere the app never showed, at two zoom levels
+    await tab.evaluate(async () => {
+      const map = (window as unknown as { __streetlearn: { map: import('maplibre-gl').Map } }).__streetlearn.map;
+      for (const [center, zoom] of [
+        [[10.35, 47.69], 13],
+        [[10.28, 47.75], 14],
+      ] as const) {
+        map.jumpTo({ center: [center[0], center[1]], zoom });
+        await new Promise((resolve) => map.once('idle', resolve));
+      }
+    });
+    expect(tabTiles, 'the tab must have loaded tiles of its own').toBeGreaterThan(0);
+
+    expect(await tileCount(tab)).toBe(before);
+    const scopes = await tab.evaluate(async () =>
+      (await navigator.serviceWorker.getRegistrations()).map((registration) => new URL(registration.scope).pathname),
+    );
+    expect(scopes, 'the tab must not remove the app').toEqual(['/app/']);
+  });
+
+  test('a browser tab retires the worker of the first version, and only that one', async ({ page }) => {
+    await page.goto('/?style=bare');
+    await booted(page);
+    // what a visitor of the first version still has: a root worker and its caches
+    await page.evaluate(async () => {
+      await (await caches.open('streetlearn-app-oldversion')).put('/x', new Response('x'));
+      await (await caches.open('streetlearn-tiles-v1')).put('/y', new Response('y'));
+      await (await caches.open('streetlearn-installed-tiles-v1')).put('/z', new Response('z'));
+      await navigator.serviceWorker.register('./sw.js');
+    });
+
+    await page.reload();
+    await booted(page);
+    await expect
+      .poll(async () => deviceState(page))
+      .toEqual({ localStorage: [], caches: ['streetlearn-installed-tiles-v1'], workers: 0 });
   });
 });

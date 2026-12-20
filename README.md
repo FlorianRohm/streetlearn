@@ -181,32 +181,45 @@ setzt den `mailto:`-Link erst im Browser zusammen.
 ## Als App (PWA)
 
 Installierbar über `public/manifest.webmanifest` (Icons in `public/icons/`,
-gezeichnet als `icon.svg`, die PNGs daraus gerendert). `start_url` und `scope`
-sind `./`, damit es unter `/<repo>/` auf GitHub Pages funktioniert.
+gezeichnet als `icon.svg`, die PNGs daraus gerendert). `start_url` und `id`
+sind `./app/`, `scope` ist `./`; alles relativ, damit es unter `/<repo>/` auf
+GitHub Pages funktioniert.
 
-- **Nur in der installierten App** (`display-mode: standalone`): Ein Browser-Tab
-  registriert keinen Service Worker und entfernt einen alten samt Caches (§ 25
-  TDDDG, siehe `src/pwa.ts`). Chrome bietet die Installation trotzdem an; das
-  prüft `tests/e2e/pwa.spec.ts` über `Page.getInstallabilityErrors`.
-- **Service Worker:** Quelle `src/sw/sw.js`; das Plugin `service-worker` in
-  `vite.config.ts` schreibt nach dem Build `dist/sw.js` mit der Liste aller
-  Build-Dateien und einem Hash über deren Inhalt als Version. Jede Änderung an
-  einer ausgelieferten Datei erzeugt damit eine neue Version.
-- **Offline:** Das Spiel selbst (HTML, JS, CSS, Straßendaten) ist nach dem ersten
-  Besuch komplett offline verfügbar. Kartenkacheln von OpenFreeMap werden nur
-  gecacht, wenn sie angesehen wurden (max. 1200 Einträge); nie angesehene
-  Gegenden bleiben offline leer.
-- **Updates:** Eine neue Version aktiviert sich sofort; die offene Seite läuft
-  mit dem weiter, was sie schon geladen hat, der nächste Start ist neu.
+- **Zwei Kopien der Seite:** Der Build schreibt `index.html` (Browser-Tab) und
+  `app/index.html` (installierte App, markiert mit `data-root="../"`) sowie
+  `app/datenschutz.html`. Die App öffnet `app/`; landet sie auf der Wurzel, leitet
+  die Seite dorthin um, und ein Browser-Tab in `app/` zurück (`src/pwa.ts`).
+- **Service Worker nur für `app/`:** `app/sw.js` hat `app/` als Scope. Ein
+  Browser-Tab auf der Wurzel wird dadurch nie von ihm gesteuert, auch wo App und
+  Tabs denselben Speicher teilen (Chrome auf Android und Desktop). Auf iOS ist
+  der Speicher von Home-Bildschirm-Apps ohnehin getrennt. Chrome bietet die
+  Installation von der Wurzel aus trotzdem an; das prüft
+  `tests/e2e/pwa.spec.ts` über `Page.getInstallabilityErrors`.
+- **Die erste PWA-Version** registrierte ihren Worker für die ganze Seite. Die
+  Wurzel liefert dafür jetzt `sw.js` aus `src/sw/retire.js`: Er löscht die alten
+  Caches (`streetlearn-app-*`, `streetlearn-tiles-v1`) und meldet sich ab. Ein
+  Browser-Tab räumt dasselbe auf. Die Caches der App heißen
+  `streetlearn-installed-*` und bleiben unberührt.
+- **Build:** Das Plugin `service-worker` in `vite.config.ts` schreibt nach dem
+  Build die App-Kopie und `app/sw.js` (Quelle `src/sw/sw.js`) mit der Liste aller
+  Build-Dateien und einem Hash über deren Inhalt als Version.
+- **Offline:** Die App selbst (HTML, JS, CSS, Straßendaten) ist nach dem ersten
+  Start komplett offline verfügbar. Kartenkacheln von OpenFreeMap werden nur
+  gecacht, wenn sie in der App angesehen wurden (max. 1200 Einträge); nie
+  angesehene Gegenden bleiben offline leer. Das Installationsangebot sagt das.
+- **Updates:** Eine neue Version aktiviert sich sofort; die offene App läuft mit
+  dem weiter, was sie schon geladen hat, der nächste Start ist neu.
 - **Installieren:** Chrome/Android zeigen im Startpanel „Als App installieren".
   Safari bietet keinen Dialog, dort steht der Weg über Teilen → Zum
   Home-Bildschirm.
 - Nicht registriert im Dev-Server und mit `?test=1`: Ein Service Worker würde
   Requests vor Playwrights `page.route()` beantworten. Die Browser-Tests
   blockieren ihn deshalb; das Projekt `pwa` (`tests/e2e/pwa.spec.ts`) prüft gegen
-  `vite preview` auf `localhost`: Manifest, Cache und Offline-Start der App sowie
-  die Aussagen des Datenschutzhinweises (ein Besuch im Tab hinterlässt nichts,
-  spricht nur mit OpenFreeMap, der Rekord erst nach Opt-in).
+  `vite preview` auf `localhost`: Manifest, Umleitungen, Cache und Offline-Start
+  der App, dass ein Tab neben der installierten App keine Kacheln cacht und die
+  App nicht entfernt, das Aufräumen der ersten Version sowie die Aussagen des
+  Datenschutzhinweises (ein Besuch im Tab hinterlässt nichts, spricht nur mit
+  OpenFreeMap, der Rekord erst nach Opt-in).
 
 ## Bekannte Grenzen
 

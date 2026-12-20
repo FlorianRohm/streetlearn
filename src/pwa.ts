@@ -10,31 +10,67 @@ interface InstallPromptEvent extends Event {
 }
 
 /**
+ * Where this page lives. The build writes the same page twice: the site root
+ * for browser tabs, and `app/` for the installed app (marked with
+ * `data-root="../"`, which is also how it finds the site's files).
+ *
  * Offline storage only where it was asked for: installing the app is the
- * request for an app that works on its own. A visitor in a browser tab asked
- * for a web page, so a tab gets no worker and no cache (§ 25 TDDDG) — and one
- * left over from an earlier version of the site is removed.
+ * request for an app that works on its own, a browser tab asked for a web page
+ * (§ 25 TDDDG). The worker is registered with the `app/` folder as its scope,
+ * so the browser itself keeps it away from tabs, even where app and tabs share
+ * one storage (Chrome on Android and desktop).
  */
-export function setupServiceWorker(enabled: boolean, standalone: boolean = isStandalone()): void {
+export function siteRoot(): string {
+  return document.documentElement.dataset.root ?? './';
+}
+
+export function inAppFolder(): boolean {
+  return siteRoot() !== './';
+}
+
+/**
+ * Send each kind of visit to its own copy: the installed app to `app/` (an
+ * older install, or Safari ignoring start_url, may open the root), a browser
+ * tab that followed a link into `app/` back to the root. Returns the target, if any.
+ */
+export function redirectTarget(standalone: boolean, appFolder: boolean, search: string): string | null {
+  if (standalone && !appFolder) return `./app/${search}`;
+  if (!standalone && appFolder) return `../${search}`;
+  return null;
+}
+
+export function setupServiceWorker(enabled: boolean, appFolder: boolean = inAppFolder()): void {
   if (!enabled || !('serviceWorker' in navigator)) return;
-  if (standalone) {
-    // relative: resolves to /<repo>/sw.js on GitHub Pages, and that folder is its scope
+  if (appFolder) {
+    // resolves to /<repo>/app/sw.js; its default scope is that folder and nothing above it
     navigator.serviceWorker.register('./sw.js').catch((error: unknown) => {
       console.warn('service worker not registered', error);
     });
     return;
   }
-  void removeServiceWorker();
+  void removeLegacyServiceWorker();
 }
 
-/** Unregister this site's worker and delete its caches, if a tab still has them. */
-export async function removeServiceWorker(): Promise<void> {
+/** Caches of the first PWA version, which cached for every visitor. The app's own are named differently. */
+export function isLegacyCache(name: string): boolean {
+  return name.startsWith('streetlearn-app-') || name === 'streetlearn-tiles-v1';
+}
+
+/**
+ * The first PWA version registered its worker for the whole site, in every
+ * tab. Remove that one and its caches — never the installed app's worker, which
+ * lives in `app/` and may share this storage.
+ */
+export async function removeLegacyServiceWorker(): Promise<void> {
   try {
+    const rootScope = new URL('./', window.location.href).href;
     const registrations = await navigator.serviceWorker.getRegistrations();
-    await Promise.all(registrations.map((registration) => registration.unregister()));
+    await Promise.all(
+      registrations.filter((registration) => registration.scope === rootScope).map((r) => r.unregister()),
+    );
     if ('caches' in window) {
       const keys = await caches.keys();
-      await Promise.all(keys.filter((key) => key.startsWith('streetlearn-')).map((key) => caches.delete(key)));
+      await Promise.all(keys.filter(isLegacyCache).map((key) => caches.delete(key)));
     }
   } catch (error) {
     console.warn('service worker cleanup failed', error);

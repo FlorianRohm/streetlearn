@@ -113,8 +113,9 @@
         und Finnland. OpenFreeMap ist für diese Daten selbst verantwortlich.
       </p>
       <p>
-        Jede Anfrage enthält Ihre IP-Adresse und den angezeigten Kartenausschnitt &ndash; also die
-        Gegend, die Sie sich gerade ansehen, nicht Ihren Standort. Nach Angabe von OpenFreeMap
+        Bei jedem Abruf wird Ihre IP-Adresse übermittelt. Bei Kartenkacheln lässt die angefragte
+        Adresse erkennen, welchen Kartenausschnitt Sie ansehen &ndash; die Gegend auf dem
+        Bildschirm, nicht Ihren Standort. Nach Angabe von OpenFreeMap
         enthalten die regulären Zugriffsprotokolle weder IP-Adressen noch die abgerufenen
         Adressen; Fehlerprotokolle können beides enthalten. Zugriffs- und Fehlerprotokolle werden
         nach 7 Tagen gelöscht, Protokolle zu Sicherheitsvorfällen nach höchstens 30 Tagen.
@@ -143,12 +144,14 @@
         widerruft sie und löscht den Wert sofort.
       </p>
       <p>
-        <strong>Als App installiert.</strong> Wenn Sie das Spiel als App installieren, legt ein
-        sogenannter Service Worker die Dateien des Spiels und die Kartenausschnitte, die Sie in der
-        App ansehen, im Zwischenspeicher ab, damit die App auch ohne Verbindung startet. Das geschieht
-        nur in der installierten App, nicht beim Spielen im Browser. Die Daten bleiben auf Ihrem
-        Gerät und dienen nur dem Betrieb der App, die Sie mit der Installation angefordert haben
-        (§ 25 Abs. 2 Nr. 2 TDDDG).
+        <strong>Als App installiert.</strong> Die App speichert mithilfe eines sogenannten Service
+        Workers ihre Programmdateien, damit sie offline startet. Bereits geladene Kartenkacheln
+        speichert sie, damit Sie die entsprechenden Kartenausschnitte auch ohne Verbindung sehen
+        können. Darauf weist das Spiel schon beim Angebot zur Installation hin. Das geschieht nur in
+        der installierten App, nicht beim Spielen im Browser: Der Service Worker gilt nur für die
+        App, nicht für die Seite im Browser-Tab. Die Daten bleiben auf Ihrem Gerät und dienen nur
+        dem Betrieb der App, die Sie mit der Installation angefordert haben (§ 25 Abs. 2 Nr. 2
+        TDDDG).
       </p>
       <p>
         Sie können die gespeicherte Bestleistung und die zwischengespeicherten Karten löschen,
