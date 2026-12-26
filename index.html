@@ -27,13 +27,15 @@
             Finde die Straße <span id="hud-attempt" class="attempt" data-testid="attempt"></span>
           </div>
           <div class="hud-prompt" id="hud-prompt" data-testid="prompt"></div>
+          <div class="hud-hint" id="hud-hint" data-testid="hint" role="status"></div>
         </div>
         <div class="hud-stats">
           <span id="hud-score" data-testid="hud-score"></span>
           <span id="hud-streak" class="streak"></span>
           <span id="hud-rounds"></span>
-          <!-- Beenden last and the group pushed right: hiding Auflösen must not move it -->
+          <!-- pushed right, permanent buttons last: hiding Tipp or Auflösen must not move the rest -->
           <span class="hud-actions">
+            <button id="hud-hint-button" class="link" type="button" title="Ortsteil zeigen (−25 Punkte)" data-testid="hint-button">Tipp</button>
             <button id="hud-reveal" class="link" type="button" data-testid="give-up">Auflösen</button>
             <button id="hud-abort" class="link" type="button">Beenden</button>
           </span>
@@ -51,7 +53,7 @@
       </p>
       <p class="muted rules">
         Drei Versuche pro Straße: 100, 75 oder 50 Punkte. Nur Treffer im ersten Versuch verlängern
-        die Serie.
+        die Serie. Keine Ahnung? <strong>Tipp</strong> zeigt den Ortsteil und kostet 25 Punkte.
       </p>
       <div class="buttons">
         <button type="button" class="primary" data-mode="core" data-testid="start-core">

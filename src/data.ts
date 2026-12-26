@@ -6,6 +6,8 @@ export interface GameData {
   /** every street name that can be played in this mode */
   namesFor(mode: Mode): string[];
   tierOf(name: string): number;
+  /** every street of an Ortsteil, whatever the mode */
+  streetsIn(district: string): string[];
   cityBounds(): [number, number, number, number];
 }
 
@@ -135,6 +137,7 @@ export function buildGameData(index: StreetIndexFile, features: RawFeature[]): G
     byName,
     namesFor: (mode: Mode) => (mode === 'core' ? coreNames : allNames),
     tierOf: (name: string) => index.streets[name]?.tier ?? 3,
+    streetsIn: (district: string) => allNames.filter((n) => index.streets[n]?.district === district),
     cityBounds: () => cityBounds ?? [0, 0, 0, 0],
   };
 }

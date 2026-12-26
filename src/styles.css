@@ -74,6 +74,14 @@ body {
   margin-top: 2px;
 }
 
+/* same amber as the tinted streets on the map */
+.hud-hint {
+  margin-top: 2px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #b45309;
+}
+
 .hud-stats {
   display: flex;
   gap: 12px;
@@ -95,6 +103,7 @@ body {
   gap: 12px;
 }
 
+#hud-hint-button,
 #hud-reveal {
   color: var(--ink);
   font-weight: 600;

@@ -4,9 +4,9 @@ export const POINTS_BASE = 100;
 export const POINTS_STEP = 25;
 export const POINTS_MIN = 25;
 
-/** Points for a round, given how many wrong guesses came before it. */
-export function pointsFor(attemptsBefore: number): number {
-  return Math.max(POINTS_MIN, POINTS_BASE - POINTS_STEP * attemptsBefore);
+/** Points for a round: every wrong guess costs one step, and so does the hint. */
+export function pointsFor(attemptsBefore: number, hinted = false): number {
+  return Math.max(POINTS_MIN, POINTS_BASE - POINTS_STEP * (attemptsBefore + (hinted ? 1 : 0)));
 }
 
 /** Among everything the pointer touched, which segment is the one under the cursor? */

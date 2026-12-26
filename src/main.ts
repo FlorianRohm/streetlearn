@@ -73,6 +73,7 @@ async function boot(): Promise<void> {
     onNext: () => game?.next(),
     onAbort: () => game?.abort(),
     onReveal: () => game?.giveUp(),
+    onHint: () => game?.hint(),
     onBack: () => game?.backToStart(),
     onReview: (name: string) => game?.review(name),
     onRemember: (on: boolean) => game?.setRememberRecord(on),

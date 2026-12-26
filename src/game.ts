@@ -14,16 +14,19 @@ export interface RevealView {
   parts: number;
   points: number;
   attempts: number;
+  /** the Ortsteil was shown before the round ended */
+  hinted: boolean;
   firstTry: boolean;
   /** false when the street was given up / revealed after three misses */
   solved: boolean;
 }
 
-/** A street that was not hit on the first try, kept so the summary can show it again. */
+/** A street that was not hit on the first try without help, kept so the summary can show it again. */
 export interface MissedStreet {
   name: string;
   solved: boolean;
   attempts: number;
+  hinted: boolean;
 }
 
 export interface SummaryView {
@@ -54,6 +57,7 @@ export interface UiPort {
   showStart(): void;
   showPlaying(view: StatsView & { prompt: string }): void;
   showStats(view: StatsView): void;
+  showHint(district: string): void;
   showReveal(view: RevealView): void;
   showSummary(view: SummaryView): void;
   toast(message: string): void;
@@ -109,6 +113,7 @@ export class Game {
   private sequence: Sequence;
   private target = '';
   private attempts = 0;
+  private hinted = false;
   private score = 0;
   private streak = 0;
   private found = 0;
@@ -178,6 +183,7 @@ export class Game {
 
   abort(): void {
     this.phase = 'summary';
+    this.map.setDistrict(null);
     this.map.setReveal(null);
     this.map.setHover(null);
     this.ui.showSummary({
@@ -223,7 +229,9 @@ export class Game {
   private nextRound(): void {
     this.target = this.sequence.next();
     this.attempts = 0;
+    this.hinted = false;
     this.phase = 'playing';
+    this.map.setDistrict(null);
     this.map.setReveal(null);
     this.map.setHover(null);
     this.ui.showPlaying({ prompt: this.target, ...this.stats() });
@@ -269,6 +277,22 @@ export class Game {
     this.ui.toast('Keine Straße getroffen');
   }
 
+  /**
+   * Soft reveal: name the Ortsteil and show where it is, the street stays open.
+   * Costs one step of points but no try. The streak neither grows nor breaks:
+   * asking for help must not be as expensive as giving up.
+   */
+  hint(): void {
+    if (this.phase !== 'playing' || this.hinted) return;
+    const district = this.data.index.streets[this.target]?.district;
+    if (!district) return;
+    this.hinted = true;
+    this.ui.showHint(district);
+    this.map.setDistrict(district);
+    // after the HUD has grown by the hint line
+    this.map.flyToDistrict(district, this.ui.insets());
+  }
+
   /** Player gives up on the current street and wants to learn it. */
   giveUp(): void {
     if (this.phase !== 'playing') return;
@@ -277,13 +301,15 @@ export class Game {
 
   private finishRound(solved: boolean): void {
     const meta = this.data.index.streets[this.target];
-    const points = solved ? pointsFor(this.attempts) : 0;
-    const firstTry = solved && this.attempts === 0;
+    const points = solved ? pointsFor(this.attempts, this.hinted) : 0;
+    const firstTry = solved && this.attempts === 0 && !this.hinted;
 
     this.score += points;
     if (solved) this.found += 1;
     else this.revealed += 1;
-    if (!firstTry) this.missed.push({ name: this.target, solved, attempts: this.attempts });
+    if (!firstTry) {
+      this.missed.push({ name: this.target, solved, attempts: this.attempts, hinted: this.hinted });
+    }
     if (firstTry) {
       this.streak += 1;
       this.runBest = Math.max(this.runBest, this.streak);
@@ -291,13 +317,15 @@ export class Game {
         this.bestStreak = this.streak;
         if (this.remembering) this.storage.set(BEST_STREAK_KEY, String(this.bestStreak));
       }
-    } else {
+    } else if (!solved) {
+      // a wrong guess has already reset it; a hint alone leaves it as it is
       this.streak = 0;
     }
 
     this.phase = 'revealed';
     this.ui.showStats(this.stats());
     this.map.setHover(null);
+    this.map.setDistrict(null);
     this.map.setReveal(this.target);
     this.ui.setCursor(false);
     this.ui.showReveal({
@@ -307,6 +335,7 @@ export class Game {
       parts: meta?.parts ?? 1,
       points,
       attempts: this.attempts,
+      hinted: this.hinted,
       firstTry,
       solved,
     });

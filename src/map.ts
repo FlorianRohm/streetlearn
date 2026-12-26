@@ -18,6 +18,7 @@ export const BARE_STYLE: maplibregl.StyleSpecification = {
 };
 
 const STREETS = 'streets';
+const DISTRICT = 'streets-district';
 const HOVER = 'streets-hover';
 const REVEAL = 'streets-reveal';
 const WRONG = 'streets-wrong';
@@ -89,8 +90,11 @@ export interface StreetMapPort {
   onPointerLeave(cb: () => void): void;
   setHover(segId: number | null): void;
   setReveal(name: string | null): void;
+  /** tint every street of an Ortsteil; null clears it */
+  setDistrict(district: string | null): void;
   flashWrong(segId: number): void;
   flyToStreet(name: string, insets?: Insets): void;
+  flyToDistrict(district: string, insets?: Insets): void;
   resetView(insets?: Insets): void;
 }
 
@@ -193,6 +197,19 @@ export class StreetMap implements StreetMapPort {
         'line-color': '#334155',
         'line-opacity': ['interpolate', ['linear'], ['zoom'], 11, 0.22, 14, 0.12, 16, 0.05],
         'line-width': ['interpolate', ['linear'], ['zoom'], 10, 1, 13, 2, 16, 5],
+      },
+    });
+    // the hint: below hover and wrong, so those stay readable on top of it
+    this.map.addLayer({
+      id: DISTRICT,
+      type: 'line',
+      source: STREETS,
+      filter: ['==', ['get', 'name'], ''],
+      layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: {
+        'line-color': '#d97706',
+        'line-opacity': 0.55,
+        'line-width': ['interpolate', ['linear'], ['zoom'], 10, 2, 13, 4, 16, 8],
       },
     });
     this.map.addLayer({
@@ -303,6 +320,12 @@ export class StreetMap implements StreetMapPort {
     this.map.setFilter(REVEAL, ['==', ['get', 'name'], name ?? '']);
   }
 
+  setDistrict(district: string | null): void {
+    if (!this.map.getLayer(DISTRICT)) return;
+    const names = district === null ? [] : this.data.streetsIn(district);
+    this.map.setFilter(DISTRICT, ['in', ['get', 'name'], ['literal', names]]);
+  }
+
   flashWrong(segId: number): void {
     if (!this.map.getLayer(WRONG)) return;
     this.map.setFilter(WRONG, ['==', ['get', 'segId'], segId]);
@@ -332,6 +355,23 @@ export class StreetMap implements StreetMapPort {
       ],
       { padding: revealPadding(this.map.getContainer(), insets), maxZoom: 16.5, duration },
     );
+  }
+
+  flyToDistrict(district: string, insets?: Insets): void {
+    // main points, not full boxes: one long road out of town would otherwise
+    // zoom the map back out to half the city
+    const bounds = new maplibregl.LngLatBounds();
+    for (const name of this.data.streetsIn(district)) {
+      const street = this.data.byName.get(name);
+      if (street) bounds.extend(street.mainPoint);
+    }
+    if (bounds.isEmpty()) return;
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+    this.map.fitBounds(bounds, {
+      padding: overviewPadding(this.map.getContainer(), insets),
+      maxZoom: 15,
+      duration: reduced ? 0 : 900,
+    });
   }
 
   resetView(insets?: Insets): void {

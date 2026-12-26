@@ -78,3 +78,27 @@ test('the reveal panel and the give-up button fit the phone width', async ({ pag
   expect(box!.x).toBeGreaterThanOrEqual(0);
   expect(box!.x + box!.width).toBeLessThanOrEqual(390);
 });
+
+test('the hint names the Ortsteil, moves the map there and keeps the street open', async ({ page }) => {
+  await page.goto('/?style=bare&test=1&seed=42');
+  await waitForBoot(page);
+  await page.getByTestId('start-core').tap();
+  const target = await page.getByTestId('prompt').textContent();
+  const zoom = () =>
+    page.evaluate(() =>
+      (window as unknown as { __streetlearn: { map: { getZoom(): number } } }).__streetlearn.map.getZoom(),
+    );
+  const before = await zoom();
+
+  await page.getByTestId('hint-button').tap();
+
+  await expect(page.getByTestId('hint')).toContainText('Ortsteil ');
+  await expect.poll(zoom).toBeGreaterThan(before);
+  await expect(page.locator('#reveal')).toBeHidden();
+
+  // the tinted streets do not get in the way of answering
+  const spot = await centreOn(page, target!);
+  await page.touchscreen.tap(spot.x, spot.y);
+  await expect(page.getByTestId('reveal-name')).toHaveText(target!);
+  await expect(page.getByTestId('hud-score')).toHaveText('75 Punkte');
+});

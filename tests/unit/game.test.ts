@@ -55,6 +55,12 @@ class FakeMap implements StreetMapPort {
   setReveal(name: string | null): void {
     this.calls.push(`reveal:${name ?? '-'}`);
   }
+  setDistrict(district: string | null): void {
+    this.calls.push(`district:${district ?? '-'}`);
+  }
+  flyToDistrict(district: string): void {
+    this.calls.push(`flyDistrict:${district}`);
+  }
   flashWrong(segId: number): void {
     this.calls.push(`wrong:${segId}`);
   }
@@ -94,6 +100,7 @@ function startGame(mode: Mode = 'core', seed = 42, customData?: GameData, stored
     onNext: () => game?.next(),
     onAbort: () => game?.abort(),
     onReveal: () => game?.giveUp(),
+    onHint: () => game?.hint(),
     onBack: () => game?.backToStart(),
     onReview: (name) => game?.review(name),
     onRemember: (on) => game?.setRememberRecord(on),
@@ -336,6 +343,75 @@ describe('multi-part streets', () => {
     expect(el('reveal-name').textContent).toBe(name);
     expect(el('reveal-meta').textContent).toContain('getrennte Abschnitte');
     expect(el('hud-score').textContent).toBe('100 Punkte');
+  });
+});
+
+describe('tipp', () => {
+  it('shows the Ortsteil without revealing the street or using up a try', () => {
+    const { map, data } = startGame();
+    const target = targetName();
+    const { district } = data.index.streets[target]!;
+
+    el('hud-hint-button').click();
+
+    expect(el('hud-hint').textContent).toBe(`Ortsteil ${district}`);
+    expect(map.calls.slice(-2)).toEqual([`district:${district}`, `flyDistrict:${district}`]);
+    expect(map.calls).not.toContain(`reveal:${target}`);
+    expect(el('reveal').hidden).toBe(true);
+    expect(el('hud-attempt').textContent).toContain('Versuch 1 von 3');
+    expect(el('hud-hint-button').hidden).toBe(true);
+  });
+
+  it('costs 25 points, on top of wrong guesses', () => {
+    const { map } = startGame();
+    el('hud-hint-button').click();
+    map.click(hit(targetName()));
+    expect(el('hud-score').textContent).toBe('75 Punkte');
+    expect(el('reveal-points').textContent).toBe('+75 Punkte · mit Tipp');
+
+    el('reveal-next').click();
+    el('hud-hint-button').click();
+    map.click(hit('Falsch A', 901));
+    map.click(hit('Falsch B', 902));
+    map.click(hit(targetName()));
+    expect(el('hud-score').textContent).toBe('100 Punkte');
+  });
+
+  it('neither extends nor breaks the streak', () => {
+    const { map } = startGame();
+    map.click(hit(targetName()));
+    el('reveal-next').click();
+
+    el('hud-hint-button').click();
+    map.click(hit(targetName()));
+    expect(el('hud-streak').textContent).toBe('Serie 1');
+
+    el('reveal-next').click();
+    map.click(hit(targetName()));
+    expect(el('hud-streak').textContent).toBe('Serie 2');
+  });
+
+  it('is gone from HUD and map once the round is over, and available again in the next', () => {
+    const { map } = startGame();
+    el('hud-hint-button').click();
+    map.click(hit(targetName()));
+    expect(map.calls.filter((call) => call.startsWith('district:')).at(-1)).toBe('district:-');
+
+    el('reveal-next').click();
+    expect(el('hud-hint').textContent).toBe('');
+    expect(el('hud-hint-button').hidden).toBe(false);
+  });
+
+  it('lists the street for review in the summary', () => {
+    const { map } = startGame();
+    const target = targetName();
+    el('hud-hint-button').click();
+    map.click(hit(target));
+    el('hud-abort').click();
+
+    const item = el('summary-missed').querySelector('li')!;
+    expect(item.textContent).toContain(target);
+    expect(item.textContent).toContain('mit Tipp');
   });
 });
 

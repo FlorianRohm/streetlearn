@@ -30,12 +30,16 @@ Basemap (nur für Tests).
 - **Falsch:** kurz rotes Aufblitzen der getroffenen Straße, und der Toast nennt
   ihren Namen („Das war …"). Das verrät die gesuchte Straße nicht, bringt aber
   einen Namen mehr bei.
+- **Tipp:** nennt den Ortsteil, färbt dessen Straßen ein und fährt die Karte
+  dorthin. Kostet 25 Punkte, aber keinen Versuch. Die Serie wächst in der Runde
+  nicht, reißt aber auch nicht. Die Straße landet als „mit Tipp" in der
+  Wiederholungsliste.
 - **Auflösen:** jederzeit über den Button in der Kopfzeile, und automatisch nach
   drei Fehlversuchen. Die Straße wird gezeigt und fliegt ins Bild, gibt aber
   0 Punkte und bricht die Serie — sonst wäre Auflösen eine billige Punktquelle.
 - **Zusammenfassung:** beste Serie dieses Spiels, der Rekord über alle Spiele
-  (`localStorage`) und eine Liste aller Straßen, die nicht im ersten Versuch
-  saßen. Ein Tipp auf einen Eintrag zeigt die Straße noch einmal.
+  (`localStorage`) und eine Liste aller Straßen, die nicht ohne Hilfe im ersten
+  Versuch saßen. Antippen zeigt die Straße noch einmal.
 - **„Getrennte Abschnitte"** heißt: Teile, die sich nicht berühren. OSM zerlegt
   eine Straße in viele Ways; `parts` in `index.json` fasst Ways mit gemeinsamem
   Knoten zusammen.

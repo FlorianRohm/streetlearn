@@ -7,6 +7,7 @@ export interface UiHandlers {
   onNext(): void;
   onAbort(): void;
   onReveal(): void;
+  onHint(): void;
   onBack(): void;
   onReview(name: string): void;
   onRemember(on: boolean): void;
@@ -26,7 +27,10 @@ function attemptsText(n: number): string {
 }
 
 function missedLabel(street: MissedStreet): string {
-  return street.solved ? attemptsText(street.attempts) : 'aufgelöst';
+  if (!street.solved) return 'aufgelöst';
+  return [street.attempts > 0 ? attemptsText(street.attempts) : '', street.hinted ? 'mit Tipp' : '']
+    .filter(Boolean)
+    .join(' · ');
 }
 
 function byId<T extends HTMLElement>(id: string): T {
@@ -55,6 +59,8 @@ export class Ui implements UiPort {
   private readonly summaryRecordEl = byId('summary-record');
   private readonly summaryReviewEl = byId('summary-review');
   private readonly summaryMissedEl = byId('summary-missed');
+  private readonly hintEl = byId('hud-hint');
+  private readonly hintButtonEl = byId('hud-hint-button');
   private readonly giveUpEl = byId('hud-reveal');
   private readonly toastEl = byId('toast');
   private toastTimer = 0;
@@ -71,6 +77,7 @@ export class Ui implements UiPort {
     byId('reveal-next').addEventListener('click', () => this.handlers.onNext());
     byId('hud-abort').addEventListener('click', () => this.handlers.onAbort());
     byId('hud-reveal').addEventListener('click', () => this.handlers.onReveal());
+    this.hintButtonEl.addEventListener('click', () => this.handlers.onHint());
     byId('summary-again').addEventListener('click', () => this.handlers.onStart(this.lastMode));
     byId('summary-back').addEventListener('click', () => this.handlers.onBack());
     for (const toggle of this.rememberToggles()) {
@@ -116,7 +123,14 @@ export class Ui implements UiPort {
     this.hud.classList.remove('is-revealed');
     this.promptEl.textContent = view.prompt;
     this.giveUpEl.hidden = false;
+    this.hintEl.textContent = '';
+    this.hintButtonEl.hidden = false;
     this.showStats(view);
+  }
+
+  showHint(district: string): void {
+    this.hintEl.textContent = `Ortsteil ${district}`;
+    this.hintButtonEl.hidden = true;
   }
 
   showStats(view: StatsView): void {
@@ -136,8 +150,10 @@ export class Ui implements UiPort {
       .join(' · ');
 
     this.giveUpEl.hidden = true;
+    this.hintButtonEl.hidden = true;
     const parts = [view.solved ? `+${view.points} Punkte` : 'Aufgelöst'];
     if (view.attempts > 0) parts.push(attemptsText(view.attempts));
+    if (view.solved && view.hinted) parts.push('mit Tipp');
     this.revealPointsEl.textContent = parts.join(' · ');
 
     this.revealListEl.replaceChildren(
